@@ -1,1 +1,12 @@
 # College-Project
+
+Project Topic: Healthcare Data Analysis
+
+Project TItle: 
+
+Project Aim: Is to identify trends by perform EDA using python as well as create a dashboard using Power BI.
+
+Project Objectives: 
+1. Perform EDA using Python [ Loading data using numpy, using pandas and its features for EDA, Using Sci-kit learn to perform what-if scenarios]
+2. Creating a Power BI dashboard for daily visualization of data.
+3. If possible creating a CI/CD Pipeline of automatic updation.
