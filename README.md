@@ -16,8 +16,15 @@ Tools Utilized:
 2. Power BI
 3. Github
 
-Sources -
-Data: https://www.kaggle.com/datasets/prasad22/healthcare-dataset
+Reference:
+
+Source of Data - https://www.kaggle.com/datasets/prasad22/healthcare-dataset
+
+Context:
+  This is a synthetic healthcare dataset which has been created to mimic real-world healthcare data using Python's Faker library by the creator.
+
+Note:
+  If a machine learning model yields ~33% accuracy on a 3-class target like Test Results, explain that this reflects uniform random generation in the source data rather than a flaw in your code.
 
 
 
