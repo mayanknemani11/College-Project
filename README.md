@@ -1,30 +1,27 @@
 # College-Project
 
-Project Topic: Healthcare Data Analysis
+*Project Topic:* Healthcare Data Analysis
 
-Project TItle: 
+*Project TItle:* Automating Heathcare Data Processing and Analytical system for operational insights 
 
-Project Aim: Is to identify trends by perform EDA using python as well as create a dashboard using Power BI.
+*Project Aim:* To build an automated healthcare data processing and analytics pipeline that transform raw dataset into actionable insight to support data-driven decision making.
 
-Project Objectives: 
-1. Perform EDA using Python [Loading data using numpy, using pandas and its features for EDA, Using Sci-kit learn to perform what-if scenarios]
-2. Creating a Power BI dashboard for daily visualization of data.
-3. If possible creating a CI/CD Pipeline of automatic updation.
+*Project Objectives:*
+1. To extract, transform and standardize raw healthcare dataset
+2. To perform EDA on the standardized dataset. 
+3. To calculate healthcare KPIs
+4. Design an interactive Dashboard
 
-Tools Utilized: 
-1. Jupyter Notebook for EDA and Visualization.
+*Tools Utilized:*
+1. Jupyter Notebook
 2. Power BI
 3. Github
 
-Reference:
+*Reference:*
+1. Source of Data - https://www.kaggle.com/datasets/prasad22/healthcare-dataset
+    Note: Data utilized in this project is synthetically created using Python's Faker Library to mimic real-world records.
 
-Source of Data - https://www.kaggle.com/datasets/prasad22/healthcare-dataset
-
-Context:
-  This is a synthetic healthcare dataset which has been created to mimic real-world healthcare data using Python's Faker library by the creator.
-
-Note:
-  If a machine learning model yields ~33% accuracy on a 3-class target like Test Results, explain that this reflects uniform random generation in the source data rather than a flaw in your code.
-
-
-
+2. The data flow is as follows: 
+    ![Source:.gitignore/Flowchart.docx](image.png)
+  
+3. 
