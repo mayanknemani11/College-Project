@@ -15,7 +15,7 @@ class Raw_DataSchema(pa.DataFrameModel):
     Gender: Series[str] = pa.Field(nullable=False)
     Blood_Type: Series[str] = pa.Field(alias ="Blood Type",nullable=True)
     Medical_Condition: Series[str] = pa.Field(alias = "Medical Condition",nullable=False)
-    Date_of_Admission: Series[str] = pa.Field(alias = "Date of Admission",nullable=True)
+    Date_of_Admission: Series[str] = pa.Field(alias = "Date of Admission",nullable=False)
     Doctor: Series[str] = pa.Field(nullable = False)
     Hospital: Series[str] = pa.Field(nullable=False)
     Insurance_Provider: Series[str] = pa.Field(alias = "Insurance Provider",nullable=False)
@@ -48,4 +48,5 @@ def validate_rawdata_schema(a: pd.DataFrame) -> pd.DataFrame:
         output_log = Path("data/tests_log/initial_schema_validation_logs.txt")
         output_log.parent.mkdir(parents=True, exist_ok=True)  # Ensure the directory exists
         with open(output_log, "a") as log_file:
-            log_file.write(f"{results_log}, {timestamp}, {a.name}\n")
+            log_file.write(f"{results_log}, {timestamp}")
+            

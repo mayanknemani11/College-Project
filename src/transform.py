@@ -1,4 +1,110 @@
+import pandas as pd
+import numpy as np
+from pathlib import Path
 
+def _clean_text(series: pd.Series, fill_value: str| None = None) -> pd.Series:
+    cleaned = (
+        series.astype("string")
+        .str.strip()
+        .str.replace(r"\s+", " ", regex=True)
+        .str.title()
+        .replace("", pd.NA)
+    ) 
+    return cleaned.fillna(fill_value) if fill_value is not None else cleaned
 
+            
 
-#The new dataset variable is Raw_Data_df.
+def primary_df(a: pd.DataFrame) -> pd.DataFrame:
+    # 1. Remove duplicates
+    a = a.drop_duplicates()
+    
+    # 2. Fiiling the nullable columns
+    a["Medication"] = _clean_text(a["Medication"],"None Prescribed")
+    a["Test Results"] = _clean_text(a["Test Results"],"None Conducted")
+
+    # 3. Convert Date_of_Admission and Discharge_Date to datetime format
+    a["Date of Admission"] = pd.to_datetime(a["Date of Admission"], errors='coerce')
+    a = a.rename(columns={"Discharge Date": "Date of Discharge"})
+    a["Date of Discharge"] = pd.to_datetime(a["Date of Discharge"], errors='coerce')
+
+    # 4. Standardize Naming
+    a["Name"] = _clean_text(a["Name"],"Unknown")
+    
+    # 5. Standardize Billing Amount
+    a["Billing Amount"] = a["Billing Amount"].round(2)
+
+    # 6. Standardize Blood Type
+    a["Blood Type"] = _clean_text(a["Blood Type"],"NaN")
+    # 7. Standardize Gender
+    a["Gender"] = _clean_text(a["Gender"],"Not Say")
+
+    # 8. Standardize Columns
+    text_cols = [
+    "Admission Type",
+    "Insurance Provider",
+    "Hospital",
+    "Doctor"]
+
+    for col in text_cols:
+        a[col] = _clean_text(a[col],"Unknown")
+    return a
+
+def date_check(a):
+    check = a[a["Date of Discharge"] >= a["Date of Admission"]]
+    valid_rows = len(a) - len(check)
+    print(f"Number of invalid rows with (Date of Discharge) < (Date of Admission): {valid_rows}")
+
+def age_check(a):
+    # Check for negative ages and more than 130 years of Age
+    invalid_ages = a[(a["Age"] < 0 )|(a["Age"] > 130)]
+    num_invalid_ages = len(invalid_ages)
+    print(f"Number of invalid rows with (Age < 0) or (Age > 130): {num_invalid_ages}")
+
+# DataFrame 1: Patient Details 
+def patient_df(a):
+    # 1. Remove duplicates based on Name and Date of Admission    
+    duped_rows = a.drop_duplicates(subset=["Name", "Date of Admission"])
+    # 2. Create a new DataFrame with only the required columns
+    return duped_rows[["Name", "Age", "Gender", "Blood Type"]].copy()
+
+# DataFrame 2: Billing Details
+def billing_df(a):
+    billing_df = a[["Name", "Date of Admission", "Date of Discharge", "Billing Amount", "Insurance Provider"]].copy()
+    billing_df["Length_of_Stay"] = (billing_df["Date of Discharge"] - billing_df["Date of Admission"]).dt.days.clip(lower=1).astype("Int64")
+    billing_df["Billing_Status"] = np.where(billing_df["Billing Amount"] < 0, "Credit / Adjustment", "Charge")
+    billing_df["Gross_Charge"] = billing_df["Billing Amount"].clip(lower=0).round(2)
+    billing_df["Credit_Adjustment"] = billing_df["Billing Amount"].clip(upper=0).abs().round(2)
+    billing_df = billing_df.rename(columns={"Billing Amount": "Net_Amount"})
+    return billing_df
+
+# DataFrame 3. Medical Details
+def medical_df(a):
+    medical_df = a[["Name",  "Blood Type", "Doctor","Hospital","Medical Condition","Medication", "Test Results"]].copy()
+    return medical_df
+
+def transform_data(raw_df: pd.DataFrame) -> pd.DataFrame:
+ 
+    # Transform the data
+    cleaned_df = primary_df(raw_df)
+    
+    # Perform checks
+    date_check(cleaned_df)
+    age_check(cleaned_df)
+
+    # Check Directory Presence
+    Output_Dir = Path("data/processed_data")
+    Output_Dir.mkdir(parents=True, exist_ok=True)
+
+    # Save the cleaned and transformed data
+    outputs = {
+        "cleaned_data.csv": cleaned_df,
+        "patient_data.csv": patient_df(cleaned_df),
+        "billing_data.csv": billing_df(cleaned_df),
+        "medical_data.csv": medical_df(cleaned_df),
+    }
+
+    for filename,table in outputs.items():
+        table.to_csv(Output_Dir/filename,index=True)
+
+    print("Data transformation complete. Cleaned data and separate DataFrames have been saved.")
+    return cleaned_df

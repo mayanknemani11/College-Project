@@ -1,5 +1,6 @@
 from src.load import load_raw_data
 from tests.initial_schema_validation import validate_rawdata_schema
+from src.transform import transform_data
 
 def main():
     # 1. Load the latest CSV into a DataFrame
@@ -9,7 +10,12 @@ def main():
     validated_df = validate_rawdata_schema(raw_df)
 
     print("Initial validation complete! Ready for transformation.")
-    return validated_df
-
+    
+    # 3. Run the transformation function to clean and transform the data, and save the cleaned data and separate DataFrames
+    transformed_df = transform_data(validated_df) 
+    print("Transformation complete! Ready for final validation.")
+    return transformed_df
+        
+    
 if __name__ == "__main__":
     main()
