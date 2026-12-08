@@ -1,17 +1,22 @@
-from pathlib import path
+from pathlib import Path
 
-#Storing the main directory location 
-Repo_Root = path(__file__).resolve().parent.parent
+Repo_Root = Path(__file__).resolve().parent.parent  #Storing the main directory location 
+Raw_Dir = Repo_Root/"data"/"raw_data" #Storing the sub-directory location 
 
-#Storing the sub-directory location 
-Raw_Dir = Repo_Root/"data"/"raw_data"/
-Cleaned_Dir = Repo_Root/"data"/"processed_data"/
+def get_latest_upload(raw_dir: Path = Raw_Dir) -> Path:
+    #Accessing the file:
+    csv_lst = list(raw_dir.glob("Input_dataset_*.csv"))
+    if not csv_lst:
+        raise FileNotFoundError(f"No CSV files found in {raw_dir}")
 
-#Accessing the file:
-csv_lst = list(Raw_Dir.glob("Input_data_*.csv"))
-if not csv_lst:
-    raise FileNotFoundError(f"No CSV files found in {Raw_Dir}")
+    # Get the file with the highest number in its name
+    File_name = max(csv_lst, key=lambda p: int(p.stem.split("_")[-1]))
+    print(f"Latest uploaded file: {File_name.name}")
+    return File_name
+# We have identified the path or url to the latest uploaded file. 
+# Now we can read it into a pandas DataFrame using the read_csv function.
 
-
-raw_data = max(csv_lst.key=lambda p: p.name)
-print("Processing file: {raw_data.name}")
+try:
+    Raw_Data = get_latest_upload()
+except FileNotFoundError:
+    Raw_Data = None
