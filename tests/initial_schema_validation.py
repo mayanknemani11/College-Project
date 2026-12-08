@@ -1,14 +1,11 @@
-import sys
-import 
-
+from datetime import datetime
 import pandas as pd
 import pandera.pandas as pa
 from pandera.typing import Series
-from pandera.errors import SchemaError
-import pytest
-from src import load
+from pandera.errors import SchemaErrors
+from pathlib import Path
 
-#Variable name with the latest uploaded file is **Raw_Data
+#Variable name with the latest uploaded file's data is **Raw_Data_df
 
 #Check that only the required columns are present in the raw data:
 class Raw_DataSchema(pa.DataFrameModel):
@@ -19,6 +16,7 @@ class Raw_DataSchema(pa.DataFrameModel):
     Blood_Type: Series[str] = pa.Field(alias ="Blood Type",nullable=True)
     Medical_Condition: Series[str] = pa.Field(alias = "Medical Condition",nullable=False)
     Date_of_Admission: Series[str] = pa.Field(alias = "Date of Admission",nullable=True)
+    Doctor: Series[str] = pa.Field(nullable = False)
     Hospital: Series[str] = pa.Field(nullable=False)
     Insurance_Provider: Series[str] = pa.Field(alias = "Insurance Provider",nullable=False)
     Billing_Amount: Series[float] = pa.Field(alias = "Billing Amount", nullable=False)
@@ -28,19 +26,26 @@ class Raw_DataSchema(pa.DataFrameModel):
     Medication: Series[str] = pa.Field(nullable=True)
     Test_Results: Series[str] = pa.Field(alias = "Test Results",nullable=True)
 
-    class Config:
+    class Config: #Note: Must always inside the schema class. 
         strict = True  # Ensure no extra columns are present
         coerce = True  # Coerce data types to the specified types
 
-def test_rawdata_schema():
+def validate_rawdata_schema(a: pd.DataFrame) -> pd.DataFrame:
     # Check for the presence of the latest uploaded file and confirm it's not 0 
-    assert load.Raw_Data is not None and load.Raw_Data.exists(), f"No latest uploaded file found."
-    assert load.Raw_Data.stat().st_size > 0, f"The latest uploaded file is empty: {load.Raw_Data}"
+    assert not a.empty, f"The latest uploaded file is empty."
 
-    Raw_Data_df = pd.read_csv(load.Raw_Data)
-
-    # Validate the raw data against the schema
-    try:
-        Raw_DataSchema.validate(Raw_Data_df)
-    except SchemaError as e:
-        pytest.fail(f"Raw data schema validation failed: {e}")
+    results_log = ""
+    
+    try: # Validate the raw data against the schema in the try block
+        results = Raw_DataSchema.validate(a, lazy = True)
+        results_log = f"Raw data schema validation passed. Validated DataFrame: rows-{len(a)}; columns-{len(a.columns)}"
+        return results
+    except SchemaErrors as e: # Catched the errors that occur while running the function. 
+        results_log = f"Raw data schema validation failed: {e.failure_cases}"
+        raise
+    finally:
+        timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        output_log = Path("data/tests_log/initial_schema_validation_logs.txt")
+        output_log.parent.mkdir(parents=True, exist_ok=True)  # Ensure the directory exists
+        with open(output_log, "a") as log_file:
+            log_file.write(f"{results_log}, {timestamp}, {a.name}\n")

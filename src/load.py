@@ -1,9 +1,10 @@
 from pathlib import Path
+import pandas as pd
 
 Repo_Root = Path(__file__).resolve().parent.parent  #Storing the main directory location 
 Raw_Dir = Repo_Root/"data"/"raw_data" #Storing the sub-directory location 
 
-def get_latest_upload(raw_dir: Path = Raw_Dir) -> Path:
+def get_latest_upload_Path(raw_dir: Path = Raw_Dir) -> Path:
     #Accessing the file:
     csv_lst = list(raw_dir.glob("Input_dataset_*.csv"))
     if not csv_lst:
@@ -17,6 +18,10 @@ def get_latest_upload(raw_dir: Path = Raw_Dir) -> Path:
 # Now we can read it into a pandas DataFrame using the read_csv function.
 
 try:
-    Raw_Data = get_latest_upload()
+    Raw_Data = get_latest_upload_Path()
 except FileNotFoundError:
     Raw_Data = None
+
+def load_raw_data(file_path: Path = Raw_Data) -> pd.DataFrame:
+    Raw_Data_df = pd.read_csv(file_path)
+    return Raw_Data_df
