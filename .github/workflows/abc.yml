@@ -7,8 +7,8 @@ on:
       - "data/raw/**"
   workflow_dispatch: # Lets you trigger the pipeline manually from the Actions tab
 
-permissions:
-  contents: write # Needed only if you commit charts/processed CSVs back to the repo
+#permissions:
+ # contents: write # Needed only if you commit charts/processed CSVs back to the repo
 
 jobs:
   etl-and-visualize:
@@ -39,10 +39,10 @@ jobs:
         run: python -m main
 
       # 5. Generate charts/dashboards from processed CSVs
-      #- name: Generate Visualizations
-      #  env:
-      #   PYTHONPATH: .
-       # run: python -m src.visualize
+      - name: Generate Visualizations
+        env:
+         PYTHONPATH: .
+        run: python -m src.visualize
 
       # 6. Save processed CSVs, validation logs, and charts as downloadable artifacts
       - name: Upload Pipeline Outputs & Charts
@@ -55,11 +55,11 @@ jobs:
           if-no-files-found: warn
 
       # 7. (Optional) Commit updated charts & processed data back to GitHub
-      #- name: Commit generated charts and processed data
-       # run: |
-        #  git config --local user.email "github-actions[bot]@https://github.com"
-         # git config --local user.name "github-actions[bot]"
-          #git add data/processed_data/ reports/figures/
+      - name: Commit generated charts and processed data
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/processed_data/ 
           #git diff --quiet && git diff --staged --quiet || git commit -m "chore: update processed healthcare data and charts [skip ci]"
           #git push
 
