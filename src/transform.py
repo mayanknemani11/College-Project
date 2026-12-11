@@ -1,6 +1,7 @@
 import pandas as pd
 import numpy as np
 from pathlib import Path
+import pyarrow
 
 def _clean_text(series: pd.Series, fill_value: str| None = None) -> pd.Series:
     cleaned = (
@@ -105,7 +106,7 @@ def transform_data(raw_df: pd.DataFrame) -> pd.DataFrame:
     }
 
     for filename,table in outputs.items():
-        table.to_csv(Output_Dir/filename,index=True, index_label="S. No.")
+        table.to_csv(Output_Dir/filename,index=False, index_label="S. No.")
 
 
     print("Data transformation complete.\nCleaned data and separate DataFrames have been saved.")

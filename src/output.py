@@ -29,7 +29,7 @@ Business Requirement -
 		- Spotting revenue leakage (billed vs. realized earnings)
 '''
 def High_Cost_against_Condition(df: pd.DataFrame) -> pd.DataFrame:	
-	df_group = df.groupby(["Medical Condition","Medication"],as_index = False).agg(
+	df_group = df.groupby(["Medical Condition"],as_index = False).agg(
 							Count_of_Patients = ("Billing Amount", "count"),
 							Total_Billed = ("Billing Amount", "sum"),
 							Total_Earning = ("Billing Amount",lambda x:x[x>0].sum()),
@@ -89,7 +89,7 @@ def Length_of_stay_Optimization(df: pd.DataFrame) -> pd.DataFrame:
 							Avg_Stay_Duration = ("Length_of_Stay","mean"),
              				Total_Stay_Duration = ("Length_of_Stay", "sum")
 							)
-
+	df_group["Avg_Stay_Duration"] = df_group["Avg_Stay_Duration"].round().astype("Int64") 
 	df_group = df_group.sort_values(by="Avg_Stay_Duration", ascending=False).reset_index(drop=True)
 	return df_group 
 
@@ -104,11 +104,32 @@ def Length_of_stay_Optimization(df: pd.DataFrame) -> pd.DataFrame:
 3. Clinical Care & Resource Allocation -
 
     3.1 Track Medication & Treatment Patterns:
-        Cross-reference Medical Condition with prescribed Medication (Paracetamol, Ibuprofen, Lipitor, Penicillin, Aspirin) to manage pharmacy inventory and verify treatment consistency.
+        Cross-reference Medical Condition with prescribed 
+		Medication (Paracetamol, Ibuprofen, Lipitor, Penicillin, Aspirin) 
+		to manage pharmacy inventory and verify treatment consistency.
+'''
+def Tracking_medication_treatment(df: pd.DataFrame) -> pd.DataFrame:
+	df_group = df.groupby(["Medical Condition","Medication"],as_index = False).agg(
+								Count_of_Patients = ("Billing Amount", "count"),
+								Total_Billed = ("Billing Amount", "sum"),
+								Avg_Cost = ("Billing Amount","mean"),		
+								)
+		
+	currency_cols = ["Total_Billed","Avg_Cost"]
+	df_group[currency_cols] = df_group[currency_cols].round(2)
+	
+	condtional_group = df_group.groupby("Medication")["Count of Patients"].transform("sum")
+	df_group["Patient Volume"] = ((df_group["Count_of_Patient"]/condtional_group)*100).round(2)
+	return df_group.sort_values(by="Patient Volume",ascending=False)
 
+'''
     3.2 Evaluate Diagnostic Outcomes:
-        Assess the distribution of Test Results (Normal, Abnormal, Inconclusive) by condition and admission type to identify areas where diagnostic accuracy or follow-up protocols need improvement.
+        Assess the distribution of Test Results (Normal, Abnormal, Inconclusive)
+		by condition and admission type to identify areas where
+		diagnostic accuracy or follow-up protocols need improvement.
+'''
 
+'''
 4. Patient Demographics -
 
     4.1 Track Repeat Visits:
