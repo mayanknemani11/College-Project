@@ -17,6 +17,8 @@ def main():
 
     # 4. Release the final output in csv
     Analyzed_output =  main_output(transformed_df)
+    print("Analyzed Results Created.Ready for Visualization.")
+
     return Analyzed_output
    
 if __name__ == "__main__":

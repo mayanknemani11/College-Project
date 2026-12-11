@@ -47,6 +47,6 @@ def validate_rawdata_schema(a: pd.DataFrame) -> pd.DataFrame:
         timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
         output_log = Path("data/tests_log/initial_schema_validation_logs.txt")
         output_log.parent.mkdir(parents=True, exist_ok=True)  # Ensure the directory exists
-        with open(output_log, "a") as log_file:
+        with open(output_log, "a", encoding="utf-8") as log_file:
             log_file.write(f"{results_log}, {timestamp} \n")
             
