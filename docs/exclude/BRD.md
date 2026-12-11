@@ -1,7 +1,7 @@
 __Business Requirements:__
 
 1. Financial & Revenue Cycle Management -
-    1.1. Identify High-Cost Medical Conditions: 
+    1.1. Identify High-Cost Medical Conditions:  
         Determine which medical conditions (Cancer, Diabetes, Obesity, etc.) generate the highest total and average Billing Amount to guide resource allocation and budgeting.
 
     1.2 Evaluate Insurance Provider Reimbursement: 
@@ -27,4 +27,3 @@ __Business Requirements:__
 
     4.1 Track Repeat Visits:
         Standardize patient Name formatting (fixing mixed capitalization) alongside demographics to identify readmission rates for chronic conditions like Diabetes and Hypertension.
-

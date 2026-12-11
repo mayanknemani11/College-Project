@@ -1,0 +1,2001 @@
+S. No.,Name,Blood Type,Doctor,Hospital,Room Number,Admission Type,Medical Condition,Test Results,Medication
+0,Matthew Glover,A-,Brianna Mccoy,Mitchell-Ryan,426,Elective,Cancer,Inconclusive,Aspirin
+1,Tina Frey,B-,Robert Hampton,Ltd Todd,379,Urgent,Hypertension,Normal,Lipitor
+2,Mark Cox,A+,Michelle James,Johnson-Nichols,121,Elective,Diabetes,Inconclusive,Ibuprofen
+3,Bryan Jones,O+,Brandon Sutton,Dean-Smith,176,Elective,Diabetes,Normal,Aspirin
+4,Kelly Williams,A+,Wendy Oliver,"Shaw Taylor, And Khan",131,Emergency,Obesity,Inconclusive,Paracetamol
+5,Aaron Wilson,O+,Victor Dixon,Mercado-Brown,416,Emergency,Obesity,Inconclusive,Aspirin
+6,Samuel Phillips,B+,Rebecca Herring,Powell-Nelson,230,Urgent,Hypertension,Inconclusive,Lipitor
+7,Steven Sullivan,A-,Bill Clark,Nelson-Wilson,208,Urgent,Diabetes,Abnormal,Lipitor
+8,Kelly Harris,O-,Anthony Smith,Cooley-Howell,364,Urgent,Hypertension,Normal,Ibuprofen
+9,Eugene Hoffman,A+,Justin Tapia,Plc Wright,137,Emergency,Cancer,Normal,Aspirin
+10,Chelsea Mendoza,Ab+,Robyn Howard,Willis Plc,376,Urgent,Cancer,Inconclusive,Aspirin
+11,Phillip Wallace,A+,William Taylor,"And Edwards Brown Murphy,",406,Elective,Hypertension,Normal,Ibuprofen
+12,Brett Griffin,A+,David Perry,Nelson-Drake,230,Urgent,Asthma,Inconclusive,Paracetamol
+13,Antonio Barnes,Ab+,Sarah Becker,Stewart-Daniel,202,Urgent,Obesity,Inconclusive,Aspirin
+14,Kimberly Williams,A-,Jessica Washington,"Miller And Perez Wood,",352,Emergency,Asthma,Inconclusive,Ibuprofen
+15,James Benson,O+,Jennifer Webster,Ltd Simmons,425,Urgent,Arthritis,Normal,Paracetamol
+16,Frederick Mcfarland,B+,Carrie Li,"And Simmons Lopez Chavez,",207,Emergency,Asthma,Inconclusive,Paracetamol
+17,Justin Long,Ab-,Jay Moore,Ltd Carson,156,Elective,Asthma,Normal,Ibuprofen
+18,Abigail Tucker,B+,Christopher Avery,Perry And Sons,480,Elective,Cancer,Normal,Paracetamol
+19,Amy Powers,B+,Dr. Michael Patrick,Kelly Llc,493,Urgent,Hypertension,Inconclusive,Ibuprofen
+20,Michael Gonzalez,A-,Gregory Jenkins,Morris-Fox,497,Urgent,Cancer,Inconclusive,Ibuprofen
+21,Michael Williams,Ab-,Kenneth Vargas,"Richmond, And Williams Cabrera",327,Urgent,Cancer,Normal,Lipitor
+22,Donna Melendez,O-,Michelle Anderson,Ltd George,393,Elective,Hypertension,Abnormal,Aspirin
+23,Ann Fitzgerald,O+,Amber Schaefer,"Ramirez, Owens And Evans",203,Emergency,Cancer,Normal,Penicillin
+24,Keith Wilson,Ab+,Ryan Andersen,Sparks Plc,366,Urgent,Asthma,Normal,Penicillin
+25,Brandi Cross,B+,Mr. Matthew Howell,"Ewing Carr Watson, And",484,Urgent,Asthma,Normal,Ibuprofen
+26,Ashley Rogers,Ab-,Joshua Evans,Smith-Hoffman,165,Emergency,Arthritis,Normal,Penicillin
+27,Shawn Ramirez,B+,William Mcdonald,"Frey And Wise, Mendez",265,Elective,Hypertension,Inconclusive,Paracetamol
+28,Johnny Jenkins,A+,Heather Lopez,Lyons Plc,137,Emergency,Diabetes,Normal,Ibuprofen
+29,Regina Mitchell,O+,Melanie Ortiz,Inc Pruitt,132,Elective,Cancer,Inconclusive,Lipitor
+30,Michael Stevens,A-,Timothy Wood,"Hernandez Brown, And Norman",160,Emergency,Arthritis,Abnormal,Ibuprofen
+31,Megan Reese,O+,Bonnie Johnson,"Weeks, Carey Johnson And",317,Urgent,Obesity,Inconclusive,Aspirin
+32,Kaitlyn Vazquez,Ab-,Heather Jensen,Stein-Smith,397,Elective,Arthritis,Inconclusive,Lipitor
+33,Jason Ross,O-,Cassandra Carroll,"Cole Dawson And King,",441,Emergency,Arthritis,Inconclusive,Aspirin
+34,Andrew Black,B+,Kelly Davis,Jordan-Combs,231,Emergency,Cancer,Normal,Penicillin
+35,Terrence Richard,Ab+,Jeremy Vaughn,Jones-Buchanan,363,Urgent,Hypertension,Inconclusive,Lipitor
+36,Sharon Chapman,A-,Bradley Bryant,Miller Plc,357,Emergency,Cancer,Inconclusive,Aspirin
+37,Sharon Goodwin,A+,Anthony Ramirez,"Jackson Parks, And Hickman",263,Emergency,Arthritis,Abnormal,Penicillin
+38,Matthew Watts,B+,Tiffany Dickerson,Sons Allison And,434,Urgent,Asthma,Inconclusive,Penicillin
+39,Bruce Le,O-,Brett Snyder,Hunter-Vincent,272,Urgent,Obesity,Normal,Aspirin
+40,Benjamin Bernard,Ab+,Alexis Garrison,"Chen, And Avery Green",418,Elective,Cancer,Abnormal,Paracetamol
+41,Robert Tucker,B-,Rachel Miranda,Hunter Llc,450,Urgent,Diabetes,Inconclusive,Lipitor
+42,Sarah Morris,B-,William Fisher,Cunningham-Stephens,155,Emergency,Diabetes,Normal,Paracetamol
+43,Adrienne Oneal,Ab+,Dennis Gregory,Fox Plc,409,Urgent,Asthma,Normal,Aspirin
+44,Kevin Marshall,Ab+,Matthew Medina,"Moore Morris Martinez, And",108,Elective,Diabetes,Inconclusive,Paracetamol
+45,Jessica Evans,A-,Jennifer Lopez,Lyons-Hickman,196,Elective,Diabetes,Inconclusive,Paracetamol
+46,Robert Grant,O-,Maria Spencer,"And Hall Little Moon,",338,Elective,Obesity,Abnormal,Paracetamol
+47,Jonathan Clarke,O+,Molly Rios,French Ltd,146,Emergency,Cancer,Inconclusive,Ibuprofen
+48,James Bryan,Ab+,Danielle Shields,"And Henderson Kline Barnett,",228,Urgent,Asthma,Inconclusive,Ibuprofen
+49,Julie Harvey,B-,Tammy Wilson,Walton Inc,387,Elective,Asthma,Abnormal,Aspirin
+50,Kevin Glass,O-,Tyler Henry,Hernandez Plc,429,Elective,Arthritis,Normal,Aspirin
+51,Lucas Charles,A-,Theresa Brown,Cruz-Fritz,455,Emergency,Obesity,Inconclusive,Lipitor
+52,Jimmy Arnold,B-,Roger Brown,Lewis-Greene,116,Emergency,Asthma,Inconclusive,Penicillin
+53,William Herrera,O-,Jennifer Paul,Perry-Hayes,481,Emergency,Asthma,Inconclusive,Penicillin
+54,Bradley Pham,Ab+,Alexandra Ramos,Meyers-Hicks,137,Urgent,Obesity,Normal,Ibuprofen
+55,Paula Montoya,O+,Michelle Gilbert,Nicholson-Perez,491,Urgent,Diabetes,Abnormal,Aspirin
+56,Karen Ferguson,O+,Teresa Carroll,Thompson-Jones,177,Urgent,Obesity,Abnormal,Paracetamol
+57,Kimberly Nelson,B-,Russell Miles,Shaw-Mullins,142,Urgent,Arthritis,Abnormal,Lipitor
+58,Joseph Brooks,O-,David Gonzalez,Plc Williams,113,Urgent,Cancer,Normal,Aspirin
+59,Caleb Branch,B-,Nina Stephens,Bradshaw-Meadows,352,Elective,Asthma,Abnormal,Aspirin
+60,Christopher Thomas,Ab+,Angela Richard,Llc Ferrell,350,Emergency,Hypertension,Normal,Paracetamol
+61,Jeremy Barrett,A+,Andrew Collins,Weaver-Figueroa,242,Emergency,Cancer,Abnormal,Ibuprofen
+62,Richard Sanchez,B+,Meghan Mccullough,Hill-Bowman,285,Urgent,Cancer,Abnormal,Penicillin
+63,Anthony Ray,O-,Antonio Mcdonald,Fuller-Gilbert,204,Emergency,Asthma,Abnormal,Aspirin
+64,Benjamin Taylor,A+,Anthony Robinson,"Davis Garcia, And Gay",389,Emergency,Diabetes,Normal,Paracetamol
+65,Jamie Lamb,A-,Dawn Ward,Cole-Montgomery,314,Urgent,Obesity,Inconclusive,Aspirin
+66,Dustin Mclaughlin,A-,Sarah Patterson,Group Owens,447,Elective,Asthma,Inconclusive,Ibuprofen
+67,Teresa Green,O-,Daniel Livingston,Plc Brooks,364,Emergency,Asthma,Normal,Aspirin
+68,Cody Mahoney,B-,Randy Shea,"Massey, And Snyder Bell",111,Elective,Obesity,Abnormal,Penicillin
+69,Molly Mendez,O+,Kathryn Humphrey,Ltd Malone,304,Emergency,Hypertension,Abnormal,Lipitor
+70,Amy Thomas,A+,John Cruz,Martinez-Potter,252,Urgent,Arthritis,Inconclusive,Ibuprofen
+71,William Smith,B+,Amy Taylor,Mckenzie-Miller,302,Urgent,Diabetes,Abnormal,Ibuprofen
+72,Richard York,O-,Steven Morales,Garcia-Farmer,339,Emergency,Obesity,Inconclusive,Penicillin
+73,Megan Paul,O+,Paula Anderson,Plc Richard,246,Elective,Arthritis,Inconclusive,Lipitor
+74,Joshua Davis,O-,Lisa Horne,Jones-Johnson,287,Elective,Obesity,Inconclusive,Ibuprofen
+75,Samuel Reed,Ab+,Ashley Johnston,Stephenson-Cruz,334,Elective,Asthma,Abnormal,Penicillin
+76,Joshua Anderson,A+,Patricia Cole,"Taylor And Scott Bowman,",453,Elective,Hypertension,Abnormal,Penicillin
+77,Andrew Marshall,Ab+,Robert Garcia,Anderson-Cox,362,Emergency,Arthritis,Abnormal,Penicillin
+78,Joan Miller,A+,Cynthia Wright,Inc Garcia,158,Elective,Hypertension,Abnormal,Ibuprofen
+79,Kristin Fry,B-,Phillip Harris,Harper Ltd,314,Emergency,Hypertension,Inconclusive,Aspirin
+80,Jasmine Oliver,A-,Christopher Johnson,Smith-Mack,267,Emergency,Arthritis,Abnormal,Aspirin
+81,Tracy Johnson,O+,Lisa Gonzales,Inc Moore,363,Elective,Hypertension,Inconclusive,Lipitor
+82,Dalton Davis,A+,Jessica Page,"Jones, Walker Moore And",138,Elective,Obesity,Normal,Aspirin
+83,Johnny Gallegos,B+,Timothy Salazar,Greene-Garrett,462,Emergency,Diabetes,Abnormal,Lipitor
+84,Christopher Aguilar,O+,Tamara Mckee,Simpson-Brown,145,Urgent,Diabetes,Inconclusive,Ibuprofen
+85,Lauren Reed,A-,Brittney Roberson,Fritz-Cox,331,Urgent,Diabetes,Normal,Aspirin
+86,Kimberly Carpenter,B+,Robert Mack,Sanchez-Lopez,404,Elective,Obesity,Inconclusive,Ibuprofen
+87,Cheryl Herrera,A-,Larry Boyd,"Cooper Gomez, And Simmons",149,Urgent,Obesity,Normal,Ibuprofen
+88,Maria Reed,B+,Michelle Jackson,Hodge-Thomas,353,Urgent,Obesity,Inconclusive,Aspirin
+89,Eric Henderson,A-,Allison Stone,"And Wright, Coffey Eaton",212,Elective,Asthma,Abnormal,Aspirin
+90,Jennifer Grimes,O+,William Gillespie,Johnson-Gutierrez,130,Elective,Asthma,Normal,Ibuprofen
+91,Samantha Nguyen,Ab+,Wayne Morales,"Ward, And Clarke Ayala",428,Elective,Diabetes,Abnormal,Aspirin
+92,Elizabeth Wang,Ab-,David Johnson,"Little Moore, Ellis And",415,Emergency,Diabetes,Abnormal,Paracetamol
+93,Jason Young,B-,Mark Mcknight,Inc Jackson,388,Emergency,Cancer,Abnormal,Ibuprofen
+94,John Smith,Ab-,Anthony Huff,And Sons Alexander,152,Elective,Diabetes,Inconclusive,Aspirin
+95,Jill Fritz,A+,Gregory Burke,Ltd Owens,376,Elective,Arthritis,Normal,Ibuprofen
+96,Kathryn Rowe,Ab-,Jerry Walker,King-Powell,320,Elective,Cancer,Inconclusive,Lipitor
+97,Paul Ross,A-,Deborah Kennedy,Small-Simmons,387,Urgent,Hypertension,Normal,Paracetamol
+98,Jessica Orozco,A-,Daniel Rose,"Figueroa Gibson Hess, And",110,Emergency,Diabetes,Normal,Lipitor
+99,Lauren Dixon,Ab+,Denise Richardson,Torres-Jones,370,Emergency,Hypertension,Normal,Aspirin
+100,Jennifer Navarro,Ab-,Nicholas Wolf,Trujillo-Newman,446,Elective,Arthritis,Abnormal,Paracetamol
+101,Victoria Anderson,B+,Sandra Hanson,"Taylor Hughes And Smith,",237,Urgent,Cancer,Normal,Aspirin
+102,Blake Hayes,B-,Carrie Fisher,Friedman-Smith,262,Urgent,Hypertension,Abnormal,Lipitor
+103,Joshua Williamson,B-,Wendy Ramos,"And Huff Reeves, Dennis",369,Urgent,Diabetes,Abnormal,Aspirin
+104,Marie Wilkins,O-,Douglas Martinez,Lopez-Wilson,135,Urgent,Hypertension,Normal,Penicillin
+105,Trevor Hall,Ab-,Chad Johnson,Ltd Montes,104,Emergency,Hypertension,Abnormal,Penicillin
+106,Tamara Todd,O-,Johnny Reed,Bradford-Andrews,376,Emergency,Obesity,Normal,Aspirin
+107,Stephanie Palmer,B+,Clinton Edwards,Walker Ltd,468,Elective,Obesity,Normal,Ibuprofen
+108,Isaiah Richardson,O+,Steven Hubbard,Mcintyre-Beasley,301,Emergency,Diabetes,Inconclusive,Aspirin
+109,Paul Watkins,O+,Gary Kerr,Nelson And Sons,483,Emergency,Diabetes,Inconclusive,Penicillin
+110,Allison Crosby,O-,Anna Gallagher,"Williams, Lopez David And",460,Urgent,Cancer,Abnormal,Lipitor
+111,Matthew Williamson,A+,Christian Richardson,King-Fowler,484,Emergency,Cancer,Normal,Aspirin
+112,Melissa Maynard,Ab-,Maria Parker,Herrera-Vance,491,Elective,Diabetes,Inconclusive,Lipitor
+113,Tara Li,O+,Kurt Flowers,Pratt Inc,130,Emergency,Cancer,Inconclusive,Aspirin
+114,Kayla Clark,B+,Chris Klein,Butler Group,402,Urgent,Obesity,Abnormal,Ibuprofen
+115,Carla Gonzalez,Ab-,Richard Mejia,"Jimenez, And Miller Perry",396,Urgent,Cancer,Inconclusive,Paracetamol
+116,Jeremy Nelson,A-,Christopher Williams,Humphrey Ltd,294,Urgent,Cancer,Normal,Penicillin
+117,Andrew James,Ab+,Ann Sheppard,"Rogers Chen Gordon, And",450,Urgent,Obesity,Abnormal,Lipitor
+118,Melissa Rodriguez,O-,Sherry Cisneros,Green Sons And,422,Urgent,Arthritis,Abnormal,Aspirin
+119,Jeremiah Martinez,A+,Wendy Moreno,"And Johnson Perez, Hernandez",220,Elective,Cancer,Normal,Aspirin
+120,Tyler Brewer,O+,Brian Farmer,Mosley Ltd,482,Emergency,Hypertension,Inconclusive,Aspirin
+121,Carrie Obrien,A-,Jason Torres,"And Franklin Moore Campbell,",207,Urgent,Arthritis,Normal,Penicillin
+122,Deborah Davis,A+,Joshua Schwartz,Plc Conner,449,Urgent,Diabetes,Inconclusive,Aspirin
+123,Michelle Lopez,O-,Shawn Hicks,And Sons Wright,174,Urgent,Cancer,Abnormal,Ibuprofen
+124,Kathryn Boyd,O+,Chelsea Hester,Harris-Farrell,292,Emergency,Asthma,Abnormal,Paracetamol
+125,Stacey Huffman,O+,Caitlin Romero,Barrett Plc,479,Urgent,Diabetes,Inconclusive,Penicillin
+126,Kathryn Young,O+,Todd Lowe,"Smith And Delacruz, Poole",384,Emergency,Diabetes,Normal,Lipitor
+127,Brittney Weiss,O-,Brooke Hill,Newman-Martinez,249,Elective,Hypertension,Abnormal,Paracetamol
+128,Jamie Doyle,Ab+,Brian Callahan,Floyd-Hayes,389,Elective,Cancer,Abnormal,Paracetamol
+129,Jesse Weber,B+,Paul Jones,"And Anderson, Berry Franklin",210,Urgent,Diabetes,Inconclusive,Aspirin
+130,Eric Taylor,O+,Robert Jones,"Rice And Ochoa Parker,",136,Elective,Cancer,Normal,Lipitor
+131,Courtney Jones,A-,Henry Cardenas,And Lopez Sons,281,Elective,Arthritis,Abnormal,Penicillin
+132,James Hudson,O+,William Cohen,Sullivan Group,256,Elective,Obesity,Normal,Penicillin
+133,Thomas Sharp,B+,Cheryl Gonzalez,Llc Mason,410,Emergency,Arthritis,Inconclusive,Penicillin
+134,Wesley Harrington,Ab-,Jennifer Hartman,Bryan Inc,346,Emergency,Asthma,Abnormal,Aspirin
+135,Wendy Long,A+,Susan Hansen,"And Ross, Crosby Caldwell",254,Urgent,Diabetes,Normal,Lipitor
+136,Douglas Farley,Ab-,Dennis Torres,Llc Baker,320,Urgent,Diabetes,Normal,Penicillin
+137,Dana Hardy,A-,Pamela Hayes,Gonzalez Sons And,191,Emergency,Hypertension,Inconclusive,Penicillin
+138,Margaret Klein,A+,Antonio Torres,Fritz-Evans,267,Emergency,Hypertension,Normal,Ibuprofen
+139,Kristen Anderson,B+,James Parker,And May Sons,234,Elective,Asthma,Inconclusive,Lipitor
+140,Julia Edwards,B-,Chad Newman,Dawson-Williams,233,Emergency,Asthma,Normal,Ibuprofen
+141,Kevin Powell,O+,Raven Lewis,"Bishop, Wright And Wright",468,Urgent,Arthritis,Abnormal,Aspirin
+142,Charles Gonzalez,O+,Olivia Hill,Reed-Guzman,408,Elective,Asthma,Normal,Aspirin
+143,Megan Bass,Ab+,Phillip Huff,Patrick-White,213,Urgent,Arthritis,Abnormal,Paracetamol
+144,Dr. Christine Patel,O-,David Lynch,"Chavez Kennedy, And Hensley",181,Emergency,Arthritis,Normal,Ibuprofen
+145,Ricardo Miller,O+,Gregory Martin Md,Ltd Vaughn,108,Urgent,Cancer,Normal,Ibuprofen
+146,Dennis Melendez,O+,Kristen Woods,Hill-Rogers,204,Emergency,Diabetes,Normal,Lipitor
+147,Kelly Rios,O-,Karl Bennett,"Green, Silva Singleton And",287,Elective,Cancer,Inconclusive,Penicillin
+148,Kerri Caldwell,O-,Michael Burns,Plc Dorsey,210,Elective,Cancer,Abnormal,Lipitor
+149,Dana Potter,B+,Samuel Navarro,Jones Ltd,137,Urgent,Hypertension,Normal,Paracetamol
+150,Paul Harris,Ab+,Steven Mack,Group Brown,231,Elective,Obesity,Abnormal,Paracetamol
+151,Brian Wilson,A-,Gary Yang,Martinez-Gonzalez,429,Elective,Arthritis,Normal,Lipitor
+152,Claudia Garcia,B+,Travis Garcia,"Acosta Weeks Yates, And",296,Emergency,Obesity,Normal,Ibuprofen
+153,Timothy Sanchez,A-,Mrs. Olivia Wood Dvm,"Cobb Rubio, Williamson And",310,Elective,Asthma,Inconclusive,Ibuprofen
+154,Sharon Jenkins Dvm,Ab+,Jeremy Baker,Black Llc,406,Elective,Diabetes,Inconclusive,Penicillin
+155,Kimberly Contreras,B+,Glenda Delgado,Clayton Llc,386,Urgent,Obesity,Normal,Ibuprofen
+156,Leah Mercer,B-,Margaret Peterson,"And Fleming, Brown Short",452,Urgent,Diabetes,Inconclusive,Penicillin
+157,Jamie Duran,O-,Richard Rodriguez,Sons And Dominguez,381,Emergency,Asthma,Normal,Penicillin
+158,Denise Mcguire,Ab-,Thomas Hamilton,Monroe-Morris,442,Urgent,Arthritis,Inconclusive,Ibuprofen
+159,Kevin Kim,A+,Mackenzie Hammond,"Brown, Stevens Tran And",146,Elective,Cancer,Inconclusive,Aspirin
+160,Julie White,O-,Miranda Fry,Gibson Ltd,455,Urgent,Asthma,Normal,Ibuprofen
+161,Anthony House,O+,Michael Brown,Miller-Robinson,338,Elective,Hypertension,Normal,Paracetamol
+162,Mary Flores,A-,Diana Willis,"Ferguson And Benton, Moore",150,Urgent,Obesity,Abnormal,Ibuprofen
+163,Michael Robinson,O+,James Crawford,Plc Brooks,129,Emergency,Arthritis,Normal,Ibuprofen
+164,Oscar Brown,Ab-,Heidi Estrada,"Brown Cochran And Murphy,",281,Emergency,Hypertension,Abnormal,Aspirin
+165,Michael Jensen,A+,Eric Colon,Rangel-Barton,118,Elective,Diabetes,Inconclusive,Penicillin
+166,Erica Anderson,Ab-,Wendy Flores,"Andrade, Johnson Watts And",391,Emergency,Cancer,Inconclusive,Ibuprofen
+167,Ryan Hoffman,O+,Danielle Lee,"Reynolds And Ward, Wise",212,Urgent,Arthritis,Inconclusive,Ibuprofen
+168,Shannon Gay,O-,Lucas Lewis,Clark-Stewart,493,Urgent,Asthma,Normal,Aspirin
+169,Andrew Morgan,B+,Anna Chapman,Smith-Prince,392,Urgent,Asthma,Normal,Penicillin
+170,Michael Rice,A-,Gabriel Booker,Inc Navarro,309,Urgent,Diabetes,Normal,Paracetamol
+171,Charles Knapp,A+,Andrew Whitehead,Mcclure-Sparks,267,Elective,Asthma,Abnormal,Aspirin
+172,Amanda Swanson,Ab+,Suzanne Butler,Reyes-Gutierrez,146,Elective,Hypertension,Normal,Paracetamol
+173,Barbara Khan,O+,Julie Henderson,"Stevens, Hudson And Simmons",197,Emergency,Hypertension,Abnormal,Penicillin
+174,Michael Wilson,O+,Linda Rogers,Fowler Ltd,244,Urgent,Asthma,Abnormal,Aspirin
+175,Elizabeth Moran,A+,Jeffrey Chandler,"Powers Wyatt And Underwood,",297,Urgent,Asthma,Inconclusive,Penicillin
+176,Jeffery Ibarra,B-,Melissa Shields,And Lawson Sons,248,Emergency,Hypertension,Inconclusive,Penicillin
+177,Alyssa Mendoza,Ab+,Renee Wilson,"And Huang, Alvarez Gray",447,Urgent,Hypertension,Normal,Ibuprofen
+178,Nicole Jackson,A-,Joshua Gill,Llc Miller,414,Elective,Cancer,Inconclusive,Lipitor
+179,David Nelson,O+,Stephanie Smith,Brown-Zimmerman,314,Urgent,Hypertension,Normal,Paracetamol
+180,Howard Taylor,O-,Patricia Munoz,Thomas-Schneider,390,Elective,Hypertension,Abnormal,Paracetamol
+181,Mr. Brandon Bernard,B-,Amanda Richardson,Hayden-Day,260,Elective,Asthma,Abnormal,Paracetamol
+182,Patrick White,A-,Samantha Baker,"Perkins And Gomez Collins,",342,Elective,Obesity,Inconclusive,Paracetamol
+183,Madison Lee,Ab-,Jeffrey Nguyen,Sons And Drake,431,Urgent,Cancer,Inconclusive,Paracetamol
+184,Robin Lopez,O+,Mary Gordon,"And Lopez Dean, Rowland",332,Urgent,Asthma,Abnormal,Ibuprofen
+185,Marcus King,A-,Brian Nelson,Hays Inc,286,Urgent,Diabetes,Abnormal,Lipitor
+186,Bill Cunningham,Ab+,Erica Mckay,Bridges-Anthony,157,Emergency,Cancer,Normal,Penicillin
+187,Jason Gonzales,A+,Jessica Cox,Sons Wood And,114,Emergency,Arthritis,Normal,Lipitor
+188,Thomas Davis,B-,Philip Rhodes,"Carter Lowe Benitez, And",429,Emergency,Diabetes,Normal,Aspirin
+189,April Dean,Ab+,Kenneth Jackson,"Floyd, And Johnson Miller",169,Urgent,Obesity,Abnormal,Penicillin
+190,David Barnett,O+,Deanna Kim,"Willis Stewart, And Warner",438,Emergency,Asthma,Normal,Penicillin
+191,Rhonda Griffin,A+,David Hardin,Haas Ltd,438,Elective,Obesity,Inconclusive,Lipitor
+192,Rachel Lewis,O+,Adrian Swanson,"And Gonzalez Smith, Arnold",455,Elective,Hypertension,Abnormal,Penicillin
+193,Michael Arnold,Ab-,Cole Young,Bennett-Wheeler,292,Emergency,Obesity,Inconclusive,Ibuprofen
+194,Andrew Nguyen,Ab+,Jennifer Sims,Cox-Johnson,122,Elective,Cancer,Inconclusive,Ibuprofen
+195,Julie Williams,A-,April Noble,Bruce-Preston,230,Elective,Asthma,Abnormal,Aspirin
+196,Robert West,O-,Jeffrey Caldwell,Walton-Thomas,404,Urgent,Diabetes,Inconclusive,Penicillin
+197,Ryan Gill,B+,Andrew Moore,Bishop Ltd,136,Elective,Diabetes,Abnormal,Aspirin
+198,David Smith,B+,Michael Garcia,Moore-Walker,180,Urgent,Obesity,Abnormal,Ibuprofen
+199,Tyler Austin,Ab+,Allison Mullen,"Davis Petersen, And Colon",161,Emergency,Arthritis,Abnormal,Aspirin
+200,Douglas Rivas,B-,Rachel Underwood,Pace-Peterson,177,Elective,Cancer,Normal,Lipitor
+201,Julia Lloyd,Ab+,Tony Casey,"Beck, Malone Braun And",147,Elective,Obesity,Normal,Aspirin
+202,Mary Watkins,A-,Sean Avila,Boyle Plc,121,Elective,Asthma,Abnormal,Penicillin
+203,Lucas Jones,O-,Erin Thomas,And Tate Sons,172,Urgent,Hypertension,Inconclusive,Aspirin
+204,Joshua Rodriguez,O+,Sarah Porter,"Alexander Simmons And Martinez,",188,Emergency,Asthma,Inconclusive,Penicillin
+205,Edward Reed,Ab-,Luis Pierce,Johnson Plc,209,Emergency,Asthma,Inconclusive,Penicillin
+206,Lindsay Elliott,B-,Jessica Williams,"Byrd Moore, And Norton",151,Emergency,Asthma,Inconclusive,Penicillin
+207,Brandi Sullivan,O+,Vanessa Smith,Padilla Sons And,452,Urgent,Asthma,Abnormal,Aspirin
+208,Susan Coleman,O+,Lisa Williams,"And Lane Jones, Hill",422,Emergency,Arthritis,Normal,Ibuprofen
+209,Kelly Johnson,O+,Anthony Brown,Carlson-Delacruz,183,Urgent,Asthma,Inconclusive,Paracetamol
+210,Victoria Ford,Ab+,Ronald Dawson,Joseph Inc,110,Elective,Diabetes,Normal,Aspirin
+211,Maria Ballard,Ab-,Rose Sanders,And Martin Sons,202,Emergency,Diabetes,Abnormal,Lipitor
+212,Benjamin Chandler,Ab+,Kristine Buchanan,Ramirez Inc,119,Elective,Cancer,Abnormal,Lipitor
+213,Andrea Moody,Ab-,Michelle Lam,"Williams And Nunez Mccullough,",490,Urgent,Asthma,Inconclusive,Paracetamol
+214,Michele Smith,O-,Kayla Acosta,"And Orozco Henry Harris,",366,Urgent,Hypertension,Normal,Ibuprofen
+215,Clinton Bauer,B+,Wayne Robbins,Ruiz-Schroeder,172,Emergency,Arthritis,Normal,Paracetamol
+216,Meredith Ross,Ab-,Jessica Kelly,Williams Plc,307,Urgent,Obesity,Normal,Aspirin
+217,Steven Allen,B+,Catherine Dunn,"And Wilson Swanson, Griffin",126,Urgent,Hypertension,Abnormal,Aspirin
+218,Andrew Tran,O-,Lucas Rodriguez,"And Ryan, Browning Vargas",234,Emergency,Arthritis,Normal,Aspirin
+219,Charles Olsen,Ab-,Jessica Snyder,Hensley-Ward,264,Urgent,Obesity,Abnormal,Paracetamol
+220,Andrew Gonzalez,B+,Kimberly Rogers,Carlson-Perry,378,Emergency,Obesity,Abnormal,Ibuprofen
+221,Nicole Carpenter,B-,Elizabeth James,Sanchez Group,278,Emergency,Arthritis,Abnormal,Ibuprofen
+222,George Larsen,A-,Juan Kelley,"Wilson And Thomas, Anderson",361,Elective,Hypertension,Abnormal,Ibuprofen
+223,Colleen Harris,O-,Morgan Douglas,And Robinson Sons,112,Elective,Hypertension,Abnormal,Aspirin
+224,Steven Beck,B-,Erica Fields,Adams-Bass,436,Urgent,Obesity,Abnormal,Aspirin
+225,Andrew Smith,A+,Robert Griffin,"Wright And Hart Brown,",203,Elective,Cancer,Inconclusive,Paracetamol
+226,Joseph Wang,O+,Jennifer Davis,Ltd Jackson,174,Elective,Asthma,Abnormal,Aspirin
+227,Monica Silva,Ab-,Lisa Jones,"Hall Sullivan And Hernandez,",276,Elective,Obesity,Abnormal,Penicillin
+228,Carrie Peterson,B-,Eric Bean,Camacho Plc,179,Urgent,Hypertension,Abnormal,Ibuprofen
+229,Leon Smith,A+,Janice Smith,"Duran Navarro Torres, And",263,Elective,Diabetes,Normal,Penicillin
+230,Richard Juarez,Ab-,Robert Ray,Inc Miller,181,Emergency,Hypertension,Normal,Paracetamol
+231,Natalie Velez,A+,Brian Pennington,Morris-Taylor,457,Urgent,Diabetes,Normal,Lipitor
+232,Brenda Rogers,B+,Cody Hernandez,Ross-Coleman,180,Emergency,Asthma,Abnormal,Lipitor
+233,Maria Ramirez,Ab-,Ashley Lynch,"Moses Nunez, Gray And",314,Elective,Hypertension,Inconclusive,Ibuprofen
+234,Kelly Clay,Ab-,James Ryan,Cohen Llc,311,Elective,Hypertension,Inconclusive,Aspirin
+235,Michelle Vega,A-,Dr. Thomas Chan Jr.,"Webb Daniel, Turner And",282,Elective,Arthritis,Inconclusive,Ibuprofen
+236,Misty Tate,A+,John Rivera,"Hawkins Davidson Oliver, And",231,Urgent,Cancer,Inconclusive,Lipitor
+237,William Ferrell,A-,Jose Page,"And Foley, Jones Harris",299,Emergency,Asthma,Normal,Ibuprofen
+238,Donna Turner,Ab-,Amber Thomas,"Berger Sanford And Dennis,",162,Elective,Arthritis,Inconclusive,Lipitor
+239,Garrett Stanley,Ab-,Kenneth Sweeney,Martin Inc,333,Emergency,Diabetes,Inconclusive,Ibuprofen
+240,Robert Cameron,Ab-,Toni Gonzalez,Fitzgerald And Sons,206,Elective,Arthritis,Abnormal,Ibuprofen
+241,Emily Brown,B-,Sarah Chan,Ltd Fisher,421,Urgent,Diabetes,Abnormal,Lipitor
+242,Susan Young,B-,Lindsay Castaneda,"Jackson Robinson And Walsh,",132,Elective,Arthritis,Inconclusive,Aspirin
+243,William Brewer,B+,Brittany Diaz,"Hunter And White, Campos",116,Urgent,Obesity,Inconclusive,Penicillin
+244,David Becker,O-,Connie Larsen,"Smith, Sanchez Zuniga And",260,Emergency,Arthritis,Abnormal,Penicillin
+245,Matthew Smith,Ab-,Lee Colon,Martinez-Sellers,212,Emergency,Hypertension,Inconclusive,Aspirin
+246,Richard Moore,B+,Dr. Jacob Aguilar,Blevins Group,304,Emergency,Hypertension,Abnormal,Penicillin
+247,Robert Hahn,Ab+,Charles Oconnell,"Kim Hodge Hansen, And",102,Elective,Diabetes,Abnormal,Lipitor
+248,Christopher Clark,O-,James Thomas,"Wu, Carey Sexton And",490,Urgent,Asthma,Normal,Lipitor
+249,Kim Rogers,O-,Carla Davis,Conner-Hayes,381,Emergency,Cancer,Abnormal,Lipitor
+250,Deanna Fitzgerald,Ab+,Leslie Hernandez,"Wright, Friedman And Franklin",253,Emergency,Obesity,Abnormal,Aspirin
+251,Christina Moore,Ab-,William Howe,Schultz-Sloan,500,Elective,Arthritis,Normal,Paracetamol
+252,Allen Sanders,A-,Daniel Davenport,Mejia-Beard,431,Emergency,Arthritis,Normal,Lipitor
+253,Renee Myers,B+,Michael Taylor,"Long, And Richards Nelson",172,Emergency,Diabetes,Inconclusive,Aspirin
+254,Sydney Price,Ab+,Arthur White,Zimmerman-Smith,355,Elective,Asthma,Abnormal,Aspirin
+255,John Moore,Ab+,Bryan Goodman,Miller Llc,150,Urgent,Diabetes,Abnormal,Paracetamol
+256,Katelyn Armstrong,Ab+,Michael Schultz,Ali Plc,306,Urgent,Diabetes,Inconclusive,Penicillin
+257,Kristin Martinez,Ab-,Anna Moody,"And Blackburn Huff, Rios",474,Emergency,Obesity,Normal,Penicillin
+258,Edward Mitchell,B+,Charles Webb,"Roberts Hale And Wilson,",229,Emergency,Arthritis,Inconclusive,Penicillin
+259,Stephanie Garrett,B-,Christopher Lynn,Inc Harper,440,Emergency,Arthritis,Abnormal,Penicillin
+260,Nicole Gay,O-,Diane Cobb,George-Smith,346,Emergency,Arthritis,Normal,Penicillin
+261,Courtney Edwards,B+,Kimberly Woodward,Cooper-Bishop,249,Elective,Asthma,Abnormal,Lipitor
+262,Phillip Alvarez,A-,Crystal Williams,Daugherty Group,168,Elective,Hypertension,Inconclusive,Paracetamol
+263,Mr. Brent Nguyen,A-,John Williams,Ltd Stephens,373,Elective,Obesity,Normal,Paracetamol
+264,Barbara Webb,O+,Lisa Moreno Phd,Sanchez-Lewis,257,Emergency,Diabetes,Normal,Penicillin
+265,Elizabeth Hill,O+,Steven Nicholson,Haney-Nielsen,304,Elective,Cancer,Normal,Aspirin
+266,Maurice Carpenter,B-,Jonathan Morris,Sims-Crawford,174,Emergency,Diabetes,Normal,Lipitor
+267,Carolyn Robbins,O-,Crystal Carrillo,Mccormick-Rodriguez,390,Urgent,Arthritis,Normal,Aspirin
+268,Amanda Beck,O+,Cindy Gibson,Group Thornton,390,Emergency,Cancer,Inconclusive,Lipitor
+269,Aaron Trevino,O-,Rita Rivera,Hill Group,354,Emergency,Arthritis,Inconclusive,Lipitor
+270,James Good,B+,Maxwell Andrews,Nguyen-Johnson,458,Elective,Cancer,Normal,Penicillin
+271,Brent Nelson,Ab-,Lisa Foster,"Foster And Sharp, Silva",482,Emergency,Hypertension,Abnormal,Aspirin
+272,Dorothy Doyle,A+,Bryan Ross,Group Bradley,121,Elective,Asthma,Inconclusive,Lipitor
+273,Lynn Moore,Ab+,John King,Mcmillan-Black,361,Emergency,Asthma,Inconclusive,Aspirin
+274,Patrick Cannon,B+,Patrick Gibson,Adkins Inc,205,Elective,Cancer,Inconclusive,Penicillin
+275,Paula Bryan,O-,Nancy Martinez,"White And Gutierrez Castillo,",456,Urgent,Arthritis,Normal,Penicillin
+276,Brittany Watson,O+,Ebony Mayer,"Byrd, White Garcia And",230,Urgent,Hypertension,Normal,Ibuprofen
+277,Michael Anderson,Ab-,Shari Miller,Carter Group,169,Emergency,Arthritis,Normal,Ibuprofen
+278,Charles Whitaker,O-,Tracy Miller,Cervantes-Cooper,136,Urgent,Obesity,Abnormal,Lipitor
+279,Cindy Davis,O-,Thomas Jackson,Rodriguez-Baker,255,Elective,Hypertension,Normal,Lipitor
+280,Jamie Garcia,A+,Ryan Callahan,"Jackson, Byrd Wilkerson And",253,Elective,Cancer,Inconclusive,Aspirin
+281,Megan Martin,B+,Bradley Henderson,Smith Group,297,Urgent,Cancer,Abnormal,Penicillin
+282,Sara Nelson,A+,Teresa Bryant Md,"Young Downs, Russell And",222,Elective,Asthma,Inconclusive,Penicillin
+283,Cathy Schmitt,O+,Bryan Simmons,West-Thompson,488,Urgent,Cancer,Abnormal,Aspirin
+284,Janice Briggs,O-,Mason Santana,Nelson-Cooke,216,Urgent,Arthritis,Normal,Paracetamol
+285,Mr. James Blanchard,Ab+,Sarah Martin,Miller-Garza,189,Urgent,Arthritis,Inconclusive,Paracetamol
+286,Michelle Callahan,B+,Amanda Fletcher,Williams-Tucker,391,Elective,Hypertension,Normal,Lipitor
+287,Sara Patterson,A-,Stephen Sweeney,"Patrick Huffman, And Lowery",367,Urgent,Asthma,Normal,Lipitor
+288,Rose Lewis,Ab+,Kent Randolph,"And Schmidt Black, Wells",485,Elective,Hypertension,Normal,Paracetamol
+289,Amy Kirk,Ab+,William Ryan,"Eaton Gentry Henry, And",152,Emergency,Cancer,Normal,Paracetamol
+290,Dr. Leah Gibson Dds,A+,Joshua Murphy,Schaefer And Sons,354,Emergency,Obesity,Inconclusive,Aspirin
+291,Jonathan Hamilton,O+,Alan Little,"Rodriguez, Campbell And Moore",284,Urgent,Hypertension,Normal,Penicillin
+292,Richard Sullivan,Ab-,Jean Newman,Inc Washington,363,Emergency,Arthritis,Normal,Ibuprofen
+293,Leon Walter,O-,Toni Frazier,Lara-Paul,425,Elective,Diabetes,Inconclusive,Lipitor
+294,John Mcbride,Ab-,Lori Kelley,Mcintosh-Neal,115,Urgent,Arthritis,Abnormal,Aspirin
+295,Katherine Anderson,O+,Beth Moore,Robinson Inc,163,Emergency,Obesity,Abnormal,Paracetamol
+296,Charles Olsen,O-,Travis Chavez,And Evans Sons,189,Elective,Asthma,Normal,Penicillin
+297,Cody Watson,O+,David Swanson,Moses Llc,468,Elective,Asthma,Normal,Aspirin
+298,Holly Dunn,O+,Carmen Johnson,Plc Glass,395,Elective,Obesity,Inconclusive,Penicillin
+299,Dana Scott,B-,Sean Scott,Ochoa-Edwards,424,Emergency,Arthritis,Normal,Ibuprofen
+300,Bryan Kelly,B-,Eric Crawford,"And Patel Russo Foster,",203,Elective,Hypertension,Normal,Ibuprofen
+301,Sherry Quinn,O+,Susan Anderson,Ltd Jones,153,Elective,Diabetes,Normal,Ibuprofen
+302,Sharon Herrera,O-,Michael Kelley,Williams-Smith,211,Elective,Asthma,Normal,Penicillin
+303,Patrick Cox,B-,Jamie Reed,Smith-Fields,402,Emergency,Asthma,Abnormal,Paracetamol
+304,Joshua House,Ab-,Nancy Briggs,Inc Kramer,450,Urgent,Hypertension,Abnormal,Aspirin
+305,Dale Peterson,O-,Angela Armstrong,Rodriguez Sons And,449,Emergency,Arthritis,Abnormal,Ibuprofen
+306,Matthew Scott,B-,Stanley Berry,Cowan Llc,225,Elective,Hypertension,Inconclusive,Lipitor
+307,Audrey Taylor,O-,Teresa Reed,Hull-Murphy,493,Emergency,Hypertension,Abnormal,Ibuprofen
+308,John Curtis,Ab-,Matthew Gonzalez,Larsen-Vega,201,Elective,Asthma,Inconclusive,Paracetamol
+309,Robert Phillips,B-,Lauren Hogan,Fernandez Llc,164,Emergency,Cancer,Normal,Lipitor
+310,Rachel Bush,O-,Adrian Vaughn,"Lopez Ingram, And Barber",409,Urgent,Hypertension,Inconclusive,Lipitor
+311,Edward Clark,B+,Michael Mccarthy,"Wood Boyd Bowman, And",393,Elective,Asthma,Inconclusive,Paracetamol
+312,Cathy Rodriguez,A-,Heather Griffith,"Harris, Nguyen Alvarez And",407,Emergency,Hypertension,Abnormal,Paracetamol
+313,John Bauer,O-,Michael Riley,Carlson-Holland,306,Elective,Obesity,Normal,Paracetamol
+314,Stephanie Mathews,Ab-,Shawn Campbell,Jones-Holden,472,Elective,Diabetes,Normal,Lipitor
+315,Lisa Williams,B-,Xavier Jones,Wang-Jones,169,Urgent,Hypertension,Inconclusive,Lipitor
+316,Tammy Johnson,Ab+,Debra Phillips,Plc Potter,477,Elective,Arthritis,Normal,Ibuprofen
+317,Brandon Dixon,Ab-,Catherine Miller,And Sons Torres,404,Elective,Diabetes,Normal,Ibuprofen
+318,Richard Taylor,Ab-,Jonathan Harris,Inc King,458,Urgent,Cancer,Abnormal,Aspirin
+319,Gina Brooks,B-,Pamela Bartlett,Garrison Plc,179,Elective,Cancer,Normal,Lipitor
+320,Isabella James,A+,Nicolas Russell,Inc Mcdaniel,467,Urgent,Diabetes,Inconclusive,Lipitor
+321,Victoria Johnson,Ab-,Ethan Li,"Ramos, And Lee Griffin",241,Emergency,Cancer,Abnormal,Aspirin
+322,Richard Allison,A-,Jessica Neal,Llc Lopez,304,Elective,Asthma,Normal,Penicillin
+323,Richard Taylor,A-,Emma Morrison Dds,"Hubbard Edwards, Romero And",341,Emergency,Cancer,Normal,Lipitor
+324,Tiffany Duke,O+,Brandon Middleton,"Ross, And Chambers Webb",404,Emergency,Arthritis,Inconclusive,Lipitor
+325,Jessica Malone,O+,Jessica Jones,Johnson Group,393,Urgent,Hypertension,Abnormal,Lipitor
+326,Michael Dawson,O+,Angel Smith,Robinson Inc,323,Emergency,Obesity,Normal,Ibuprofen
+327,Matthew Lopez,A-,Jessica Carr,Myers-Crawford,379,Urgent,Arthritis,Abnormal,Paracetamol
+328,Raymond Morris,O+,Michelle Torres,Stewart Inc,345,Emergency,Cancer,Abnormal,Penicillin
+329,Virginia Strickland,B-,Erik Stewart,Mccormick-Marshall,316,Elective,Cancer,Abnormal,Ibuprofen
+330,Lynn Fernandez,Ab+,Shannon David,Richardson-Bryant,127,Urgent,Hypertension,Normal,Aspirin
+331,Kimberly Evans,A+,Jason Davis,Kirk-Martin,103,Emergency,Hypertension,Normal,Paracetamol
+332,Robert Nolan Phd,Ab+,Brittany Rogers,"Nelson, And Wilson Ashley",161,Urgent,Asthma,Abnormal,Ibuprofen
+333,David Warren,B-,Stephanie Dillon,Wilson-Hernandez,406,Elective,Obesity,Abnormal,Paracetamol
+334,David Nguyen,A-,Manuel Moore,"And Parker Wright, Miles",406,Emergency,Diabetes,Normal,Penicillin
+335,Dawn Ward,Ab-,Jessica Miller,Martinez-Mccormick,131,Emergency,Obesity,Normal,Ibuprofen
+336,Brooke Gross,B-,Diane Blair,Smith-Bailey,278,Emergency,Asthma,Abnormal,Ibuprofen
+337,Andrew Moore,Ab-,Mary Anderson,Walker-Wu,104,Emergency,Asthma,Normal,Lipitor
+338,Cynthia Rosales,O+,Jennifer Guerra,George-Peck,431,Elective,Diabetes,Abnormal,Penicillin
+339,Nichole Rose,Ab+,Maria Hernandez,"Velazquez Schmidt And Douglas,",274,Urgent,Cancer,Normal,Aspirin
+340,Amy Taylor,O+,Terry Norris,Inc Parker,346,Elective,Obesity,Inconclusive,Aspirin
+341,Sheri Houston,O+,Lindsay Singleton,Group Roberts,241,Elective,Cancer,Normal,Paracetamol
+342,Michele Montoya,B-,Miss Sandra Tyler Dvm,"Edwards Williams, Finley And",217,Urgent,Cancer,Inconclusive,Aspirin
+343,Janice Thomas,O-,Amy Young,Chavez Inc,271,Urgent,Diabetes,Inconclusive,Penicillin
+344,Jacqueline Watkins,B+,Megan Becker,Benson Ltd,376,Urgent,Obesity,Inconclusive,Lipitor
+345,Valerie Lang,Ab-,Megan Davis,"Smith Mcgrath, Burgess And",282,Urgent,Arthritis,Abnormal,Penicillin
+346,Michael Decker,B-,Carrie Carpenter,Parker Sons And,483,Urgent,Asthma,Abnormal,Paracetamol
+347,Jennifer Montgomery,B-,Timothy Morrison,Martinez Inc,224,Emergency,Hypertension,Abnormal,Aspirin
+348,Justin Pearson,Ab-,Jeffrey Jacobs,"Myers And Brooks, Flores",238,Elective,Hypertension,Inconclusive,Aspirin
+349,Michael Bartlett,B-,Jesse Russell,"Hernandez Anderson, And Rush",481,Elective,Hypertension,Inconclusive,Lipitor
+350,Kelly Simpson,Ab-,Amber Mayo,"And Wright, Fletcher King",152,Urgent,Arthritis,Abnormal,Lipitor
+351,Thomas Williams,Ab+,Steve Johnson,"And Vargas Sampson Young,",378,Elective,Asthma,Inconclusive,Paracetamol
+352,Michael Wilson,B-,Karen Parker,Miller-Santiago,135,Emergency,Hypertension,Normal,Lipitor
+353,Larry Johnston,Ab+,Heather Jordan,Stuart-Robertson,212,Emergency,Diabetes,Normal,Aspirin
+354,Chad Rodgers,Ab-,Taylor Love,Suarez Group,202,Elective,Arthritis,Normal,Aspirin
+355,Jason Chung,B+,Linda Anderson,Plc Ortiz,451,Elective,Diabetes,Abnormal,Paracetamol
+356,Dr. Jennifer Ward,A-,Matthew Edwards,Marks-Stark,438,Urgent,Asthma,Abnormal,Lipitor
+357,Michelle Cummings,B-,Jennifer Ward,"And Wilkins Davis Silva,",463,Elective,Asthma,Normal,Lipitor
+358,Sandra Pacheco,O+,Philip Baker,"And Chavez Freeman, Smith",145,Urgent,Cancer,Inconclusive,Paracetamol
+359,Mark Knight,B+,Dale Ford,Garner Inc,457,Elective,Obesity,Normal,Aspirin
+360,Jessica Sullivan,B+,Joshua Miller,Inc Harris,110,Urgent,Obesity,Normal,Lipitor
+361,Cindy Mendoza,A-,Jack Haney,"Thompson White, And Miller",366,Emergency,Cancer,Normal,Aspirin
+362,Tommy Gaines,B-,Kathleen Diaz,Thomas-Nielsen,128,Elective,Diabetes,Inconclusive,Penicillin
+363,Thomas Gonzales,Ab+,Nicole Patel,Hart Llc,415,Emergency,Diabetes,Normal,Paracetamol
+364,Valerie Collins,B-,Danielle Roberts,Ltd Patel,191,Urgent,Obesity,Abnormal,Ibuprofen
+365,John Bowen,Ab+,Jesse Thompson,Smith-Smith,213,Emergency,Hypertension,Abnormal,Paracetamol
+366,Daniel Wheeler,Ab+,Emily Ware,Blackwell-Cooper,293,Urgent,Obesity,Normal,Lipitor
+367,Jennifer Jones,A+,Amanda Williams,Powell-Brown,282,Elective,Diabetes,Inconclusive,Lipitor
+368,Walter Bennett,B-,Monica Sanders,Cook Llc,189,Urgent,Arthritis,Inconclusive,Penicillin
+369,William Diaz,B-,Dennis Cole,Lewis-Mcdonald,447,Emergency,Asthma,Normal,Ibuprofen
+370,Emily Cummings,O+,Joe Gallagher,Bishop-Bautista,110,Urgent,Asthma,Inconclusive,Ibuprofen
+371,Valerie Klein,O-,Allen Ford,"Thomas Price Reeves, And",384,Urgent,Asthma,Inconclusive,Aspirin
+372,Brandon Mendez,B+,Jason Thompson,Wade-Sellers,313,Urgent,Diabetes,Inconclusive,Aspirin
+373,Ashley Sullivan,B-,Dr. Pamela Ramos,"And Mcclain, Ramos Salas",313,Elective,Cancer,Abnormal,Penicillin
+374,Andrea Rivera,O-,Paul Le,"Baker Andrade, And Johnson",305,Emergency,Arthritis,Normal,Lipitor
+375,Patricia Allen,A-,Debra Perkins,Anderson Group,463,Emergency,Hypertension,Abnormal,Lipitor
+376,Donna Berry,B-,Hannah Love,"Shelton Nelson And Adams,",130,Elective,Diabetes,Inconclusive,Paracetamol
+377,Catherine Fernandez,B+,Victoria Joseph,Dunn-Miller,171,Elective,Hypertension,Abnormal,Ibuprofen
+378,Samuel Landry,A+,Kara Wilson,White-Leon,182,Elective,Cancer,Normal,Penicillin
+379,Dillon Johnson,O+,Anthony Robinson,"Taylor, And Garner Lee",381,Emergency,Diabetes,Abnormal,Penicillin
+380,Mary James,B+,Jennifer Henry,"Kelly Scott, Brown And",107,Urgent,Diabetes,Normal,Penicillin
+381,Tammy Hall,O-,Kendra Pierce,"And Morris Wallace Duncan,",204,Emergency,Cancer,Abnormal,Paracetamol
+382,Christine Evans,Ab-,Chelsea Wilson,"Kirby Ryan, Andrade And",199,Elective,Asthma,Normal,Aspirin
+383,Mark Serrano,B-,Kyle Hancock,"And Chandler, Conner Miller",271,Emergency,Cancer,Inconclusive,Lipitor
+384,Kathleen Roberts,A+,Heather Rowe,"Graham Knight, And Griffin",358,Urgent,Cancer,Abnormal,Aspirin
+385,Wendy Blanchard,Ab-,Andrew Jackson,Plc Smith,124,Emergency,Hypertension,Abnormal,Paracetamol
+386,Lisa Clark,B+,Samantha Spencer,Perez-Wang,193,Emergency,Diabetes,Inconclusive,Paracetamol
+387,Brian Small,B-,Nicole Petersen,"Wright And Greene, Arnold",377,Urgent,Hypertension,Inconclusive,Ibuprofen
+388,Joshua Porter,B-,Maureen Torres,Mason-Collins,412,Elective,Cancer,Inconclusive,Ibuprofen
+389,Shelby Sullivan,A-,Xavier Guzman,Wolf Ltd,331,Urgent,Obesity,Abnormal,Ibuprofen
+390,Michele Gonzales,O+,Nancy Douglas,Boyd-Diaz,363,Emergency,Asthma,Abnormal,Penicillin
+391,Douglas Cervantes,O+,Brian Glover,"Hawkins Keller And Morris,",306,Urgent,Obesity,Abnormal,Lipitor
+392,Walter Bradley,B-,Matthew Butler,Houston-Walsh,153,Elective,Arthritis,Abnormal,Ibuprofen
+393,Laura Smith,B-,Lisa Joseph,"Lynch Woodard, Andrade And",309,Elective,Cancer,Abnormal,Penicillin
+394,Daryl Noble,A+,Beth Porter,"Mendoza, Thomas Choi And",275,Emergency,Diabetes,Abnormal,Aspirin
+395,Eric Wells,B-,Hunter Sparks,"Walton And Strickland Yates,",129,Emergency,Asthma,Abnormal,Ibuprofen
+396,Timothy Garrett,Ab+,Eric Johnson,"And Escobar Hamilton, Strickland",358,Elective,Arthritis,Normal,Ibuprofen
+397,Jessica Ford,B+,Amy Stafford,Smith-Espinoza,387,Elective,Cancer,Inconclusive,Penicillin
+398,Teresa Terry,O+,Bob Lopez,Ltd Wilkins,367,Elective,Hypertension,Abnormal,Penicillin
+399,Thomas Johnson,B-,Cathy Mccoy,"Freeman And Fletcher Patton,",245,Elective,Hypertension,Normal,Paracetamol
+400,Tracey Chase,Ab-,Alexis Gonzales,Delacruz-Watson,419,Urgent,Asthma,Abnormal,Lipitor
+401,Colleen Gibbs,Ab+,Kenneth Johnson,"Fisher, Moore Jackson And",461,Elective,Diabetes,Normal,Lipitor
+402,Tami Baker,O+,Amanda Murray,Plc Nunez,419,Urgent,Arthritis,Inconclusive,Ibuprofen
+403,Jeffrey Baker,Ab-,Nicole Hall,Ltd Rodgers,397,Emergency,Asthma,Inconclusive,Paracetamol
+404,Cynthia Berry,Ab+,Amy Ross,Hancock Group,147,Emergency,Diabetes,Normal,Ibuprofen
+405,Robert Yates,O+,Sarah Lawson,"Bailey And Wilson, Scott",349,Urgent,Cancer,Normal,Penicillin
+406,William Barr,A-,Jennifer Evans,"Kim, Curry And Hensley",231,Elective,Cancer,Normal,Lipitor
+407,Mark Rodriguez,Ab+,Andrea Sweeney,"And Hernandez Riggs, Diaz",436,Emergency,Asthma,Abnormal,Ibuprofen
+408,Kim Rodriguez,A+,Harold Griffin,Spears Group,321,Urgent,Hypertension,Inconclusive,Aspirin
+409,Joyce Lowery,O+,Ashley Parker,"And Rice Wheeler, Jennings",213,Elective,Obesity,Normal,Aspirin
+410,Anthony Flynn,A-,Vanessa Roberts,Glenn-Lane,135,Urgent,Asthma,Abnormal,Lipitor
+411,Michele Stone,A+,Cameron Campbell,"Carlson Hicks, Fitzgerald And",252,Urgent,Asthma,Abnormal,Ibuprofen
+412,Brandi Martin,O+,Cheryl Montoya,Llc Morales,129,Emergency,Asthma,Abnormal,Lipitor
+413,David Hernandez,Ab+,Denise Gardner,"Thompson, Cole And Johnson",196,Urgent,Cancer,Inconclusive,Lipitor
+414,Gregory Brown,B+,Stacy White,Mills-Bryant,401,Emergency,Asthma,Abnormal,Paracetamol
+415,Evan Miller,O+,Jessica Thomas,"Alvarado Sullivan Miller, And",233,Urgent,Obesity,Normal,Aspirin
+416,Megan Armstrong,Ab-,Jon Harding,"Gomez, And Monroe Walter",421,Emergency,Asthma,Abnormal,Penicillin
+417,Rebecca Ross,A+,Tonya Barker,"Freeman Gonzalez Swanson, And",184,Elective,Hypertension,Normal,Aspirin
+418,Christopher Rivers,O+,Regina Davis,Ltd Jones,376,Elective,Hypertension,Normal,Ibuprofen
+419,Charles Lewis,Ab-,Shawn Hill,Lewis-Thompson,354,Urgent,Obesity,Abnormal,Lipitor
+420,Olivia Rowe,O+,Lindsey Hale Dds,Gallagher-Johnson,225,Emergency,Asthma,Inconclusive,Aspirin
+421,Mrs. Sheryl Wiley,O-,Edward Dunlap,Knight Plc,345,Emergency,Hypertension,Normal,Lipitor
+422,Robert Miranda,Ab-,Sonya Gonzalez,"Johnson And Maldonado, Lee",160,Elective,Asthma,Inconclusive,Paracetamol
+423,Samuel Franco,O-,Seth Rivers,Ferguson Sons And,287,Urgent,Asthma,Abnormal,Ibuprofen
+424,Robert Martinez,A+,Ronald Black,Sons Wright And,110,Emergency,Hypertension,Abnormal,Paracetamol
+425,Vickie Mclaughlin,B-,Hayden Silva,Moss Ltd,401,Elective,Diabetes,Inconclusive,Penicillin
+426,Mary Rodriguez,A-,Tyler Steele,Wilson-Wilson,340,Elective,Cancer,Abnormal,Lipitor
+427,Christopher Wilson Dds,Ab-,Matthew Armstrong,Perez-Martinez,447,Urgent,Arthritis,Abnormal,Lipitor
+428,Cameron Moore,Ab+,Christine Morris,Walters-Bonilla,481,Urgent,Diabetes,Normal,Lipitor
+429,Mary Hill,O+,Tyrone Ramos,Williams Llc,104,Urgent,Cancer,Inconclusive,Aspirin
+430,Michelle Castillo,A+,Jeffery Banks,"And Lynch Rodriguez Clark,",298,Urgent,Obesity,Inconclusive,Lipitor
+431,Daniel Davis,O-,Molly Meyer,Moore-Butler,477,Emergency,Asthma,Inconclusive,Penicillin
+432,Elizabeth Hawkins,B-,Nicole Roman,"Hughes And Wong, Tanner",120,Urgent,Hypertension,Normal,Aspirin
+433,Stephanie Hall,B-,Larry Walker,Plc Dixon,228,Emergency,Obesity,Abnormal,Penicillin
+434,Calvin Stokes,A-,Jeffrey Edwards,"Franklin Gentry And Kennedy,",309,Emergency,Diabetes,Normal,Paracetamol
+435,Daniel Nelson,B+,Evan Russell,Strong Plc,339,Urgent,Diabetes,Abnormal,Ibuprofen
+436,Billy Cross,Ab-,Joanne Johnson,Plc Chavez,435,Urgent,Arthritis,Inconclusive,Ibuprofen
+437,Michael Pham,Ab+,Lauren Bell,Keith-Romero,149,Emergency,Diabetes,Abnormal,Aspirin
+438,David White,O-,Elizabeth Gutierrez,Gordon Inc,309,Urgent,Hypertension,Normal,Penicillin
+439,William Silva,Ab+,Margaret Boone,Mitchell And Sons,500,Elective,Asthma,Abnormal,Paracetamol
+440,Penny Howell,Ab-,April Wilson,Hodge-Morgan,387,Emergency,Arthritis,Abnormal,Ibuprofen
+441,Mr. Phillip Hess Phd,B+,John Brooks,Yoder-Carlson,327,Elective,Obesity,Normal,Penicillin
+442,Tara Castillo,B-,Eric Brock,Ramos Llc,489,Emergency,Diabetes,Inconclusive,Ibuprofen
+443,Amanda Bell,Ab-,Gregory Juarez,"Dixon Tran Larson, And",310,Elective,Arthritis,Inconclusive,Penicillin
+444,Eddie Perry,A-,Timothy Carter,Ruiz-Williams,439,Elective,Asthma,Inconclusive,Ibuprofen
+445,Joshua Hardy,A-,Garrett Beltran,"And Newton Campbell Sullivan,",360,Emergency,Diabetes,Abnormal,Penicillin
+446,Nicholas Perry,O-,Gwendolyn Clayton,Llc Martin,484,Elective,Diabetes,Abnormal,Lipitor
+447,Tamara Clayton,Ab-,James Bailey,"Scott, And Peters Burns",284,Emergency,Diabetes,Normal,Ibuprofen
+448,Benjamin Hawkins,Ab-,Lauren Hahn,"And Harrison Galvan, Shields",448,Emergency,Obesity,Normal,Paracetamol
+449,Lisa Brown,A-,Nicole Cardenas,"Lopez Bowman, And Combs",127,Urgent,Cancer,Inconclusive,Ibuprofen
+450,Allison Ramirez,B+,James Fields,Garcia-Jackson,302,Elective,Diabetes,Inconclusive,Lipitor
+451,Elaine Peterson,B-,Dr. Alexander Lynch,Group Farley,487,Emergency,Arthritis,Inconclusive,Ibuprofen
+452,Crystal Berry,Ab-,Meagan Zhang,"Cole And Nelson, Davies",374,Urgent,Asthma,Normal,Ibuprofen
+453,Robert Morris,B+,Allison Morales,Tucker-Lewis,290,Emergency,Cancer,Abnormal,Ibuprofen
+454,Sharon Walters,O+,Lynn Hunter,Walker-Smith,335,Elective,Obesity,Abnormal,Penicillin
+455,Gregory Gonzalez,Ab+,William Moore,Campbell Llc,210,Elective,Hypertension,Inconclusive,Paracetamol
+456,Joel Richards,B+,Jonathan Berry,Suarez Ltd,454,Urgent,Diabetes,Inconclusive,Lipitor
+457,George Campbell,B-,Lindsey Craig,White-Thompson,244,Emergency,Asthma,Inconclusive,Ibuprofen
+458,William Smith,A-,David Thompson,"May, And Wagner Cooley",181,Urgent,Arthritis,Inconclusive,Aspirin
+459,Sharon Edwards,A+,Meredith Blair,"Mejia Austin, And Davis",173,Urgent,Cancer,Normal,Paracetamol
+460,Jessica Richard,B+,Mr. Jorge Marshall,And Burnett Sons,365,Urgent,Asthma,Inconclusive,Aspirin
+461,Holly Conrad,Ab+,Emily Foley,Sons Bennett And,231,Emergency,Hypertension,Normal,Lipitor
+462,Jacqueline Hamilton,O+,Kaylee Glenn,Plc Torres,269,Emergency,Asthma,Abnormal,Penicillin
+463,Todd Henderson,Ab+,William Patel,Davidson-Shaw,416,Elective,Arthritis,Inconclusive,Aspirin
+464,Courtney Luna,A-,Brianna Wong,Llc Williams,151,Emergency,Asthma,Abnormal,Lipitor
+465,April Lopez,A-,Jeffrey Thomas,And Sons Lane,164,Urgent,Arthritis,Abnormal,Penicillin
+466,Connor Gonzalez,O-,Connie Lucas,Hampton-Collins,488,Urgent,Asthma,Normal,Lipitor
+467,Kenneth Crawford Dds,B-,Bethany Anderson,"Baker Elliott And Miller,",176,Elective,Diabetes,Normal,Penicillin
+468,Erica Jones,Ab+,Sarah Hernandez,"Santana Brock Morris, And",284,Emergency,Obesity,Inconclusive,Ibuprofen
+469,Carmen Campbell,Ab-,Jessica Montoya,Andrade-Stone,250,Emergency,Diabetes,Inconclusive,Ibuprofen
+470,Katie Williams,B+,Gabrielle Johnson,Johnston Group,399,Elective,Arthritis,Normal,Lipitor
+471,Ariana Clark,Ab+,Casey Long,Levy-Smith,255,Elective,Hypertension,Abnormal,Penicillin
+472,Melissa Cruz,A+,Jonathan Duran,King Ltd,471,Emergency,Diabetes,Inconclusive,Lipitor
+473,Thomas Zuniga,Ab-,Erin Powell,Garcia-Davis,113,Emergency,Diabetes,Inconclusive,Aspirin
+474,Amy Maldonado,Ab-,Kenneth Kaufman,Inc Wright,282,Elective,Asthma,Abnormal,Penicillin
+475,Jose Collins,A-,Travis Noble,"Garcia, King Chan And",412,Elective,Asthma,Abnormal,Paracetamol
+476,Sherry Schultz,O+,Benjamin Anthony,"Wyatt And Kramer Porter,",253,Elective,Obesity,Normal,Lipitor
+477,Matthew Adams,Ab+,Shane Sanchez,Hicks-Salas,229,Urgent,Cancer,Inconclusive,Paracetamol
+478,Grace Salazar,B-,Raymond Roberts,Clarke-King,166,Elective,Arthritis,Normal,Penicillin
+479,Dana Carey,A-,Marilyn Jones,Wang-Barker,388,Urgent,Cancer,Normal,Penicillin
+480,Nicole Allen,Ab+,Micheal Coleman,"Jackson Roberts, And Randolph",216,Urgent,Asthma,Normal,Penicillin
+481,Amy Wheeler,O-,Eddie Hughes,"Jackson Collier And Delacruz,",240,Urgent,Hypertension,Abnormal,Penicillin
+482,Nathan Scott,A+,Patrick Moran,"Holmes Reed And Johnson,",439,Elective,Asthma,Normal,Ibuprofen
+483,Charles Gardner,O+,Aaron Esparza,Clark Inc,421,Emergency,Cancer,Inconclusive,Aspirin
+484,Michelle Allen,O-,Michael Schroeder,"Parker, Kirk And Martin",431,Urgent,Arthritis,Inconclusive,Ibuprofen
+485,Heather Randolph,A-,Susan Terry,Love Plc,271,Elective,Hypertension,Normal,Penicillin
+486,Julia Perry,A+,Sonya Costa,Mcdaniel Plc,300,Emergency,Hypertension,Normal,Aspirin
+487,Eddie Woods,A+,Robert Lara,Llc Kerr,432,Urgent,Diabetes,Inconclusive,Penicillin
+488,Dana Stephens,O-,Sarah Ross,"Marshall Holden And Small,",214,Elective,Arthritis,Normal,Ibuprofen
+489,Julie Rodriguez,Ab+,Timothy Garcia,Ltd Brown,331,Emergency,Cancer,Abnormal,Lipitor
+490,Victoria Olson,B+,Teresa Harris,Plc Ritter,260,Elective,Arthritis,Inconclusive,Penicillin
+491,David Munoz,Ab+,Maurice Davis,Wall-Weaver,406,Elective,Diabetes,Inconclusive,Penicillin
+492,Angela Foster,B-,Richard Ritter,Williams-Kim,236,Emergency,Asthma,Normal,Ibuprofen
+493,Joy Schroeder,O-,Ashley Vincent,Llc Ramos,237,Urgent,Diabetes,Abnormal,Ibuprofen
+494,Anna Merritt,O+,Andrew Jackson,West-Mcdonald,139,Elective,Asthma,Inconclusive,Ibuprofen
+495,Karen Zamora,Ab+,Elizabeth Foster,Brown-Young,352,Emergency,Asthma,Normal,Aspirin
+496,James Garcia,Ab+,Michelle Davis,Plc Owens,126,Urgent,Diabetes,Abnormal,Lipitor
+497,Sara Bailey,B+,Keith Carter,Llc Bates,308,Elective,Cancer,Abnormal,Aspirin
+498,Aaron Wright,A-,Cynthia Robinson,"And Brown Martinez Johnson,",452,Elective,Hypertension,Normal,Aspirin
+499,Lance Williams,O+,Brittany Howard,"Reyes Edwards, Mullen And",377,Urgent,Asthma,Normal,Aspirin
+500,Steven Hall,B+,Kimberly Sanders,"Lane Evans And Cooper,",421,Elective,Obesity,Abnormal,Lipitor
+501,Jason Johnson,Ab+,Linda Diaz,"And Montgomery Day Pierce,",279,Emergency,Diabetes,Abnormal,Lipitor
+502,Ashley Garcia,O-,Jessica Evans Dds,Booth-Moore,182,Emergency,Cancer,Abnormal,Lipitor
+503,Lance Reid,O-,Ashley Wilson,Martin-Martinez,467,Elective,Hypertension,Inconclusive,Ibuprofen
+504,Michael Price,O+,Annette Holt,"Dixon Smith, And Navarro",361,Emergency,Diabetes,Normal,Aspirin
+505,Jeremy Lozano,O-,Cynthia Stark,Serrano Sons And,273,Emergency,Diabetes,Normal,Aspirin
+506,Christy Nielsen,O+,Jessica Smith,"Thomas Jones And Hill,",304,Elective,Cancer,Inconclusive,Paracetamol
+507,Heather Davis,A+,Steven Sutton,Mendoza-Wilson,466,Elective,Cancer,Abnormal,Penicillin
+508,Mrs. Lori Perez,B+,Sara Jimenez,"And Stone Booth, Garcia",408,Urgent,Cancer,Abnormal,Penicillin
+509,Beth Padilla,A+,Jennifer Ray,Johnson-Nash,146,Elective,Hypertension,Abnormal,Ibuprofen
+510,Angelica Navarro,A-,Steven Watts,Nguyen-White,167,Urgent,Obesity,Normal,Penicillin
+511,Samuel Yang,O+,Joshua Franklin,Serrano-Griffin,183,Elective,Hypertension,Inconclusive,Ibuprofen
+512,Melissa Martin,B-,Timothy Sanders,Garcia-Warren,415,Emergency,Diabetes,Inconclusive,Lipitor
+513,Sandra Boyer,Ab+,Joshua Garcia,Martinez-Solomon,224,Urgent,Diabetes,Abnormal,Penicillin
+514,Neil Flores,A-,Gabriella Castro,Plc Thomas,385,Urgent,Hypertension,Abnormal,Penicillin
+515,Diane Nixon,O-,Lori Miller,Long-Jenkins,134,Elective,Hypertension,Inconclusive,Lipitor
+516,Brianna Lam,O+,Adam Richardson,"Hart And Winters, Giles",204,Emergency,Obesity,Inconclusive,Penicillin
+517,Janice Berger,O-,Rachel Jackson,"And Cox Ibarra Perry,",176,Emergency,Hypertension,Inconclusive,Penicillin
+518,Amy Howard,A+,Daniel Byrd,"And Rogers, Scott Ortega",428,Emergency,Cancer,Normal,Paracetamol
+519,Jay Werner,Ab-,Natasha Sutton,Collins-Tyler,161,Elective,Obesity,Inconclusive,Ibuprofen
+520,Jason Williams,O+,Krista Peterson,Shaw-Blair,396,Elective,Hypertension,Normal,Aspirin
+521,Sarah Hernandez,B+,Timothy Hendricks,Whitaker-Wright,468,Elective,Hypertension,Inconclusive,Lipitor
+522,Donald Johnson,O-,Nancy Thomas,"Smith, And Lowe Gross",134,Emergency,Diabetes,Inconclusive,Lipitor
+523,Carla Neal,Ab-,Kyle Martinez,Kelly-Williams,203,Urgent,Obesity,Inconclusive,Ibuprofen
+524,Jocelyn Melendez,Ab+,Victoria Johnson,Ltd Reed,262,Elective,Arthritis,Inconclusive,Penicillin
+525,Jacqueline Hall,A-,Katherine Brown,"Santiago, And Keith Johnson",363,Emergency,Cancer,Abnormal,Paracetamol
+526,Linda Romero,Ab+,Timothy Chan,Roth-Stephenson,262,Emergency,Obesity,Normal,Ibuprofen
+527,Jessica Norton,Ab+,Sheena Farley,Llc Hall,499,Urgent,Asthma,Abnormal,Penicillin
+528,Scott Tate,O+,William Burch,Rose-Brown,415,Elective,Arthritis,Normal,Ibuprofen
+529,Mitchell Stone,B-,Shawn Peters,Carter-Johnson,438,Emergency,Hypertension,Inconclusive,Lipitor
+530,Bradley Cox,A-,Katherine Huerta,"And White, Martin Strickland",449,Elective,Arthritis,Abnormal,Aspirin
+531,Noah Lowe,Ab-,Christopher Gonzalez,Carter-Estrada,159,Emergency,Cancer,Inconclusive,Penicillin
+532,Keith Rodriguez,A-,Nicholas Carey,Weaver-Parker,360,Elective,Diabetes,Normal,Aspirin
+533,Christine Martinez,A+,Nicole Moses,Group Roberts,155,Urgent,Arthritis,Normal,Aspirin
+534,David Levine,Ab+,Mary Brown,Williams-Garcia,163,Elective,Asthma,Abnormal,Aspirin
+535,Shawn Watson,B-,Trevor Hickman,Martinez-Gonzalez,239,Elective,Diabetes,Normal,Ibuprofen
+536,Robyn Goodman,O-,Craig Hamilton,Clark-Riley,211,Emergency,Arthritis,Inconclusive,Penicillin
+537,Olivia Johnson,A-,Michael Lyons,Stone Ltd,202,Urgent,Diabetes,Normal,Lipitor
+538,Travis Garrett,Ab-,David Johnson,White Inc,259,Urgent,Hypertension,Abnormal,Aspirin
+539,Ryan Vega,A-,Kelsey Dunn,Sons Acosta And,181,Elective,Hypertension,Normal,Aspirin
+540,Kimberly Smith,A-,Kimberly Oliver,And Sons Meadows,416,Elective,Obesity,Abnormal,Paracetamol
+541,Christopher Oliver,O+,Monica Santana,And Wilson Sons,205,Urgent,Diabetes,Normal,Paracetamol
+542,Martha Morris,A-,Vickie Garcia,Herring-Watts,173,Elective,Asthma,Abnormal,Paracetamol
+543,Melissa Hood,O-,Amanda Mcdaniel,"Kelly, Combs And White",279,Emergency,Hypertension,Abnormal,Penicillin
+544,Dustin Cox,Ab+,Blake Garcia,"And Rogers Powell Bennett,",154,Elective,Obesity,Abnormal,Lipitor
+545,Jennifer Roberts,Ab-,Timothy Bryant,Evans-Moses,338,Urgent,Obesity,Normal,Ibuprofen
+546,Kyle Morris,B+,Robert Jordan,Gutierrez-Medina,291,Elective,Diabetes,Normal,Paracetamol
+547,Kayla Frederick,Ab-,Holly Mitchell,"And Mejia Johnson Clark,",270,Elective,Cancer,Inconclusive,Paracetamol
+548,James Barron,Ab-,Gabriel Sanchez,Garcia-Ramos,325,Urgent,Diabetes,Abnormal,Penicillin
+549,Larry Watts,B-,Emily Miller,Newman-Barrera,312,Emergency,Cancer,Normal,Paracetamol
+550,Albert Hensley Md,A-,Brandon Evans,"Martinez Leon, Washington And",278,Urgent,Hypertension,Normal,Ibuprofen
+551,Amanda Duran,A+,David Cook,Ward-Gregory,317,Urgent,Obesity,Inconclusive,Penicillin
+552,Joseph Mason,A-,Charles Ramirez,Lee-Bridges,310,Emergency,Hypertension,Normal,Penicillin
+553,Kenneth Torres,Ab+,James George,Reese-Benjamin,110,Urgent,Obesity,Normal,Ibuprofen
+554,Alison Patterson,O-,William Johnston,"Wilson Hill And Ellison,",260,Emergency,Hypertension,Inconclusive,Paracetamol
+555,Bryan Smith,Ab-,Laura Carter,Plc Wong,362,Elective,Asthma,Inconclusive,Paracetamol
+556,Jermaine Stephens,B+,Nicole Maldonado,Koch-Simpson,420,Urgent,Asthma,Inconclusive,Aspirin
+557,James Oconnell,B+,Kayla Cook,Jones Inc,367,Elective,Cancer,Normal,Lipitor
+558,Jill Jordan,B+,Justin Evans,Williams-Pena,212,Emergency,Hypertension,Abnormal,Ibuprofen
+559,Sarah Martinez,O-,Molly Andrade,Fernandez-Parrish,298,Elective,Diabetes,Abnormal,Paracetamol
+560,Dr. Vanessa Taylor Md,Ab-,Anthony Hall,Harris Inc,392,Emergency,Arthritis,Normal,Aspirin
+561,Sarah Alvarez,O-,Jessica Brown,"And Houston, Mitchell Davenport",176,Urgent,Asthma,Normal,Lipitor
+562,Angela Moore,B-,Jason Graves,Smith-Obrien,495,Elective,Hypertension,Abnormal,Lipitor
+563,David Garcia,O+,Emily Thompson,White-Terry,437,Urgent,Asthma,Inconclusive,Aspirin
+564,David Guerra,Ab+,Tanya Johnson,Marks Ltd,472,Elective,Hypertension,Abnormal,Paracetamol
+565,Valerie Taylor,A-,Angela Bullock,Warner-Ochoa,287,Urgent,Arthritis,Inconclusive,Penicillin
+566,Cristina Le,A-,Emily Blake,Ltd Ortega,408,Emergency,Cancer,Abnormal,Lipitor
+567,Robert Long,A+,Derek Fuentes,"Davis, And Foster Stanley",276,Urgent,Arthritis,Normal,Lipitor
+568,Jesus Walker,Ab-,Mercedes Williams,Daniel Group,175,Urgent,Diabetes,Abnormal,Ibuprofen
+569,Kenneth Sanchez,B-,Dylan Reyes,"And Fitzgerald Wells Campbell,",116,Urgent,Obesity,Abnormal,Lipitor
+570,Stephanie Contreras,Ab+,Kenneth Nichols,Jimenez-Shaw,348,Urgent,Asthma,Inconclusive,Aspirin
+571,Jonathan Green,A+,Jason Hart,"Nelson, Rush And Moore",102,Urgent,Arthritis,Abnormal,Lipitor
+572,Tara Collins,B+,Brian Griffin,Jones Group,486,Emergency,Diabetes,Inconclusive,Aspirin
+573,Kenneth Mejia,O+,Sue Zimmerman,Bennett Inc,283,Elective,Cancer,Normal,Paracetamol
+574,David Larson,O-,Dan Perez,"And Phillips Thomas Richardson,",376,Elective,Obesity,Normal,Lipitor
+575,Eddie Long,B-,Juan Brown,Sims-Hudson,203,Urgent,Arthritis,Normal,Ibuprofen
+576,Antonio Ayala,A+,Jason Taylor,Ltd Burton,439,Elective,Cancer,Normal,Ibuprofen
+577,Mary Nguyen,A+,Ashley Mcfarland,"Young And Barrera, English",112,Elective,Obesity,Inconclusive,Lipitor
+578,Natalie Peterson,A-,Sarah Costa,Llc Delgado,268,Emergency,Arthritis,Normal,Penicillin
+579,Michael Sutton,O-,Sara Carroll,Taylor-Jarvis,318,Urgent,Asthma,Inconclusive,Paracetamol
+580,Ray Taylor,Ab+,Jason Barrett,Cervantes-Sanchez,122,Urgent,Hypertension,Inconclusive,Penicillin
+581,Jill Townsend,B+,Laura Williams,Llc Craig,304,Urgent,Hypertension,Normal,Lipitor
+582,Amy Johnson,O-,Ronald Phillips,Harvey-Cook,441,Elective,Arthritis,Inconclusive,Paracetamol
+583,Barry Reynolds,Ab+,Mariah Lyons,Peterson Llc,345,Urgent,Arthritis,Abnormal,Aspirin
+584,Kaitlyn Mcknight,B+,Blake Perez,Gonzalez-Logan,377,Emergency,Hypertension,Abnormal,Ibuprofen
+585,Tanner Raymond,B-,Michael Obrien,Inc Scott,319,Emergency,Cancer,Abnormal,Lipitor
+586,John Travis,B-,Claire Gill,"Greene And Garcia, Wilson",397,Emergency,Obesity,Abnormal,Penicillin
+587,Cassandra Vasquez,Ab+,Jerry Payne,Odonnell-Martin,169,Elective,Asthma,Inconclusive,Paracetamol
+588,Keith Hunt,Ab+,Chad Mcguire,Kelly-Smith,201,Urgent,Asthma,Inconclusive,Paracetamol
+589,Mark Coleman,A+,Karla Miller,Lopez Plc,203,Elective,Obesity,Abnormal,Penicillin
+590,Sarah Frazier,A-,Elizabeth Rodriguez Md,"Smith And Fisher, Gonzalez",141,Emergency,Diabetes,Abnormal,Lipitor
+591,Christine Walker,Ab-,Valerie Lang,Inc Williams,405,Emergency,Arthritis,Inconclusive,Aspirin
+592,Evan Logan,B-,Darius Silva,White-Jackson,153,Elective,Cancer,Abnormal,Lipitor
+593,Victoria Jackson,B-,Evan Davis,Edwards-Johnson,131,Emergency,Hypertension,Abnormal,Paracetamol
+594,Benjamin Herrera,Ab+,John Dickson,Chavez-Webster,284,Urgent,Obesity,Abnormal,Aspirin
+595,Michael Holmes,B-,April Williams,Llc Long,352,Elective,Arthritis,Inconclusive,Aspirin
+596,Stacey Clark,A-,Michelle Rose,"Pitts Austin, Johnson And",419,Elective,Asthma,Inconclusive,Ibuprofen
+597,Marc Miller,O-,Samantha Woodward,"Reese, Diaz And Johnson",202,Urgent,Arthritis,Abnormal,Paracetamol
+598,Angela Thompson,B+,Michelle Dunn,Kirk-Carlson,349,Emergency,Hypertension,Normal,Lipitor
+599,Melissa Wilson,A-,Diana Hartman,"Patrick, Munoz And Banks",256,Elective,Diabetes,Abnormal,Aspirin
+600,Julie Richardson,Ab-,Stacy Pierce,"And Moore, Larson Moore",368,Urgent,Diabetes,Abnormal,Ibuprofen
+601,Jennifer Griffin,O+,Rebekah Prince,"And Lamb, Fernandez Gomez",402,Urgent,Arthritis,Abnormal,Ibuprofen
+602,James Wilkinson,O-,Christopher Mitchell,Bryant-Page,352,Elective,Asthma,Abnormal,Aspirin
+603,Sandra Oneal,A-,Shannon Crawford,Plc Fischer,120,Emergency,Arthritis,Inconclusive,Penicillin
+604,Erica Malone,A+,Noah Collier,"And Monroe, Murphy Deleon",319,Elective,Arthritis,Normal,Penicillin
+605,Laura Strickland,A-,Anne Clayton,Kemp Sons And,231,Emergency,Diabetes,Inconclusive,Penicillin
+606,Jennifer Collins,O-,Amy Fernandez,Davila Ltd,460,Elective,Cancer,Inconclusive,Aspirin
+607,Yvette Barnett,Ab+,Latoya White,Johnson Llc,254,Emergency,Diabetes,Abnormal,Paracetamol
+608,Anthony Lopez,A-,Rachel Johns,Stone Ltd,261,Emergency,Arthritis,Abnormal,Lipitor
+609,Alexis Mcdowell,O+,Jeff Lyons,Nichols-Collins,341,Elective,Asthma,Abnormal,Lipitor
+610,Steven Guzman,O-,Emma Le,Inc Green,215,Elective,Hypertension,Abnormal,Aspirin
+611,Anthony Carrillo,Ab-,Jacob Harris,Sons Hunt And,131,Urgent,Hypertension,Inconclusive,Penicillin
+612,Ashley Haney,A+,Judith Stark,Miller Plc,319,Elective,Arthritis,Abnormal,Penicillin
+613,Brenda Guerrero,Ab+,Gabriel Sampson,"Parker And Stokes Jimenez,",209,Elective,Asthma,Inconclusive,Penicillin
+614,Justin Rhodes,Ab+,Julie Smith,Inc Park,140,Urgent,Obesity,Normal,Lipitor
+615,Katrina Blankenship,A+,Jenna Dominguez,"White, Wallace Thompson And",227,Urgent,Arthritis,Inconclusive,Aspirin
+616,Johnny Carlson,A-,Billy Kelley,Moses-Randall,232,Urgent,Diabetes,Inconclusive,Ibuprofen
+617,Kelly Brown,O+,Kayla Sutton,"Copeland, And Crawford Stark",392,Elective,Asthma,Abnormal,Aspirin
+618,Nancy Lopez,O-,Dr. Denise Diaz,Ltd Shelton,244,Elective,Arthritis,Inconclusive,Penicillin
+619,Steven Rodriguez,A+,Richard Whitaker,Bishop-Taylor,251,Emergency,Hypertension,Normal,Lipitor
+620,Jennifer Knight,O+,Wendy Nichols,Young-Humphrey,487,Urgent,Obesity,Inconclusive,Ibuprofen
+621,Sherry James,B+,Sean Chambers,Gilbert-Morales,158,Urgent,Asthma,Normal,Lipitor
+622,Joel Morgan,Ab+,John Walker,Kim-Smith,189,Elective,Arthritis,Normal,Penicillin
+623,Janice Roy,A+,Kristine Lozano,"Carr Lewis, Robertson And",367,Elective,Diabetes,Inconclusive,Penicillin
+624,Dennis Clark,A+,Olivia Bradshaw,"Perry Mills Anderson, And",334,Emergency,Hypertension,Inconclusive,Aspirin
+625,Vanessa Le,A+,Michelle Serrano,Hale-Livingston,116,Urgent,Arthritis,Abnormal,Penicillin
+626,Sandra Daniels,O+,Tina Graham,Benjamin Inc,423,Urgent,Hypertension,Abnormal,Penicillin
+627,Katrina Miller,Ab+,Brian Smith,Burns-Smith,296,Urgent,Obesity,Abnormal,Aspirin
+628,Tonya Oneal,Ab-,Paul Stevenson,Llc Blanchard,222,Emergency,Cancer,Inconclusive,Lipitor
+629,Brenda Roberson,B+,Leslie Kennedy,Day-Barrett,447,Emergency,Diabetes,Abnormal,Lipitor
+630,Emma Cortez,O-,Adam Green,Rodriguez Inc,173,Elective,Diabetes,Abnormal,Ibuprofen
+631,Samantha Wheeler,Ab+,Casey Wilson,Sanchez-Bailey,161,Emergency,Arthritis,Inconclusive,Paracetamol
+632,Stacey Rodriguez,O-,Dorothy Burke,Plc Davis,372,Elective,Cancer,Inconclusive,Aspirin
+633,Thomas Osborn,B-,Abigail Wright,Mclean-Levy,239,Urgent,Asthma,Normal,Ibuprofen
+634,Kevin Rose,O+,Caleb Hernandez,Ltd Henry,406,Urgent,Cancer,Abnormal,Penicillin
+635,Andrea Collins,B+,David Young,Horne Ltd,162,Urgent,Diabetes,Abnormal,Penicillin
+636,Heather Parsons,B+,Jorge Carlson,Green Plc,168,Elective,Asthma,Inconclusive,Aspirin
+637,Donald Mcintyre,Ab-,Linda Carter,White-Phillips,107,Elective,Hypertension,Inconclusive,Lipitor
+638,David Martinez,O-,Alicia Smith,"And Solis Fisher Davidson,",450,Urgent,Obesity,Abnormal,Lipitor
+639,Kevin Brown,Ab+,Oscar Gibson,"Robbins And Morales Fry,",297,Urgent,Cancer,Abnormal,Aspirin
+640,Ashlee Daniel Md,A-,Kristin Hernandez,"Garcia And Stone Hamilton,",297,Emergency,Asthma,Normal,Paracetamol
+641,Samantha Smith,B-,Sean Lawson,"Camacho, And Jones Young",172,Elective,Cancer,Normal,Ibuprofen
+642,Diane Morrison,Ab-,Michael Romero,"Rodriguez And Taylor Sanchez,",382,Elective,Obesity,Normal,Aspirin
+643,Victor Benjamin,B+,Derek Meza,Brandt Plc,493,Elective,Cancer,Normal,Penicillin
+644,Denise Thomas,B+,Alexandria Bridges,Ltd Jackson,318,Emergency,Obesity,Normal,Lipitor
+645,Jordan Clark,B+,Dana Allison,Mcneil-Fernandez,206,Elective,Cancer,Normal,Paracetamol
+646,Makayla Archer,Ab+,Jennifer White,Dorsey-Black,173,Urgent,Asthma,Abnormal,Penicillin
+647,Thomas Sampson,O+,Vanessa Perez,"Ward Mcdaniel, And Cowan",427,Urgent,Asthma,Abnormal,Lipitor
+648,Christopher Mason,O-,Pam Hensley,Fernandez-Vasquez,231,Emergency,Obesity,Abnormal,Ibuprofen
+649,Fernando Perez,O+,Jason Weaver,"And Ramirez Richards, Lyons",164,Elective,Diabetes,Abnormal,Aspirin
+650,Brent Mclean,B+,Karl Diaz,"Sheppard Roberts, Dougherty And",259,Elective,Diabetes,Inconclusive,Lipitor
+651,Craig Mullins,Ab+,Jennifer May,Thompson-Ritter,336,Urgent,Diabetes,Inconclusive,Penicillin
+652,Michael Hernandez,B-,Derek Phillips,Simpson And Sons,233,Emergency,Cancer,Inconclusive,Penicillin
+653,Dustin Perry,O+,Diana Jimenez,"Kane Stevens, And Harris",132,Elective,Cancer,Abnormal,Lipitor
+654,Kevin Wilson,B-,Christian Rocha,Johnson Plc,157,Urgent,Cancer,Abnormal,Ibuprofen
+655,Mckenzie Perry,O-,Randy Daniel,"Hartman, Shaffer Thomas And",313,Emergency,Cancer,Normal,Lipitor
+656,John Castro,Ab-,Brandy Burns,Llc Gardner,138,Emergency,Arthritis,Abnormal,Ibuprofen
+657,Ashley Zimmerman,O-,Kevin Mcclure,Butler-Taylor,263,Elective,Diabetes,Inconclusive,Penicillin
+658,Michelle Brown,O-,Mike Smith,Wallace Ltd,111,Elective,Hypertension,Abnormal,Paracetamol
+659,Steven Turner,O+,Michael Brown,Ward-Mccall,158,Emergency,Diabetes,Abnormal,Penicillin
+660,Cheryl Clark,B-,Shawn Hanna,"And Collins Mcdaniel Morgan,",146,Urgent,Obesity,Normal,Paracetamol
+661,Alyssa Harper,A-,Alexandra Hayes,Watson-Pugh,244,Emergency,Hypertension,Abnormal,Aspirin
+662,Carmen Greene,Ab-,Krista Porter,Johnson-Banks,420,Elective,Hypertension,Inconclusive,Ibuprofen
+663,Doris Miller,O-,Jennifer May,Noble-Rivera,108,Urgent,Obesity,Abnormal,Ibuprofen
+664,Karen Dixon,B+,Anthony Dennis,Mills-Smith,394,Elective,Arthritis,Abnormal,Paracetamol
+665,Robert Dawson,A+,Jennifer Hunt,Huber-Martin,234,Elective,Diabetes,Inconclusive,Ibuprofen
+666,Jamie Chandler,A-,Craig Cox,Blake-Davis,410,Urgent,Hypertension,Abnormal,Ibuprofen
+667,Sheila Jordan,O+,Darlene Poole,"Harrison Johnson Miller, And",174,Emergency,Cancer,Abnormal,Lipitor
+668,Matthew Rodriguez,B+,Emily Jensen,Haley Plc,224,Elective,Cancer,Inconclusive,Ibuprofen
+669,Dustin Gutierrez,Ab-,Daniel Campos,Lin-Herrera,130,Urgent,Asthma,Abnormal,Lipitor
+670,Garrett Maxwell,Ab-,Kevin Martin,"And Hopkins Holland Murphy,",259,Elective,Cancer,Abnormal,Penicillin
+671,Brad Brown,A+,Paula Miller,Jackson Llc,304,Elective,Arthritis,Inconclusive,Penicillin
+672,Alison Rose,B+,Robert Wright,"Young And Conway, Ross",234,Emergency,Diabetes,Abnormal,Penicillin
+673,Catherine Peterson,A+,Rachel Smith,Ltd Peterson,229,Urgent,Arthritis,Abnormal,Lipitor
+674,Kathleen Chen,Ab-,Louis Scott Ii,Jackson-Webb,313,Emergency,Asthma,Normal,Ibuprofen
+675,Christopher Keller,B-,Todd White,"And Kim, Kennedy Brennan",136,Emergency,Obesity,Abnormal,Aspirin
+676,Latoya Jensen,Ab+,Natalie Little,Williams-Peterson,384,Urgent,Arthritis,Normal,Ibuprofen
+677,Erin Blair,O+,Christian Todd,"Preston And Wilson Arnold,",104,Emergency,Cancer,Normal,Aspirin
+678,Stacy Gilbert,Ab+,David Allen,Plc Zamora,118,Urgent,Arthritis,Normal,Lipitor
+679,Brian Miller,O+,Timothy White,Tran-Bryant,388,Elective,Asthma,Abnormal,Penicillin
+680,Jennifer Glass,Ab+,Christopher Williams,Fitzgerald-Miller,133,Emergency,Cancer,Inconclusive,Lipitor
+681,Beth Martin,Ab-,Anthony Jones,Webster-Flores,493,Urgent,Cancer,Abnormal,Lipitor
+682,Alejandro Lopez,Ab+,Christina Wolf,Ortiz-Smith,278,Elective,Obesity,Normal,Ibuprofen
+683,Mrs. Hannah White,B+,Kimberly Williams,"Gray Snyder And Perez,",166,Urgent,Obesity,Normal,Penicillin
+684,Denise Johnson,A-,Lee Scott,"Jordan, Franklin And Jackson",342,Urgent,Diabetes,Normal,Ibuprofen
+685,Debra Perry,B-,Jacob Fowler,"And Howard Fuller, Friedman",476,Elective,Hypertension,Abnormal,Penicillin
+686,Andrea Miller,O-,Michael Fuentes,"Thomas, And Hatfield Wright",340,Emergency,Hypertension,Abnormal,Lipitor
+687,Samantha Murphy,O+,Kevin Chambers Iii,Palmer Group,478,Elective,Asthma,Abnormal,Ibuprofen
+688,Kristen Johnson,B+,Edward Webster,Dudley-King,480,Urgent,Hypertension,Normal,Aspirin
+689,Robert Hall Phd,B-,Jackson Simpson,Martin And Sons,451,Elective,Hypertension,Inconclusive,Penicillin
+690,Alexandra Zimmerman,A+,Joseph Anderson,Webb Inc,433,Emergency,Cancer,Inconclusive,Penicillin
+691,Michelle Johnson,Ab+,Bobby Mejia,"Sandoval Roberts, Moore And",232,Urgent,Cancer,Normal,Penicillin
+692,Nicholas Manning,Ab-,Joseph Davis,Johnston-Sharp,464,Elective,Obesity,Normal,Ibuprofen
+693,Shirley Smith,O+,Kimberly Mitchell,Harris-Hooper,320,Urgent,Diabetes,Normal,Penicillin
+694,Robert Adams,Ab+,Matthew Hendricks,"And Brown Bennett Watson,",389,Elective,Arthritis,Normal,Penicillin
+695,Lauren Hill,O+,Tony Simmons,Clark Plc,426,Elective,Cancer,Abnormal,Ibuprofen
+696,Scott Vazquez,B+,Edward Yates,James Ltd,445,Elective,Diabetes,Abnormal,Ibuprofen
+697,Sarah Bryant,Ab+,Joseph Robbins,"Bell, And Rodriguez Gutierrez",220,Emergency,Diabetes,Inconclusive,Ibuprofen
+698,Anthony Holmes,Ab-,Paul Hardy,Bates Inc,112,Elective,Cancer,Abnormal,Lipitor
+699,Shelby Dickerson Dvm,B+,Douglas Murphy,And West Sons,425,Urgent,Arthritis,Abnormal,Ibuprofen
+700,Catherine Joseph,Ab-,Eric Martin,Rodgers Ltd,455,Urgent,Obesity,Inconclusive,Penicillin
+701,Charles Reed,O+,Angelica Davis,"And Browning, Dawson George",282,Emergency,Obesity,Inconclusive,Ibuprofen
+702,Brenda Miller,A-,Shannon Silva,Roberts Ltd,406,Urgent,Diabetes,Abnormal,Aspirin
+703,Thomas Blankenship,B+,William Miller,"Torres Williams Roberts, And",285,Urgent,Asthma,Normal,Paracetamol
+704,Christian Meyer,A-,Jonathan Crawford,"Booth, And Johnson Smith",221,Emergency,Diabetes,Normal,Paracetamol
+705,Paul Myers,A-,Steven Little,Johnson Inc,173,Urgent,Obesity,Abnormal,Paracetamol
+706,Wesley Levy,Ab+,Shane Lyons,Obrien-Gallagher,468,Elective,Asthma,Inconclusive,Ibuprofen
+707,Dylan Acosta,A-,Ethan Lewis,"Wright Torres, Murray And",255,Urgent,Obesity,Inconclusive,Paracetamol
+708,Cory Santos,O-,Travis Irwin,Llc Jimenez,484,Elective,Asthma,Inconclusive,Aspirin
+709,Dwayne Lowe,B-,Justin Bush,Long-Gonzales,151,Emergency,Diabetes,Normal,Paracetamol
+710,Katie Turner,O+,Charles Hines,"And King Greene Lang,",373,Elective,Arthritis,Abnormal,Aspirin
+711,Ashley Williams,B+,Sydney Smith,Pearson-Allen,346,Elective,Asthma,Normal,Paracetamol
+712,Jillian Stewart,O-,Steve Adams,"Sellers Woods Burgess, And",449,Elective,Hypertension,Inconclusive,Aspirin
+713,Dean Lambert,Ab-,Tara Rhodes,Inc Brown,337,Emergency,Obesity,Inconclusive,Ibuprofen
+714,Megan Mathews,A-,Mary Vargas Md,Hill-Duran,491,Urgent,Obesity,Abnormal,Lipitor
+715,Nicole Novak,O+,Autumn Smith,"Smith, Zamora Graham And",130,Elective,Asthma,Abnormal,Penicillin
+716,Kelly Davidson,Ab+,Alejandra Palmer,Kelly-Clark,376,Elective,Diabetes,Abnormal,Ibuprofen
+717,Briana Williams,Ab-,Tonya Johnson,Wilson-George,213,Elective,Diabetes,Inconclusive,Ibuprofen
+718,Nicole Ruiz,B+,Brian Chavez,Perkins-Chang,438,Emergency,Arthritis,Inconclusive,Aspirin
+719,Michael Bowman,O+,Ms. Ashley Johnson Md,"Ramirez And Baker Cox,",327,Elective,Diabetes,Inconclusive,Ibuprofen
+720,Tina Griffin,B+,Miss Mary Russell,"Vazquez, Coleman And Wallace",461,Emergency,Obesity,Normal,Lipitor
+721,Thomas Perez,B+,Tracy Santos,"Weeks And Robinson, King",202,Urgent,Hypertension,Normal,Penicillin
+722,Alisha Cantrell,B-,Catherine Mora,Quinn Llc,480,Urgent,Obesity,Normal,Aspirin
+723,Edgar Bailey,Ab+,Christine King,"And Graham Higgins, Bell",317,Emergency,Asthma,Normal,Ibuprofen
+724,Nicolas Ramirez,O+,Daniel Miller,"Jordan Gallagher, And Reid",144,Emergency,Obesity,Inconclusive,Paracetamol
+725,Jeffrey Brown,B-,Jose Davenport,Reed-Ray,413,Emergency,Cancer,Inconclusive,Paracetamol
+726,Scott Walsh,Ab+,Mrs. Ashley Miller,"And Patterson, Lam Coleman",471,Urgent,Asthma,Inconclusive,Aspirin
+727,Sean Stewart,B-,James Lozano,King Inc,500,Elective,Hypertension,Inconclusive,Lipitor
+728,Kenneth Hart,A-,Maria Norton,Rivera-Scott,391,Urgent,Asthma,Abnormal,Aspirin
+729,Yvette Mann,O+,Steven Mason,Schultz-Mccullough,268,Elective,Asthma,Inconclusive,Paracetamol
+730,Dr. Michael Erickson,Ab+,Julie Boyd,Plc Todd,196,Emergency,Diabetes,Inconclusive,Aspirin
+731,Kristina Barton,Ab-,Lisa Henderson,"And Martinez, Shaw Abbott",415,Elective,Asthma,Inconclusive,Lipitor
+732,John Lopez,Ab+,James Myers,Brown-Taylor,273,Emergency,Cancer,Abnormal,Paracetamol
+733,Megan Jones,B-,John Gray,Llc Nguyen,435,Urgent,Asthma,Inconclusive,Paracetamol
+734,Dominique Bennett,B-,Christopher Mccann,"And Blankenship Robbins Turner,",413,Elective,Cancer,Inconclusive,Aspirin
+735,Christopher Barton,Ab+,Sandra Ferguson,Wolfe Sons And,425,Urgent,Obesity,Abnormal,Ibuprofen
+736,Jesse Ford,Ab+,Kelly Chang,Inc Rodriguez,425,Emergency,Diabetes,Normal,Paracetamol
+737,Anna Coleman,O-,Amy Bullock,Robertson-Kaiser,443,Urgent,Asthma,Normal,Aspirin
+738,Zachary Mccarty,O+,Marcus Strong,"Moore, Gallegos And Smith",355,Elective,Cancer,Inconclusive,Penicillin
+739,Wendy Pennington,Ab-,Michael Rhodes,David-Sellers,398,Emergency,Arthritis,Normal,Lipitor
+740,Ellen Casey,Ab+,Casey Hodges,Edwards Ltd,162,Urgent,Obesity,Abnormal,Aspirin
+741,William Gonzales,B-,Rachel Brennan,Rivera-Holland,243,Elective,Diabetes,Abnormal,Ibuprofen
+742,Angelica Hall,A-,John Carr,Inc Price,234,Elective,Arthritis,Inconclusive,Lipitor
+743,Kaitlyn Cruz,A+,Holly Martin,"And Marshall Harris Marks,",109,Emergency,Obesity,Abnormal,Penicillin
+744,Paula Flores,A+,Kristen Chambers,Villegas-Mccoy,470,Elective,Arthritis,Normal,Ibuprofen
+745,Michael Mccoy,Ab+,Chelsea Woods,"Gregory Hudson, Romero And",337,Urgent,Obesity,Inconclusive,Ibuprofen
+746,Anthony Smith,Ab-,Carrie Stokes,Hernandez-Webster,338,Elective,Arthritis,Abnormal,Lipitor
+747,David Matthews,Ab+,Stephanie Butler,Group Walker,496,Elective,Diabetes,Normal,Penicillin
+748,Laura Murphy,A-,Bradley Cook,"And Small, Crane Hill",485,Elective,Cancer,Normal,Ibuprofen
+749,Courtney Peters,A+,Michael Rollins,Hansen-Travis,487,Elective,Asthma,Abnormal,Penicillin
+750,Meghan Adams,O-,Daniel Reed,Harris-Snyder,458,Elective,Diabetes,Inconclusive,Paracetamol
+751,Mitchell Ortega,O-,Mr. John Gonzales,"Lee Rodriguez Hobbs, And",450,Elective,Hypertension,Abnormal,Lipitor
+752,Rebecca West,B-,Miss Kristen Valdez,Sons Parker And,232,Elective,Obesity,Inconclusive,Paracetamol
+753,Christopher Leonard,O-,Laura Reed,"And Reed Williams, Hernandez",191,Emergency,Cancer,Abnormal,Lipitor
+754,Todd Neal,Ab+,Brittany Beltran,"Peters, And Olson Herman",156,Emergency,Hypertension,Inconclusive,Aspirin
+755,Timothy Garcia,A+,Thomas Hammond,Inc Castro,202,Urgent,Obesity,Abnormal,Penicillin
+756,Vanessa Fields,Ab+,Aaron Williams,Wong-Ho,109,Urgent,Hypertension,Abnormal,Paracetamol
+757,Robert Smith,A-,Rachel Smith,And Sons Mcclain,270,Elective,Hypertension,Normal,Lipitor
+758,Kaitlin Adams,B-,Donna Green,Plc Kim,166,Emergency,Asthma,Normal,Paracetamol
+759,Zachary Jefferson,O-,Heather Luna,Aguilar-Silva,303,Urgent,Hypertension,Normal,Ibuprofen
+760,Jacob Price,A-,Kimberly Williams,Brown-Blair,481,Emergency,Hypertension,Inconclusive,Penicillin
+761,Ross Baker,Ab+,Christopher Clements,Miller Llc,214,Urgent,Obesity,Abnormal,Ibuprofen
+762,Scott Boyle,Ab+,Brian Larson,"And Howard Ward, Jordan",266,Elective,Cancer,Abnormal,Paracetamol
+763,Destiny Taylor,A-,Scott Baker,Bailey Inc,267,Elective,Diabetes,Inconclusive,Penicillin
+764,Sandra Washington,B+,John Arellano,Stone-Horn,389,Urgent,Arthritis,Normal,Paracetamol
+765,Robert Simon,O-,Noah Valdez,"And Murphy Williams, Reyes",455,Urgent,Arthritis,Abnormal,Aspirin
+766,Susan Nichols,B-,Micheal Graham,Inc Franco,142,Urgent,Asthma,Abnormal,Penicillin
+767,Chelsey Wilson,A+,Michele Mcintyre,Simpson-Martinez,196,Elective,Asthma,Inconclusive,Aspirin
+768,Jason Andrews,A+,John Reynolds,Vance Plc,308,Elective,Cancer,Normal,Lipitor
+769,Marissa Miller,B-,Melissa Sanders,"Anderson James, Miller And",399,Emergency,Hypertension,Inconclusive,Lipitor
+770,Victoria Butler,A+,Yolanda Terry,Osborne Group,324,Elective,Hypertension,Inconclusive,Lipitor
+771,Danielle Garcia,O+,Evan Campbell,Newton-Lawrence,137,Urgent,Hypertension,Abnormal,Aspirin
+772,Henry Freeman,Ab+,Catherine Stewart,Barnes-Alexander,236,Elective,Diabetes,Inconclusive,Lipitor
+773,Beverly Gomez,O-,Alan Martinez,"Martin Taylor Johnson, And",321,Urgent,Obesity,Normal,Paracetamol
+774,Paul Collins,A+,Jennifer Thomas,Ltd Francis,218,Urgent,Arthritis,Normal,Paracetamol
+775,Jamie York,O+,Julie Hughes,Thompson-Dorsey,144,Emergency,Cancer,Inconclusive,Aspirin
+776,Courtney Austin,O-,Curtis Davenport,"Rodriguez Oconnor, Snyder And",494,Urgent,Asthma,Inconclusive,Lipitor
+777,Mary Smith,A-,Jason Patel,"Johnson Thompson And Crawford,",284,Elective,Asthma,Abnormal,Ibuprofen
+778,Matthew Weaver,Ab+,Eileen Carlson,"Evans And Ryan Phillips,",103,Elective,Cancer,Normal,Penicillin
+779,Jason Patterson,O-,Claudia Martinez,"And Butler, King Morton",304,Emergency,Hypertension,Inconclusive,Ibuprofen
+780,Bailey Roman,Ab+,Ariana Ruiz,Plc Ward,220,Elective,Asthma,Normal,Penicillin
+781,Bryan Boyd,Ab+,Eric Keith,Little Plc,374,Urgent,Arthritis,Inconclusive,Paracetamol
+782,Timothy Herman,B+,Ryan Nelson,Ltd Richard,289,Emergency,Cancer,Inconclusive,Penicillin
+783,Nicole Brown,B-,Joel Bennett,"Gonzalez And Meyers, Johnson",115,Urgent,Cancer,Abnormal,Lipitor
+784,Rebecca Brown,O+,Karen Smith,Plc Rodriguez,496,Elective,Arthritis,Inconclusive,Aspirin
+785,David Barrett,A-,Dr. Melanie Taylor,"And Cruz, Thompson Martinez",182,Emergency,Obesity,Abnormal,Paracetamol
+786,Daniel Torres,B+,Anthony Jensen,Inc Meadows,134,Emergency,Diabetes,Abnormal,Paracetamol
+787,Johnny Evans,A-,Arthur Greene,Inc Adkins,150,Elective,Asthma,Abnormal,Aspirin
+788,Kimberly Moreno,Ab+,Christine Castillo,"And Osborne Lopez, Castillo",330,Urgent,Arthritis,Normal,Ibuprofen
+789,Robert Shaw,Ab+,Stephen Welch,"Clark Blair, And Miller",415,Emergency,Arthritis,Inconclusive,Lipitor
+790,Eric Jimenez,O+,Taylor Moore,"Mcgee Nguyen, And Hatfield",313,Elective,Arthritis,Inconclusive,Aspirin
+791,Taylor English,A+,Matthew Williams,"Watson Mitchell Garcia, And",244,Elective,Asthma,Abnormal,Paracetamol
+792,Thomas Ferguson,Ab+,Logan Kaiser,Bennett Inc,289,Elective,Asthma,Normal,Penicillin
+793,Catherine Fowler,Ab-,Vanessa Hawkins,Ibarra Group,256,Elective,Arthritis,Abnormal,Aspirin
+794,Rodney Williams,Ab+,David Haynes,Johns-Patel,430,Urgent,Hypertension,Abnormal,Aspirin
+795,Brandon Lewis,O+,Glenn Newman,Thompson-Barnett,393,Elective,Diabetes,Normal,Ibuprofen
+796,Michael Griffin,B-,Autumn Rogers,Ltd Mills,428,Elective,Asthma,Abnormal,Penicillin
+797,Kathryn Herman,O+,Michael Fisher,Pham Llc,232,Urgent,Cancer,Inconclusive,Penicillin
+798,Jacqueline Sanchez,B+,Connie Caldwell Md,"Townsend, And Kent Garcia",375,Emergency,Cancer,Inconclusive,Aspirin
+799,Deborah Wright,Ab+,Mr. Ernest Stanley Md,"Campbell Chavez And Smith,",430,Elective,Hypertension,Inconclusive,Aspirin
+800,Patrick Myers,A-,Allison Clayton,Ltd Rivera,252,Urgent,Hypertension,Normal,Lipitor
+801,Bradley Baker,O+,Danny Parks,Llc Shah,364,Urgent,Hypertension,Inconclusive,Aspirin
+802,Sandra Moody,B-,Kimberly Costa,"Nguyen And Anderson Diaz,",123,Emergency,Obesity,Abnormal,Aspirin
+803,Robin Velasquez,A+,Katrina Fleming,"Smith, And Davis Cain",259,Urgent,Arthritis,Inconclusive,Lipitor
+804,Monica Fields,Ab+,James Taylor,Llc Mendoza,246,Emergency,Obesity,Abnormal,Ibuprofen
+805,Sean Benjamin,O-,Shannon Clarke,Andersen-Jones,184,Emergency,Asthma,Abnormal,Lipitor
+806,Sarah Short,O+,Jessica Reed,Pearson-Nguyen,184,Urgent,Obesity,Inconclusive,Aspirin
+807,Jennifer Huff,B+,Angela Guerrero,"Woods And Myers, Smith",270,Elective,Diabetes,Inconclusive,Lipitor
+808,Amanda Chapman,O-,Willie Mccall,"And Brown Hughes, Avery",497,Urgent,Obesity,Abnormal,Aspirin
+809,Patricia Alexander,Ab-,Robert Williams,Stein-Campbell,368,Urgent,Arthritis,Inconclusive,Penicillin
+810,Alicia Russell,Ab+,Shelby Johnson,"Hicks, Moon And Ayala",298,Elective,Asthma,Inconclusive,Paracetamol
+811,Allison Bowers,B-,Tony Ross,Carson-Johnson,448,Urgent,Obesity,Inconclusive,Aspirin
+812,Rhonda Miller,A+,Latoya Sullivan,Macdonald-Johnson,196,Urgent,Cancer,Abnormal,Ibuprofen
+813,Lisa Suarez,A-,Adam Alexander,"Collins Small, And Crawford",426,Urgent,Arthritis,Abnormal,Penicillin
+814,Ryan Larsen,O+,April Jones,"Lindsey Valdez, And Snyder",262,Emergency,Cancer,Abnormal,Lipitor
+815,Renee Riley,B+,Jacob Thompson,Riddle Inc,359,Urgent,Hypertension,Inconclusive,Aspirin
+816,Matthew Valdez,B+,Terry Nelson,Jordan-Bell,210,Urgent,Arthritis,Abnormal,Paracetamol
+817,John Sanchez,Ab-,Nicole Castro,Tanner-Cox,449,Emergency,Asthma,Normal,Paracetamol
+818,Audrey Ayala,A-,Michelle Kelly,"And Burke Clark, Johnson",120,Elective,Diabetes,Inconclusive,Paracetamol
+819,Robert Bailey,B+,Austin Lyons,"Russo Mahoney Edwards, And",101,Elective,Cancer,Inconclusive,Paracetamol
+820,Natasha Bailey,Ab-,Courtney Lee,West-Wise,271,Urgent,Cancer,Normal,Lipitor
+821,Mario Jones,Ab+,Edward Hanson,"And Khan, Foster Beard",276,Urgent,Hypertension,Normal,Lipitor
+822,Anthony Nguyen,A-,Brian Jones,"Hernandez, Jones Garrett And",469,Emergency,Asthma,Inconclusive,Lipitor
+823,Carolyn Smith,Ab-,Victoria Fletcher,"Mann Allen And Bush,",485,Urgent,Arthritis,Inconclusive,Penicillin
+824,Amanda Mcclain,Ab-,Kevin Craig,Miller-Rodriguez,451,Emergency,Cancer,Normal,Aspirin
+825,Kelly Marshall,A+,Carmen Moody,Martinez-Martin,104,Urgent,Arthritis,Normal,Aspirin
+826,Cameron Valenzuela,O+,Colleen Parker,Marsh Plc,183,Urgent,Arthritis,Inconclusive,Penicillin
+827,Matthew Welch,B+,Thomas Sandoval,"Jackson Stewart, Ramos And",238,Elective,Asthma,Abnormal,Penicillin
+828,John Stephens,O-,Susan Wang,"Potts Harris And Ortiz,",293,Elective,Asthma,Abnormal,Ibuprofen
+829,Ryan Christian,A+,David Christian,Villarreal-Rivera,132,Emergency,Obesity,Normal,Ibuprofen
+830,Robin Jones,A+,Wesley Tucker,Skinner-Sanford,112,Emergency,Asthma,Abnormal,Lipitor
+831,Brandon Soto,A+,Daniel Valenzuela,Rowe-Harrison,297,Emergency,Hypertension,Inconclusive,Aspirin
+832,Christian Gonzales,A+,Victoria Jackson,Fletcher Group,242,Elective,Hypertension,Abnormal,Lipitor
+833,Mercedes Franco,B-,Janet Christensen,Boone-Graham,395,Elective,Cancer,Normal,Paracetamol
+834,Jill Munoz,B+,Dennis Carter,"Harris, White Benson And",232,Elective,Obesity,Inconclusive,Penicillin
+835,Jeanette Martin,A+,Erica Becker,Group Cunningham,486,Urgent,Diabetes,Inconclusive,Aspirin
+836,Nicholas Mendoza,Ab+,Rachel Gibson,Lewis Ltd,321,Elective,Hypertension,Normal,Lipitor
+837,Eric Rodriguez,A-,Jacqueline Anderson,"And Torres Wilson, Moreno",494,Urgent,Cancer,Normal,Ibuprofen
+838,Kimberly Lamb,O-,Shawn Simon,"Sandoval, And Payne Newton",337,Elective,Obesity,Inconclusive,Penicillin
+839,Lisa Goodman,Ab-,Ryan Travis,Mckinney Llc,129,Urgent,Obesity,Normal,Ibuprofen
+840,Kevin Vazquez,Ab+,Jason Ramsey,Gonzalez-Tucker,114,Emergency,Asthma,Inconclusive,Paracetamol
+841,Lori Hunter,O-,Peter Garcia,Phillips-Walker,303,Emergency,Cancer,Abnormal,Lipitor
+842,Desiree Stevenson,O-,Benjamin Collier,Adams-Garza,154,Emergency,Cancer,Abnormal,Ibuprofen
+843,Wanda Payne,O-,Matthew Nelson,"Bowman Carr And Garcia,",481,Emergency,Cancer,Abnormal,Penicillin
+844,Heidi Higgins,O+,Brett Howard,Mcguire Group,252,Elective,Diabetes,Normal,Ibuprofen
+845,Luis Thomas,A-,Victor Keller,"Sosa Morris And Baker,",275,Emergency,Cancer,Inconclusive,Penicillin
+846,Gregory Brown Ii,O+,Kristen Hansen,Inc Lewis,236,Elective,Arthritis,Inconclusive,Ibuprofen
+847,Jacqueline Hawkins,O-,Ariana Benson,Inc Martinez,433,Elective,Obesity,Normal,Ibuprofen
+848,Mark French,A-,Rachel Shaw,"Burgess, Massey Osborne And",121,Urgent,Hypertension,Abnormal,Aspirin
+849,Shaun Jenkins,A-,Chelsea Yang,Johnson Inc,236,Elective,Diabetes,Abnormal,Lipitor
+850,Gary Allen,B-,Dr. Monica Wallace,Plc Johnson,396,Emergency,Obesity,Abnormal,Ibuprofen
+851,Kristen Hall,A-,Nicholas Sandoval,And Sons Pham,209,Urgent,Asthma,Abnormal,Aspirin
+852,Kelly Lozano,O+,Tina Lewis,Stewart Sons And,363,Elective,Obesity,Abnormal,Paracetamol
+853,John Wood,O+,Michael Taylor,Stewart Plc,477,Urgent,Cancer,Normal,Penicillin
+854,Andrew Burnett,Ab-,Jonathan Smith,Hughes Ltd,222,Emergency,Asthma,Normal,Penicillin
+855,Carol Anderson,B-,Dr. Patrick Hines,"Carter Carter, And Patterson",203,Elective,Hypertension,Abnormal,Ibuprofen
+856,Marc Haynes,A-,Dr. Lance Guzman,Schmidt-Hood,354,Urgent,Cancer,Inconclusive,Aspirin
+857,Janet Wise,B-,Jennifer Hart,"Wallace, Wu And Macias",468,Emergency,Cancer,Abnormal,Paracetamol
+858,Johnathan Shelton,A-,Mark Coffey,Parker-Martinez,319,Emergency,Diabetes,Normal,Penicillin
+859,Amanda Ball Md,A-,Mr. Derek Pena,Rodriguez-Schmidt,200,Urgent,Arthritis,Inconclusive,Aspirin
+860,Natasha Cook,O-,Kelly Simmons,Sons Rogers And,264,Urgent,Cancer,Inconclusive,Paracetamol
+861,Jason Garcia,O+,Amy Williams,"Young And Reyes Collins,",409,Emergency,Diabetes,Normal,Aspirin
+862,Jose Simon,Ab+,Melody Montgomery,Plc Drake,484,Urgent,Obesity,Abnormal,Lipitor
+863,Jennifer Fisher,O+,Steven Mcmillan,Williams-Valdez,210,Emergency,Asthma,Normal,Paracetamol
+864,Dakota Phillips,B+,Felicia Adams,"Mcclure Castro, And Bonilla",211,Urgent,Asthma,Abnormal,Paracetamol
+865,Anna Bowen,B-,Kevin Vaughn,Munoz-Meadows,107,Elective,Asthma,Abnormal,Lipitor
+866,Deborah Allen,O+,Eric Johnston,"King, Smith And Little",240,Urgent,Asthma,Abnormal,Lipitor
+867,Laura Davis,B+,Sean Davis,"Lawrence, Lopez Dunlap And",328,Urgent,Obesity,Abnormal,Paracetamol
+868,Beth Bailey,A-,Kathy Davis,"Howell Thompson, Garza And",114,Urgent,Cancer,Inconclusive,Lipitor
+869,Rick Berry,A+,Tiffany Alvarez,Weiss Plc,126,Emergency,Cancer,Normal,Paracetamol
+870,Robin Manning,Ab+,Yvonne Harper,"Allen Campbell, And Hurst",268,Elective,Hypertension,Abnormal,Aspirin
+871,Jennifer Wood,A-,Brenda Morgan Md,"And Cummings Rowe, Mathews",453,Urgent,Obesity,Abnormal,Ibuprofen
+872,Belinda King,Ab-,Linda Nguyen,"Frazier Brooks Sheppard, And",484,Elective,Cancer,Abnormal,Ibuprofen
+873,Jennifer Jones,A-,Katherine Wells,Group Ortega,197,Elective,Obesity,Normal,Lipitor
+874,Teresa Gomez,O-,David Diaz,"Saunders Curry, Jones And",423,Urgent,Obesity,Abnormal,Aspirin
+875,Laurie Brown,Ab+,Jeffrey Davis,"Patrick, And Tyler Arnold",499,Elective,Asthma,Normal,Paracetamol
+876,Amanda Stevens,O-,Jessica Ramirez,Sims-Henderson,164,Urgent,Asthma,Inconclusive,Ibuprofen
+877,Evan Grant,B-,Paul Mcneil,Llc Smith,186,Urgent,Arthritis,Abnormal,Penicillin
+878,Michael Weaver,A+,Andrea Ross,Mays Inc,319,Urgent,Obesity,Inconclusive,Penicillin
+879,Alicia Adams,O+,Christina Fox,Daniel Ltd,186,Elective,Asthma,Inconclusive,Paracetamol
+880,Roberta Bass,B-,John Preston,"Silva Schroeder, Finley And",331,Emergency,Cancer,Inconclusive,Aspirin
+881,Eric Wolfe,Ab+,Tiffany Green,Inc Cox,400,Urgent,Obesity,Abnormal,Penicillin
+882,Jeffrey Hernandez,A+,Bryce Mason,Llc Bennett,211,Emergency,Cancer,Abnormal,Lipitor
+883,Carolyn Lewis,O+,Angel Clark,Inc Wood,266,Urgent,Diabetes,Normal,Penicillin
+884,James Thomas,O+,Michael Kemp,Plc Marquez,196,Emergency,Asthma,Abnormal,Lipitor
+885,Renee Gray,Ab-,Joshua Francis Dds,Brown-Haley,351,Elective,Hypertension,Normal,Aspirin
+886,Ann Mathis,A+,Kathryn Henson,Inc Taylor,472,Emergency,Obesity,Abnormal,Lipitor
+887,Kimberly Johnson,B+,Mr. Caleb Torres,Hickman-Briggs,397,Urgent,Asthma,Abnormal,Lipitor
+888,Johnny Townsend,Ab-,Kimberly Cross,Hawkins-Watkins,218,Emergency,Cancer,Normal,Penicillin
+889,Regina Smith,A+,Maria Martinez,"Ruiz, Goodwin And Dominguez",201,Emergency,Arthritis,Normal,Aspirin
+890,Jasmine Brown,A+,Deanna Thomas,"Hayden And Miller, Schneider",209,Elective,Obesity,Inconclusive,Ibuprofen
+891,Marie Garrett,Ab+,Mary Perry,"Daniels, Nguyen Alvarez And",354,Elective,Obesity,Normal,Penicillin
+892,Cynthia Scott,B+,Roger Palmer,Morton-Johnson,257,Emergency,Asthma,Normal,Lipitor
+893,Bryan Arellano,B+,Mary Weiss,Wiggins Inc,455,Urgent,Cancer,Abnormal,Lipitor
+894,Cody Blackwell,A-,Veronica Gilbert,Bentley Inc,140,Elective,Hypertension,Normal,Aspirin
+895,Scott Wilson,Ab+,Veronica Crawford,Watts-Thompson,288,Urgent,Obesity,Inconclusive,Paracetamol
+896,Stacey Acevedo,O+,Dawn Martinez,"Hardy And Mason, Caldwell",200,Emergency,Diabetes,Inconclusive,Penicillin
+897,Susan Clark,A-,Matthew Howard,And Sons Evans,365,Urgent,Arthritis,Abnormal,Aspirin
+898,Edgar Wilson,O-,David Stevenson,Jackson-Smith,479,Urgent,Diabetes,Abnormal,Paracetamol
+899,Debra Brown,O-,Ryan Vargas,Washington Inc,360,Elective,Diabetes,Normal,Aspirin
+900,Andrew Reyes,A-,Cheyenne Garcia,Molina-Bowman,116,Urgent,Hypertension,Inconclusive,Ibuprofen
+901,Kimberly Larsen,Ab+,Danny Wells,"And Hunt, Andrews Watson",433,Emergency,Diabetes,Normal,Ibuprofen
+902,Jacob Schwartz,Ab+,James Perez,Inc Henderson,416,Emergency,Hypertension,Inconclusive,Lipitor
+903,Jose Chan,O+,Stanley Smith,Rowe Plc,203,Emergency,Hypertension,Normal,Lipitor
+904,Jason Henson,Ab-,John Fernandez,Acevedo-Henderson,263,Emergency,Obesity,Normal,Paracetamol
+905,Isaac Clements,A-,Jennifer Terrell,"Miller Blake Davis, And",180,Urgent,Obesity,Abnormal,Aspirin
+906,John Peters,Ab+,Meagan Rodriguez,Foster-Herring,307,Emergency,Obesity,Normal,Penicillin
+907,Joel Monroe,B-,Jesse Thompson,Moore-Brewer,261,Emergency,Asthma,Normal,Lipitor
+908,Bryan Owens,Ab-,John Graham,Trevino Ltd,483,Urgent,Asthma,Normal,Aspirin
+909,Megan Crane,B+,Elizabeth Zuniga,Butler-Hines,406,Urgent,Cancer,Inconclusive,Ibuprofen
+910,Robin Richardson,O-,Eric King,Inc Smith,224,Elective,Cancer,Abnormal,Penicillin
+911,Timothy Barber,B-,Nathaniel Dodson,"And Bradley, Bean Coleman",216,Urgent,Hypertension,Normal,Ibuprofen
+912,Patricia Watkins,Ab-,Vanessa Cruz,"Murphy Nguyen And Thompson,",260,Elective,Hypertension,Inconclusive,Paracetamol
+913,Dr. Jennifer Garza,B+,Michael Fisher,Carpenter-Dorsey,357,Urgent,Arthritis,Inconclusive,Lipitor
+914,Paul Wood,B-,Jennifer Brown,Wright Group,496,Urgent,Cancer,Inconclusive,Lipitor
+915,Zachary Cook,Ab-,Jonathan Wheeler,"Johnson And Bruce Nelson,",417,Emergency,Obesity,Normal,Paracetamol
+916,Jill Ewing,B-,Stephen Bond,"Fleming Garza, Davis And",228,Elective,Arthritis,Inconclusive,Paracetamol
+917,Michael Fernandez,Ab-,Nicholas Miller,Copeland-Martin,311,Elective,Hypertension,Inconclusive,Penicillin
+918,Mrs. Rachel Collins,O-,Virginia Berg,Bennett-Perry,240,Emergency,Obesity,Abnormal,Paracetamol
+919,Shirley Ward,Ab+,Joseph Hill,Roberts-White,327,Urgent,Diabetes,Abnormal,Paracetamol
+920,William Davis,B-,Melanie Wilson,"Flynn, And Lee Mcclain",352,Urgent,Arthritis,Abnormal,Lipitor
+921,Hannah Anderson,O-,Victoria Palmer,Inc Harper,198,Urgent,Arthritis,Normal,Aspirin
+922,Jonathan Williams,Ab+,Judith Gross,Morgan-Obrien,491,Urgent,Arthritis,Inconclusive,Aspirin
+923,Amber Ochoa,Ab-,Jerry Clarke,"Harris David Reed, And",318,Elective,Asthma,Abnormal,Lipitor
+924,Tyler Sheppard,B+,Dominic Vincent,Henderson-Nixon,244,Elective,Cancer,Inconclusive,Aspirin
+925,Mr. Philip Jackson V,Ab-,Jordan Greene,Rogers Inc,454,Elective,Asthma,Inconclusive,Penicillin
+926,Calvin Peterson,Ab+,Dr. Rebecca Koch,"Larson Mayer Smith, And",438,Elective,Diabetes,Inconclusive,Ibuprofen
+927,Kathryn Williams,O-,Eric Jones,"Jackson Gonzales, Giles And",192,Emergency,Asthma,Normal,Lipitor
+928,Keith Simmons,Ab-,Madison Wright,Adams-Valencia,274,Elective,Obesity,Inconclusive,Lipitor
+929,Sarah Bryant,Ab+,Kaitlyn Sandoval,"And Little Tanner, Gonzalez",347,Emergency,Asthma,Normal,Ibuprofen
+930,George Sanchez,Ab-,Matthew Miller,Willis-Murphy,435,Urgent,Cancer,Inconclusive,Aspirin
+931,Misty Camacho,A+,Roberta Shaw,Reynolds-Valencia,209,Urgent,Cancer,Inconclusive,Ibuprofen
+932,Thomas Bentley,B+,Eric Hurley,Brown Ltd,298,Emergency,Arthritis,Normal,Paracetamol
+933,Mrs. Deborah Allen,Ab+,Laura Wilson,And Sons Sanders,418,Urgent,Asthma,Abnormal,Lipitor
+934,Brian Mcdonald,B+,Michael Hubbard,Wilson-White,339,Urgent,Cancer,Normal,Paracetamol
+935,Tammy Hall,Ab-,Mary Hart,Gould-Lyons,217,Emergency,Asthma,Inconclusive,Ibuprofen
+936,Scott Wells,B+,Briana Dominguez,"And Farmer Jones Phillips,",340,Emergency,Asthma,Normal,Penicillin
+937,James Mcmahon,O+,Wendy Schroeder,Curtis Plc,320,Urgent,Arthritis,Inconclusive,Aspirin
+938,Kevin Young,Ab+,Guy Schaefer,"Young Baker, Frank And",361,Urgent,Hypertension,Normal,Penicillin
+939,Marcia Cardenas,A+,Anthony Pollard,Reynolds Group,147,Elective,Hypertension,Inconclusive,Lipitor
+940,Erin Lee,B+,Amanda Orozco,Martin-Thompson,191,Urgent,Arthritis,Abnormal,Penicillin
+941,Katherine Bennett,Ab-,Daniel Mcneil,Jackson-Ross,159,Urgent,Obesity,Inconclusive,Aspirin
+942,Elizabeth Curtis,O+,Sarah Farley,Foley-Marsh,236,Elective,Diabetes,Normal,Ibuprofen
+943,Donald Chase,B+,Jeremy Rodriguez,Faulkner-Jones,179,Elective,Asthma,Inconclusive,Penicillin
+944,Melanie Gonzalez,O-,Nicholas Murray,Spencer-Rhodes,234,Emergency,Diabetes,Normal,Aspirin
+945,Tammy George,A+,Jose Moore,"Walker And Ross Washington,",303,Urgent,Arthritis,Inconclusive,Paracetamol
+946,Rachel Roberts,A+,Gregory Johnston,Padilla-Craig,449,Urgent,Cancer,Abnormal,Paracetamol
+947,Thomas Cobb,Ab-,Nicholas Smith,Ayala-Townsend,295,Elective,Cancer,Normal,Aspirin
+948,William Barker,A-,Nicholas Hogan,Plc Cummings,280,Urgent,Arthritis,Inconclusive,Ibuprofen
+949,Alexander Rodriguez,Ab-,Garrett Campbell,Pugh-Bryan,374,Emergency,Diabetes,Inconclusive,Penicillin
+950,Benjamin Johnson,B-,Patricia Mcmahon,Young-Williams,370,Elective,Cancer,Inconclusive,Aspirin
+951,Kathleen Hull,A-,Gloria Burns,"Carroll Lewis Weiss, And",394,Elective,Diabetes,Normal,Aspirin
+952,Ashley Hartman,Ab-,Katrina Clay,"Tran Williams Morgan, And",312,Elective,Hypertension,Normal,Lipitor
+953,Bradley Morgan,B+,Mario Gonzalez,Silva-Nelson,259,Emergency,Arthritis,Inconclusive,Penicillin
+954,Kristen Conway,O-,Brandon Smith,"Mills Martinez, And Rodriguez",475,Elective,Obesity,Abnormal,Aspirin
+955,Dana Davis,Ab+,Howard Tate,Mccarty-Martin,152,Emergency,Asthma,Normal,Paracetamol
+956,Krista Mitchell,A-,Kathy Shelton,Sons And Contreras,208,Elective,Hypertension,Normal,Aspirin
+957,Brendan Lewis,O-,Gabriel Cooper,Walker And Sons,220,Emergency,Cancer,Normal,Paracetamol
+958,Eric Deleon,A-,Randy Jackson,"And Williams Brown, Hayes",304,Emergency,Diabetes,Abnormal,Ibuprofen
+959,Stephen Yang,Ab-,Melissa Rice,Stevens-Davies,257,Emergency,Diabetes,Normal,Lipitor
+960,Scott Hancock,O+,Brendan Gutierrez,"Martin, Rodriguez Osborne And",490,Elective,Arthritis,Abnormal,Penicillin
+961,Paige Newman,B-,Julie Smith,"And Hale, Long Khan",180,Urgent,Obesity,Normal,Ibuprofen
+962,John Gonzalez,B+,Rebecca Gregory,Sons And Mitchell,250,Elective,Diabetes,Abnormal,Paracetamol
+963,Jennifer Davenport,Ab+,Jennifer Young,Barnes-Alexander,400,Urgent,Hypertension,Normal,Aspirin
+964,Steven Ali,A-,Kelly Harrison,And Keller Sons,270,Urgent,Hypertension,Inconclusive,Penicillin
+965,Kimberly Jones,O-,Christina Rosales,"And Wilson Miller Wagner,",417,Elective,Asthma,Inconclusive,Paracetamol
+966,Scott Mahoney,B+,Cynthia Morales,"Johnson And Hale Durham,",220,Emergency,Diabetes,Normal,Aspirin
+967,Sandra Smith,B-,Eric Montes,"Sanford And Jones, Martinez",236,Urgent,Asthma,Abnormal,Penicillin
+968,Andrew Reese,B-,Brandi Kirby,Boyd Llc,113,Emergency,Asthma,Normal,Ibuprofen
+969,Samantha Sharp,A-,Debra Weaver,Henderson-Cole,251,Elective,Arthritis,Normal,Aspirin
+970,Dr. Timothy Benitez,B-,Rita Arias,Daugherty-Small,256,Urgent,Hypertension,Abnormal,Penicillin
+971,Chad Hart,A-,Joseph Haley,"Ortiz Lam, Vasquez And",206,Elective,Arthritis,Normal,Penicillin
+972,Robert Powell,B-,Marvin Allen,Baker-Pineda,365,Elective,Arthritis,Inconclusive,Paracetamol
+973,Janet Torres,Ab+,Glenda Perez,"Elliott, Sanders And Hooper",139,Emergency,Cancer,Inconclusive,Paracetamol
+974,Paul Johnson,A-,Thomas Russell,"And Adams Russo, Sexton",323,Emergency,Obesity,Normal,Ibuprofen
+975,Cassandra Gonzales,B+,Tina Lynn,"And Abbott Campbell Palmer,",271,Urgent,Diabetes,Normal,Penicillin
+976,Patricia Griffin,Ab+,Kayla Bridges,"Jones Walters Cannon, And",478,Emergency,Arthritis,Normal,Lipitor
+977,Stacey Rivera,O+,Ryan Horne,Ltd Clark,134,Urgent,Arthritis,Abnormal,Paracetamol
+978,Aaron Wong,Ab-,Mark Gallagher,Barrett Llc,159,Urgent,Asthma,Abnormal,Lipitor
+979,David Stafford,A-,Sean Davis,And Sims Sons,413,Elective,Asthma,Normal,Paracetamol
+980,Kara Martin,B-,Jack Glenn,"Perez, And Williams Hernandez",190,Elective,Diabetes,Inconclusive,Penicillin
+981,Michael Garcia,O-,Lorraine Bryant,"Holmes Contreras Boone, And",491,Urgent,Arthritis,Normal,Ibuprofen
+982,Samantha Williams,O+,Albert Smith Dvm,Dorsey-Mcguire,459,Emergency,Asthma,Normal,Aspirin
+983,Michael Williams,O+,Jason Sanchez,Randall-Juarez,234,Emergency,Cancer,Normal,Ibuprofen
+984,Robert Vargas,O+,Ann Baldwin,Glass-Taylor,288,Elective,Hypertension,Abnormal,Aspirin
+985,Leslie Ward,O+,James Hamilton,Group Velasquez,317,Emergency,Arthritis,Normal,Ibuprofen
+986,Kimberly Garcia,O-,Stephanie Ingram,Plc Hill,295,Elective,Diabetes,Inconclusive,Paracetamol
+987,Amanda Ortiz,B-,Megan Smith,Inc Elliott,365,Elective,Cancer,Normal,Aspirin
+988,Tracy Davis,O-,Daniel Ramirez,Plc Mendoza,304,Emergency,Hypertension,Inconclusive,Penicillin
+989,Javier Alvarez,B-,Christopher Crawford,And Stanley Sons,286,Emergency,Diabetes,Abnormal,Lipitor
+990,Angela Herring,A+,Alicia Rose,Perez Inc,241,Emergency,Asthma,Normal,Aspirin
+991,Beverly Mccoy,A-,Joshua Mccoy,"Everett, Higgins And Roach",439,Elective,Arthritis,Inconclusive,Aspirin
+992,Heather Ray,Ab-,Virginia Good,Gomez-Taylor,489,Emergency,Cancer,Abnormal,Paracetamol
+993,Melissa Gonzales,A+,Edward Dillon,Johnson-Williams,134,Emergency,Hypertension,Abnormal,Lipitor
+994,Timothy Compton,A-,Lindsey Torres,"Brown And Gillespie, Long",222,Urgent,Asthma,Abnormal,Penicillin
+995,Janet Cervantes,B+,Wendy Miller,Hernandez Llc,278,Elective,Arthritis,Normal,Aspirin
+996,Daniel Tran,A+,Justin Adkins,Williams Group,459,Elective,Hypertension,Normal,Aspirin
+997,Michael Lewis,B-,Catherine Gonzalez,Adams Llc,387,Emergency,Obesity,Normal,Ibuprofen
+998,David Morgan,Ab-,Bryan Miller,"And Peterson Rodriguez, Daniel",170,Urgent,Arthritis,Inconclusive,Ibuprofen
+999,Mark Mcpherson,B+,Krystal Wilson,Mitchell-Garcia,197,Emergency,Obesity,Inconclusive,Aspirin
+1000,Kim Coleman,Ab-,Wayne Lucas,Harding-Fisher,237,Emergency,Cancer,Abnormal,Lipitor
+1001,Angela May,Ab-,Angela Graves,Llc Butler,478,Emergency,Diabetes,Abnormal,Ibuprofen
+1002,Karen Hicks,A-,Ricky Patel,Inc Barnes,425,Urgent,Diabetes,Abnormal,Aspirin
+1003,Morgan Haynes,B-,Danielle Pitts,Russo-Thompson,120,Emergency,Hypertension,Normal,Ibuprofen
+1004,Michael Adams,O+,William Burns,"And Kelly Hancock, Fitzgerald",233,Urgent,Asthma,Abnormal,Penicillin
+1005,Ian Miller,Ab-,Cynthia Smith,"Walker, And Bass Estrada",354,Elective,Obesity,Normal,Lipitor
+1006,Robert Stokes,A-,James Palmer,Jones-Hill,165,Elective,Asthma,Abnormal,Paracetamol
+1007,Joseph Hughes,Ab-,Samantha Leblanc,"Sanchez, Willis And Sanchez",164,Elective,Obesity,Normal,Aspirin
+1008,Shannon Smith Md,Ab-,Richard Welch,Floyd-Neal,382,Emergency,Hypertension,Abnormal,Paracetamol
+1009,Carol Brown,A-,Stephanie Wallace,Parks Plc,116,Elective,Hypertension,Normal,Aspirin
+1010,Lisa Morales,O-,Edward Montgomery,Inc Watkins,300,Emergency,Asthma,Abnormal,Lipitor
+1011,Robert Osborne,Ab-,Molly Lopez,"Taylor Cooper, Stewart And",216,Urgent,Diabetes,Inconclusive,Aspirin
+1012,David Thomas,O+,Brian Harris,Plc Campbell,434,Urgent,Asthma,Inconclusive,Penicillin
+1013,Amanda Gray,A-,Gary Sanders,Malone-Lee,240,Emergency,Cancer,Abnormal,Penicillin
+1014,Martha Pitts,Ab+,Michelle Monroe,"Bishop, Wong Brown And",366,Elective,Diabetes,Abnormal,Ibuprofen
+1015,Vanessa Evans,O+,Anthony Wade,Brown-Lynch,353,Elective,Hypertension,Abnormal,Lipitor
+1016,Stacey Ortega,O+,Victoria Simmons,Cameron Inc,272,Elective,Hypertension,Normal,Lipitor
+1017,Kristy Meyer,Ab-,Juan Davidson,"Crawford, And Bird Moore",138,Emergency,Diabetes,Normal,Aspirin
+1018,Teresa Allen,O+,Keith King,Li-Mcneil,113,Urgent,Cancer,Inconclusive,Paracetamol
+1019,Christopher Moore,O+,Sandra Young,Ltd May,124,Urgent,Diabetes,Abnormal,Lipitor
+1020,Cheryl Scott,O-,Nicholas Morgan,Bernard-Martin,375,Emergency,Cancer,Normal,Aspirin
+1021,Michael Franklin,O+,Carlos Ford,Blankenship-Moore,423,Emergency,Obesity,Normal,Aspirin
+1022,Erica Wagner,B-,Shelly Fowler,Llc Garner,376,Urgent,Diabetes,Inconclusive,Penicillin
+1023,Susan Watts,O+,Bobby Moses,"Bell, Levine And Reeves",494,Elective,Obesity,Normal,Aspirin
+1024,Robert Smith,O+,Paul Smith,Weaver Sons And,475,Urgent,Asthma,Abnormal,Paracetamol
+1025,Justin Moyer,A+,Mariah Pham,Robertson-Cohen,201,Elective,Cancer,Inconclusive,Ibuprofen
+1026,Norman Cross,B-,Jonathan White,Sanchez-Cunningham,118,Elective,Asthma,Inconclusive,Aspirin
+1027,Robin Horton,B-,Matthew Walker,Garza-King,298,Emergency,Asthma,Abnormal,Paracetamol
+1028,Robert Fisher,O-,Kelly Smith,Norris-Matthews,127,Emergency,Cancer,Normal,Paracetamol
+1029,Mrs. Lauren Ruiz Md,O+,Theodore Stewart,Hawkins-Smith,272,Emergency,Cancer,Normal,Paracetamol
+1030,Victoria Roberts,O-,John Hahn,"Reeves, Jones And Martin",427,Elective,Arthritis,Abnormal,Penicillin
+1031,Brian Dickerson,B+,Mallory Jones,Inc James,278,Urgent,Hypertension,Abnormal,Aspirin
+1032,Catherine Barron,B-,Anthony Robinson,Dawson-Mendoza,362,Elective,Arthritis,Normal,Aspirin
+1033,Jeffrey Robinson,A+,Andrea Gutierrez,"Russell And Moss Moreno,",473,Elective,Asthma,Abnormal,Paracetamol
+1034,Brendan Kennedy,B-,Tabitha Norris,"Norris, Matthews And Khan",227,Elective,Asthma,Normal,Penicillin
+1035,Kathryn Stewart,A+,Mark Walls,Gill Group,197,Elective,Arthritis,Inconclusive,Ibuprofen
+1036,Jamie Huynh,Ab+,Brent Lee,"Walker And Wells, Caldwell",217,Elective,Arthritis,Normal,Paracetamol
+1037,Todd Ross,Ab+,Chad Strong,"Williams And Payne Burke,",245,Urgent,Asthma,Inconclusive,Penicillin
+1038,Allison Stein,B-,Christopher Horn,Ryan Ltd,383,Elective,Asthma,Abnormal,Lipitor
+1039,Daniel Ball,Ab+,Ronald Burch,Evans-Powell,167,Elective,Hypertension,Inconclusive,Lipitor
+1040,Aaron Archer,B-,Cynthia Villanueva,"Montes Case And Mendez,",108,Urgent,Cancer,Inconclusive,Paracetamol
+1041,Crystal Soto,A-,David Mendoza,"Franklin Dixon And Chen,",132,Elective,Obesity,Abnormal,Aspirin
+1042,Brian Camacho,Ab+,Anna Weber,"Pitts, And Rogers Jenkins",261,Urgent,Diabetes,Normal,Aspirin
+1043,Matthew Walker,O-,Tara Bender,Brewer Ltd,321,Elective,Diabetes,Inconclusive,Ibuprofen
+1044,Jerry Martin,A+,Katrina Davila,"Carter And Green Watkins,",445,Elective,Asthma,Abnormal,Paracetamol
+1045,Lauren Patterson,O-,Victoria Hudson,Gonzalez-Salazar,470,Emergency,Asthma,Normal,Ibuprofen
+1046,Kevin Owen,A-,William Aguilar,"Sandoval, And Green Downs",189,Elective,Hypertension,Normal,Lipitor
+1047,David Lucas,O+,Susan Hernandez,"James Turner, And Yu",484,Emergency,Obesity,Abnormal,Lipitor
+1048,Dale Peters,A+,Kelly Jenkins,"Obrien Lewis Anderson, And",454,Emergency,Obesity,Inconclusive,Penicillin
+1049,Patrick Bowen,B+,Danielle Tucker,Wright-Frederick,342,Elective,Arthritis,Normal,Paracetamol
+1050,Zachary White,A-,Robin Cortez,"And West Wilkerson, Foster",106,Elective,Diabetes,Abnormal,Lipitor
+1051,Caroline Peterson,O-,William Johnson,Nichols-Vazquez,149,Urgent,Arthritis,Normal,Aspirin
+1052,Stephen Davis,O+,Tyler Smith,"Walker, Mckee And Hurst",162,Elective,Hypertension,Inconclusive,Penicillin
+1053,Eric Garner,O-,Matthew Roy,"Horne, Butler And Mcgee",201,Emergency,Hypertension,Normal,Aspirin
+1054,Jessica Howell,A+,Steven Paul,Llc Neal,161,Urgent,Asthma,Normal,Aspirin
+1055,Laura Williams,A+,Vincent Ramirez,Hood-Reed,168,Elective,Hypertension,Normal,Penicillin
+1056,Jesus Lopez,O-,Jennifer Garcia,Moore-Lewis,394,Emergency,Hypertension,Abnormal,Aspirin
+1057,Raymond Roberts,Ab-,Holly Hogan,"And Davis Bennett, Burgess",384,Urgent,Cancer,Normal,Lipitor
+1058,Brandon White,B+,Latoya Smith,"And Morrison Wright, Mcfarland",107,Elective,Diabetes,Abnormal,Paracetamol
+1059,Briana Berry,Ab-,Stanley Mckenzie,"And Henderson, Rivera Barker",260,Urgent,Asthma,Abnormal,Penicillin
+1060,Sarah Mcdonald,O+,Ann Rodriguez,Martinez-Alexander,380,Urgent,Diabetes,Normal,Penicillin
+1061,Matthew Wallace,O+,Amy Evans,Armstrong-Baker,221,Urgent,Cancer,Normal,Aspirin
+1062,Stephen Shepard,A-,Chad Robinson,Austin Llc,316,Emergency,Diabetes,Inconclusive,Penicillin
+1063,Frederick Mendez,B+,James Boyle,Inc Mccoy,497,Emergency,Cancer,Normal,Aspirin
+1064,Alexandria Bradley,O-,Christopher Cunningham,"Morrow Bennett, Higgins And",381,Elective,Hypertension,Inconclusive,Aspirin
+1065,Sherry Ferguson,O-,Jessica Williams,"Mathews Cruz And Roth,",188,Emergency,Hypertension,Abnormal,Lipitor
+1066,Sharon Taylor,A-,Caroline Lozano,Sons Mcdaniel And,428,Emergency,Cancer,Inconclusive,Ibuprofen
+1067,Anna Rodriguez,A-,Jeffery Wilson,"Fitzgerald, Cummings Reed And",306,Urgent,Asthma,Normal,Ibuprofen
+1068,Nicholas Waters,A+,Victoria Miller,Jordan Group,451,Urgent,Diabetes,Normal,Penicillin
+1069,Mary Mahoney,O+,Rachel Donovan,Branch-Lopez,270,Elective,Cancer,Normal,Aspirin
+1070,Devin Acevedo,A+,Bethany Jones,Flores-Davis,427,Elective,Diabetes,Abnormal,Lipitor
+1071,Elizabeth Vargas,Ab+,Jerome Townsend,Plc Daniel,198,Urgent,Arthritis,Normal,Ibuprofen
+1072,Philip Smith,Ab+,William Sharp,Blair Llc,165,Urgent,Arthritis,Abnormal,Penicillin
+1073,Lindsay Sanders,O-,Joe Beasley,Anderson-Edwards,425,Elective,Cancer,Inconclusive,Ibuprofen
+1074,Amber Moss,A-,Sharon Crawford,"Franco Anderson, Davidson And",381,Emergency,Arthritis,Normal,Aspirin
+1075,Nicole Lee,B+,Christian Olson,Inc Jackson,191,Urgent,Cancer,Inconclusive,Lipitor
+1076,Dawn Barrett,Ab-,Hannah Hayden,Ray-Flores,381,Elective,Asthma,Normal,Penicillin
+1077,Michael Porter,A+,Paul Decker,Henry-Buchanan,271,Emergency,Cancer,Normal,Ibuprofen
+1078,Maurice Cox,Ab+,Cameron Atkins,Ltd Freeman,206,Urgent,Asthma,Normal,Penicillin
+1079,Dennis Bradley,Ab+,Antonio Taylor,"And King Carter Kaufman,",386,Emergency,Asthma,Abnormal,Lipitor
+1080,Christopher Clark,O+,Andrea Escobar Md,Plc Wood,429,Emergency,Cancer,Abnormal,Aspirin
+1081,David Flynn,O+,Kendra Wilson,Jenkins-James,239,Elective,Asthma,Normal,Lipitor
+1082,Adam Martin,A+,Michelle Warren Dvm,Contreras-Sanchez,118,Emergency,Diabetes,Inconclusive,Ibuprofen
+1083,Emily Sparks,O-,Bradley Walker,"Miller, Stein Hicks And",184,Elective,Diabetes,Inconclusive,Lipitor
+1084,Sara Russo,A+,Virginia Waters,Llc Frank,125,Elective,Arthritis,Abnormal,Paracetamol
+1085,Dylan Hardy,B-,Brett Jones,Dunn-Burns,422,Emergency,Cancer,Abnormal,Aspirin
+1086,Sandra Camacho,Ab-,Angela Boyer Md,Key-Nguyen,345,Emergency,Obesity,Normal,Lipitor
+1087,Shannon Ayala,B-,William Ramirez,"And Skinner, Simmons Scott",291,Emergency,Arthritis,Abnormal,Penicillin
+1088,Randy Little,B-,Ryan Allen,"And Graves, Roth Jackson",383,Elective,Asthma,Normal,Ibuprofen
+1089,Barbara Reyes,A-,Derek Clark,"Lawrence And Valenzuela, Jones",404,Elective,Hypertension,Inconclusive,Lipitor
+1090,Laura Hogan,O+,Robert Arroyo,"And Wilson, Bradley Mccoy",322,Elective,Asthma,Inconclusive,Penicillin
+1091,Tiffany Jackson,O-,Patricia Reed,Parker Llc,261,Emergency,Asthma,Abnormal,Paracetamol
+1092,Zachary Davis,A-,Sydney Holmes,Pitts-Taylor,325,Urgent,Cancer,Inconclusive,Paracetamol
+1093,John Williamson,B-,Christina Lawrence,Ltd Rangel,151,Emergency,Asthma,Normal,Penicillin
+1094,Cody Hill,A-,Meredith Brown,"And Wilson Madden Jimenez,",329,Urgent,Hypertension,Normal,Penicillin
+1095,Daniel Wang,Ab+,Jose Schultz,"Myers Williams And Mcdaniel,",172,Urgent,Arthritis,Abnormal,Ibuprofen
+1096,Andrew Wilson,A-,Thomas Solomon,Ltd Callahan,279,Emergency,Arthritis,Normal,Ibuprofen
+1097,Jason Young,Ab-,Deborah Cisneros,"James, Moore Hawkins And",264,Elective,Cancer,Abnormal,Lipitor
+1098,David Wilson,A-,Kevin Davis,"Dickerson And Duncan, Wright",366,Elective,Arthritis,Normal,Paracetamol
+1099,Timothy Moore,B-,Arthur Bailey,"Perry Larson And Berger,",144,Urgent,Arthritis,Normal,Ibuprofen
+1100,Michelle Vazquez,A-,Douglas Moore,"Alvarez Clark, And Francis",389,Elective,Asthma,Abnormal,Aspirin
+1101,Julian Robinson,Ab+,Carrie Brown,"And Weber, West Deleon",300,Elective,Cancer,Abnormal,Penicillin
+1102,Paula Butler,O-,Lisa Mckay,"Reynolds, And Hall Ross",366,Elective,Hypertension,Normal,Lipitor
+1103,Laura Harris,O-,Kyle Robinson,"And Morrison Christensen, Kent",225,Urgent,Hypertension,Abnormal,Lipitor
+1104,Carmen Reed,A+,Monique Miller,Pope-Turner,206,Elective,Asthma,Inconclusive,Aspirin
+1105,David Allen,O+,Jennifer Taylor,Ltd Fox,147,Urgent,Hypertension,Normal,Paracetamol
+1106,Emily Williams,B+,Sharon Campbell,Howard-Davis,244,Elective,Diabetes,Abnormal,Aspirin
+1107,Thomas Preston,O+,Miss Tammy Robinson Md,Martin-Schmidt,333,Emergency,Diabetes,Abnormal,Ibuprofen
+1108,Samantha Williams,O+,William Dillon,Garcia-Joseph,275,Urgent,Arthritis,Inconclusive,Ibuprofen
+1109,Daniel Johnson,Ab+,David Bartlett,Cruz Plc,119,Emergency,Hypertension,Abnormal,Penicillin
+1110,Erik Howard,B+,Darlene Austin,"Schwartz Poole Mills, And",471,Elective,Diabetes,Abnormal,Penicillin
+1111,Allison Anderson,B-,Mark Williams,Johnston-Jones,287,Emergency,Diabetes,Abnormal,Ibuprofen
+1112,Jennifer Williams,Ab-,Paula Hall,Inc Gibbs,254,Emergency,Hypertension,Inconclusive,Paracetamol
+1113,Tamara Sullivan,Ab+,Taylor Townsend Jr.,Inc Gutierrez,309,Urgent,Obesity,Inconclusive,Aspirin
+1114,Isaac Williams,O-,Cynthia Carrillo,Klein Ltd,205,Elective,Obesity,Abnormal,Penicillin
+1115,Catherine Knox,O-,Robert Jackson,Inc Key,464,Emergency,Obesity,Inconclusive,Paracetamol
+1116,Patricia Fletcher,O-,Jennifer Reese,Miller-Vega,495,Elective,Asthma,Normal,Paracetamol
+1117,Patrick Quinn,Ab+,Lauren Greene,Johnson-Sanchez,124,Urgent,Diabetes,Abnormal,Penicillin
+1118,Alicia Morris,A+,Emily Wood,Sanchez-Campos,435,Elective,Arthritis,Inconclusive,Penicillin
+1119,Jennifer Cooke,O-,John Parsons,Davis-Mcpherson,468,Emergency,Asthma,Inconclusive,Penicillin
+1120,Matthew Jensen,Ab-,Crystal Sullivan,"And Kelly Johnson Nielsen,",280,Elective,Obesity,Inconclusive,Penicillin
+1121,John Hall,O-,Michael Washington,Hunt-Rodriguez,486,Elective,Asthma,Abnormal,Lipitor
+1122,William Brown,O-,Ronald Henderson,Ltd Crawford,309,Emergency,Obesity,Inconclusive,Ibuprofen
+1123,Aaron Miranda,A+,Loretta Sosa,Ltd Estrada,236,Urgent,Arthritis,Inconclusive,Penicillin
+1124,Jason Welch,O-,Brian Wilson,"Lawson, Li And Hensley",160,Emergency,Obesity,Abnormal,Aspirin
+1125,Charles Johnson,O-,Lisa Bailey,Combs Sons And,214,Emergency,Cancer,Normal,Aspirin
+1126,Nicole Gay,A+,Christopher Thomas,"And Moran, Wallace Quinn",295,Elective,Arthritis,Abnormal,Aspirin
+1127,Bryan Weaver,O+,Matthew Lozano,"Hall And Ray, Johnson",283,Emergency,Hypertension,Normal,Penicillin
+1128,Barbara Taylor,Ab+,Robert Lester,Armstrong-Fox,268,Urgent,Obesity,Abnormal,Ibuprofen
+1129,Brian Brown,O-,Danielle Boyd,And Mccoy Sons,258,Elective,Arthritis,Normal,Paracetamol
+1130,April Young,Ab+,Brooke Booth,"Miller And Greene, Patel",214,Emergency,Hypertension,Abnormal,Penicillin
+1131,Stephen Oneal,B+,Curtis Mckay,"White Berry, Palmer And",457,Urgent,Hypertension,Abnormal,Paracetamol
+1132,Samuel Foster,Ab-,Linda Brady,Fisher-Fitzgerald,119,Elective,Hypertension,Inconclusive,Paracetamol
+1133,Patricia Smith,Ab+,Mr. Jason Alvarado,"Myers Estrada, Perez And",150,Emergency,Cancer,Abnormal,Aspirin
+1134,Heather Owen,B+,Rodney Johnson,Martin Group,245,Elective,Hypertension,Abnormal,Lipitor
+1135,Elizabeth Brown,A-,Kimberly Nunez,Sons Butler And,384,Urgent,Obesity,Inconclusive,Aspirin
+1136,Daniel Casey,A+,Charles Johnson,"Jennings Jensen And Waters,",382,Elective,Arthritis,Inconclusive,Penicillin
+1137,Joseph Noble,Ab-,Tyler Morales,Johnson-Thomas,134,Emergency,Arthritis,Abnormal,Ibuprofen
+1138,Tonya Sanders,B+,Gerald Miller,"Miller, Foster And Evans",225,Emergency,Obesity,Normal,Ibuprofen
+1139,Tyler Carney,Ab+,Michael Friedman,Lane-Pitts,244,Elective,Arthritis,Inconclusive,Paracetamol
+1140,Maureen Fritz,O-,Adam Hayes,Ltd Nelson,395,Elective,Asthma,Abnormal,Penicillin
+1141,Patricia Hernandez,Ab-,Brian Mendez,Walsh Llc,125,Emergency,Hypertension,Inconclusive,Aspirin
+1142,Christine Gomez,Ab+,James Andersen,Owen-Powell,256,Elective,Arthritis,Inconclusive,Paracetamol
+1143,Deborah Warren Dds,Ab-,Michelle Schwartz,Rogers-Davidson,320,Emergency,Diabetes,Normal,Paracetamol
+1144,Whitney Smith,A-,Brad Crawford,Rodriguez-Miller,179,Emergency,Hypertension,Normal,Ibuprofen
+1145,Erik Mason,O+,Jillian Bauer,Gomez-Gilbert,318,Urgent,Arthritis,Inconclusive,Ibuprofen
+1146,Nicholas Stewart,Ab+,Andrew Newton,Rojas-Rodriguez,319,Emergency,Obesity,Inconclusive,Lipitor
+1147,Sheila Adams,A+,John Henderson,Newman-Jackson,270,Elective,Asthma,Normal,Ibuprofen
+1148,Amy Byrd,O+,Victor Hood,"And Smith Dickerson Hart,",399,Urgent,Diabetes,Normal,Lipitor
+1149,Aaron Goodman,Ab-,Brandon Jones,Moore-Freeman,177,Emergency,Diabetes,Inconclusive,Ibuprofen
+1150,Christopher Gilbert,Ab+,Victor Moore,Leon-Barajas,463,Elective,Obesity,Normal,Aspirin
+1151,Michael Montgomery,A+,Samuel Finley,Collins-Esparza,474,Elective,Obesity,Abnormal,Aspirin
+1152,Courtney Larson,Ab-,Joshua Reese,"Clarke, Roberts Simmons And",466,Emergency,Arthritis,Inconclusive,Lipitor
+1153,Christy Schmidt,O-,Jason Martinez,Ltd Wells,186,Emergency,Obesity,Inconclusive,Ibuprofen
+1154,Michael Macdonald,A+,Jonathan Monroe,Group Obrien,420,Emergency,Hypertension,Abnormal,Penicillin
+1155,Bobby Hamilton,O+,Erik Andrade,Llc Knight,303,Elective,Obesity,Abnormal,Ibuprofen
+1156,James Quinn Md,B+,Leslie Lewis,Parker-Flores,204,Emergency,Diabetes,Abnormal,Ibuprofen
+1157,Richard Green,Ab+,Diane Pratt,Group Hall,474,Urgent,Diabetes,Inconclusive,Paracetamol
+1158,Gail Jones,B+,Christian Hall,Mann-Soto,383,Urgent,Obesity,Inconclusive,Penicillin
+1159,Karina Adams,A-,Jacob Barton,Inc Williams,276,Urgent,Hypertension,Inconclusive,Penicillin
+1160,Zachary Wyatt Dds,Ab-,Nathan Murphy,Caldwell-Velez,243,Emergency,Hypertension,Normal,Aspirin
+1161,Brett Gutierrez,O-,Kristen Barrera,Stevens-Mcdonald,433,Elective,Asthma,Inconclusive,Paracetamol
+1162,Jennifer Bennett,A+,Matthew Alexander,Inc Jackson,218,Urgent,Arthritis,Normal,Lipitor
+1163,Sean Barton,B+,Andrea Nguyen,Taylor-Hart,489,Urgent,Arthritis,Inconclusive,Aspirin
+1164,Daniel Smith,Ab-,Melissa Jensen,Guzman-Stanton,475,Urgent,Asthma,Inconclusive,Lipitor
+1165,Cheryl Figueroa,Ab-,Tracy Woods,Sons And Brown,434,Elective,Cancer,Inconclusive,Lipitor
+1166,Bradley Burke,B+,Alvin Young,Inc Clark,436,Elective,Cancer,Abnormal,Aspirin
+1167,Michael Davis,Ab+,Andrew Green,Lopez-Flowers,230,Emergency,Diabetes,Abnormal,Lipitor
+1168,Deborah Chapman,Ab-,Joseph Davis,Sons And Powell,281,Urgent,Hypertension,Abnormal,Aspirin
+1169,Anna Hancock,B+,Sara Wood Dds,Ltd Simpson,420,Emergency,Hypertension,Normal,Penicillin
+1170,Debra Russell,Ab+,Carrie Silva,Plc Thomas,402,Urgent,Obesity,Abnormal,Penicillin
+1171,Seth Harris,Ab+,Joseph Deleon,Ltd Wright,400,Emergency,Arthritis,Inconclusive,Paracetamol
+1172,Veronica Williams,B+,Carl Hudson,Cline Ltd,336,Urgent,Diabetes,Abnormal,Aspirin
+1173,Andrew Santiago,Ab-,Brian Hartman,Russell-Torres,458,Elective,Diabetes,Abnormal,Ibuprofen
+1174,Ana Davis,B-,Cheryl Morris,"Sanders White, And Hutchinson",408,Elective,Diabetes,Abnormal,Lipitor
+1175,Christopher Gonzalez Jr.,A-,Janet Powell,Llc Moran,296,Emergency,Obesity,Inconclusive,Lipitor
+1176,Jill Monroe,A+,Linda Moyer,Meyers Ltd,102,Urgent,Obesity,Normal,Paracetamol
+1177,Julie George,O+,Joanne Hines,Lewis Llc,455,Emergency,Cancer,Abnormal,Paracetamol
+1178,Chase Lee,Ab-,Jaime Jackson,Levy-Watson,461,Elective,Arthritis,Inconclusive,Lipitor
+1179,Nicole Ray,O+,Eric Harris,"Boyer Hudson Sanchez, And",145,Urgent,Cancer,Normal,Aspirin
+1180,Belinda Garcia,A-,Robert Wood,Kelley Llc,387,Urgent,Asthma,Abnormal,Aspirin
+1181,Kathryn Hunter,B+,Veronica Washington,Thomas-Smith,126,Urgent,Asthma,Inconclusive,Ibuprofen
+1182,Jonathan Carpenter,O+,Susan Berg,And Elliott Sons,393,Elective,Cancer,Abnormal,Aspirin
+1183,Brian Raymond,B+,Ethan Bowman,Greer-Rodriguez,347,Urgent,Asthma,Abnormal,Lipitor
+1184,Steven Perez,B-,Mitchell Marshall,Simmons-Lloyd,263,Urgent,Arthritis,Abnormal,Lipitor
+1185,Virginia Fisher,O-,Katherine Cooper,"Lee Reid Santiago, And",483,Emergency,Cancer,Normal,Ibuprofen
+1186,Mr. Michael Simon Md,Ab-,Jason Costa,Davis-Rivera,256,Emergency,Asthma,Inconclusive,Paracetamol
+1187,Carl Stewart,O-,Darrell Riley,Henry-Osborne,399,Emergency,Hypertension,Abnormal,Ibuprofen
+1188,Sean Brown,Ab+,Michael Chang,Lopez-Cook,142,Elective,Arthritis,Normal,Aspirin
+1189,Bryan Reynolds,A-,Brandon Hart,"And Becker Baker Owens,",340,Emergency,Arthritis,Normal,Lipitor
+1190,Victoria Hernandez,O-,Christopher Phelps,"And Ward Foster, Wagner",268,Emergency,Asthma,Inconclusive,Paracetamol
+1191,Carl Brown,Ab+,Laura Wells,Lewis-Gallegos,420,Emergency,Cancer,Abnormal,Aspirin
+1192,Perry Brown,A-,Mary Oliver,Torres Inc,206,Emergency,Hypertension,Normal,Ibuprofen
+1193,Karen Briggs,A+,Dale Lang,"Gutierrez, Taylor And Mason",392,Emergency,Diabetes,Abnormal,Ibuprofen
+1194,Andrea Anderson,O+,Scott Gibson,Oneill-Sharp,279,Urgent,Cancer,Normal,Ibuprofen
+1195,Kelly Finley,A+,Amy Martinez,Mckee Ltd,271,Emergency,Hypertension,Abnormal,Ibuprofen
+1196,Mr. Franklin Collins,A+,Alyssa Lawrence,Llc Hancock,321,Elective,Hypertension,Inconclusive,Lipitor
+1197,Gina Quinn,O-,William Henry,Jones Llc,352,Emergency,Asthma,Abnormal,Paracetamol
+1198,Sarah Craig,O+,Philip Calhoun,Plc Cruz,469,Emergency,Obesity,Abnormal,Penicillin
+1199,Nicole Perry,O-,Susan Miranda,Inc Soto,264,Urgent,Asthma,Inconclusive,Lipitor
+1200,Mr. David Pratt,B-,James Farrell,"Woodard And Ellis Casey,",139,Elective,Diabetes,Inconclusive,Lipitor
+1201,Arthur Gomez,B+,Alexis Robbins,Sullivan-Gibson,208,Emergency,Cancer,Normal,Aspirin
+1202,Dr. Amy Tran,B+,James Buchanan,Ltd Meyers,494,Urgent,Obesity,Normal,Penicillin
+1203,Ralph Griffin,O+,Mrs. Claire Stark,"And Flores Sharp, Ross",362,Emergency,Cancer,Abnormal,Penicillin
+1204,Johnny Wade,Ab+,Barbara Garner,And Friedman Sons,370,Urgent,Cancer,Inconclusive,Ibuprofen
+1205,Gregory Christensen,B+,Daniel Allen,"Myers Edwards, And Chandler",122,Elective,Diabetes,Normal,Aspirin
+1206,Ashley Nguyen,Ab+,Michael Phillips,Gordon-Baker,106,Elective,Diabetes,Normal,Ibuprofen
+1207,Patricia Murphy,Ab+,Barbara Gamble,Aguilar-Howard,444,Elective,Asthma,Abnormal,Aspirin
+1208,Cody Chase,O-,Robert Burns,"Smith And Neal Jones,",150,Elective,Obesity,Inconclusive,Paracetamol
+1209,Joshua Hill,B-,Shannon Baker,"And Tran Fields, Harris",424,Elective,Diabetes,Normal,Lipitor
+1210,Cody Bradley,A+,Amy Gonzalez,"Wright And Le Marshall,",142,Emergency,Asthma,Abnormal,Ibuprofen
+1211,David Camacho,Ab-,Carolyn Valenzuela,King Plc,102,Urgent,Arthritis,Abnormal,Penicillin
+1212,Paul Pugh,O+,Alex Carroll,"Townsend Taylor Khan, And",346,Emergency,Cancer,Abnormal,Ibuprofen
+1213,Aaron Goodman,Ab+,John Henderson Dds,Garcia-Williams,363,Elective,Hypertension,Normal,Ibuprofen
+1214,Joshua Burnett,B+,Kenneth Daniel,And Sons Dawson,267,Elective,Asthma,Normal,Ibuprofen
+1215,Mr. William Logan,B-,Bonnie Cook,"Walter Robinson Jackson, And",457,Emergency,Cancer,Normal,Aspirin
+1216,Taylor Wheeler,O-,Julie Jones,"And Ward Smith, Villanueva",234,Urgent,Hypertension,Abnormal,Paracetamol
+1217,Michael Nichols,A-,James Tyler,Jones-Gray,297,Elective,Diabetes,Normal,Penicillin
+1218,Ronald Davis,Ab+,Patrick Lopez,Brown Llc,494,Urgent,Diabetes,Inconclusive,Ibuprofen
+1219,Jack Santos,B+,Marissa Small,"And Martin, Simpson Hall",247,Elective,Arthritis,Inconclusive,Lipitor
+1220,Philip Smith,Ab-,Manuel Gonzales,Diaz Group,340,Urgent,Diabetes,Inconclusive,Lipitor
+1221,Benjamin Norris,A-,Benjamin Sanchez,"King Kelly Lewis, And",450,Emergency,Obesity,Normal,Aspirin
+1222,Tracy Hahn,O-,Tony Lopez,"Avila Hernandez, Jones And",326,Emergency,Diabetes,Inconclusive,Aspirin
+1223,Felicia Little,Ab+,Darren Jacobson,Gilbert-Jones,418,Emergency,Hypertension,Abnormal,Aspirin
+1224,Kayla Smith,A-,Danielle Johnson,"Prince Hoffman And Wilson,",303,Emergency,Asthma,Inconclusive,Paracetamol
+1225,Walter Jennings,O-,Amanda Bentley,Sons Ford And,352,Urgent,Asthma,Normal,Lipitor
+1226,Ariel Williams,B-,Deborah Frederick,Alexander-Austin,333,Elective,Asthma,Normal,Aspirin
+1227,Karen Duncan,O-,Jamie Jensen,Schmitt Ltd,335,Elective,Cancer,Inconclusive,Penicillin
+1228,Erin Petty,Ab+,Julia Mcbride,Cruz Inc,127,Urgent,Obesity,Abnormal,Aspirin
+1229,Laura Parrish,A-,Mitchell Thomas,"Murray, And Robinson Torres",190,Urgent,Asthma,Abnormal,Aspirin
+1230,Tiffany Gardner,Ab-,Evan White,"Mckenzie Maldonado, Acosta And",202,Elective,Hypertension,Abnormal,Lipitor
+1231,Crystal Gonzalez,B+,Mary Roman,"Peterson May Henry, And",360,Elective,Cancer,Inconclusive,Lipitor
+1232,Natalie Green,Ab+,Jackson Gonzales,"Jones, Landry Mcknight And",445,Urgent,Hypertension,Inconclusive,Aspirin
+1233,Nancy Ramirez,A-,Elijah Rivera,Smith-Wilson,318,Emergency,Diabetes,Abnormal,Paracetamol
+1234,Alyssa Gonzales,Ab-,Sharon Freeman,"Carr Smith, And Smith",431,Elective,Cancer,Inconclusive,Aspirin
+1235,Tina Davis,B-,Alicia Harris,"Smith, Williams Wilkins And",211,Urgent,Arthritis,Inconclusive,Paracetamol
+1236,Christina Turner,O+,Natalie Elliott,Ltd Thomas,416,Urgent,Arthritis,Abnormal,Ibuprofen
+1237,Seth Hall,A-,Lisa Smith,"And Williams Rodriguez Johnson,",207,Emergency,Asthma,Abnormal,Aspirin
+1238,Samantha Crawford,A+,Dr. Ashley Roman,"Webster, Daniels Lowery And",362,Emergency,Asthma,Normal,Paracetamol
+1239,Brandon Campbell,O-,Earl Johnson,Sons Hanson And,389,Elective,Arthritis,Normal,Penicillin
+1240,Gail Roberts,A-,Lori Martinez,Taylor-Small,277,Urgent,Arthritis,Normal,Aspirin
+1241,James Hernandez,Ab+,Karl Grant,Calderon-Rodriguez,324,Urgent,Asthma,Abnormal,Lipitor
+1242,Jay Hoover,A-,Walter Adams,Parsons-Martinez,455,Emergency,Cancer,Abnormal,Aspirin
+1243,Jerome Roy,O-,Matthew Stewart,Malone-Khan,348,Elective,Asthma,Normal,Aspirin
+1244,Jason Barrett,Ab+,Dr. Christopher Ramirez,Bradley-Beck,191,Emergency,Asthma,Abnormal,Aspirin
+1245,Jeremy West,A-,Phillip Brown,"Brown Baker, Phillips And",171,Elective,Asthma,Inconclusive,Penicillin
+1246,Matthew Lamb,B+,Richard Sanchez,Miller Inc,309,Emergency,Arthritis,Inconclusive,Ibuprofen
+1247,Robert Phillips,O-,William Thompson,Stafford-Johnson,170,Urgent,Arthritis,Normal,Ibuprofen
+1248,Sarah Hinton,B-,Brian Castro,"Terry And Diaz Ward,",272,Elective,Asthma,Inconclusive,Ibuprofen
+1249,Brenda Lee,B-,Keith Gutierrez,Freeman Llc,276,Urgent,Diabetes,Abnormal,Penicillin
+1250,Danielle Allen,O-,Christine Cline,Banks-Johnson,432,Urgent,Arthritis,Normal,Ibuprofen
+1251,Andrew Steele,O-,Donald Dixon,"Dixon, And Davies Carpenter",118,Emergency,Cancer,Inconclusive,Paracetamol
+1252,Michael Mason Md,O-,Mark Smith,Taylor-Jones,186,Urgent,Arthritis,Inconclusive,Paracetamol
+1253,Andrew Perry,A+,James Mccarthy,Smith-Mayo,464,Urgent,Diabetes,Abnormal,Ibuprofen
+1254,Robert Boyd,A+,Joshua Adams,"Hernandez Montoya, And Escobar",113,Elective,Diabetes,Normal,Lipitor
+1255,Tina Crawford,A+,Annette Williams,"White And Smith Villegas,",270,Urgent,Cancer,Abnormal,Ibuprofen
+1256,Gary Moore,B+,Heather Norman,Parker-Austin,222,Emergency,Hypertension,Inconclusive,Lipitor
+1257,Austin Foster,B-,Jill King,Ware Inc,453,Elective,Hypertension,Abnormal,Penicillin
+1258,Austin Smith,B+,Ronald Edwards,Copeland-Gibson,347,Emergency,Hypertension,Inconclusive,Ibuprofen
+1259,Jennifer Bradley,A+,Jennifer Carter,Bates-Flores,319,Elective,Diabetes,Abnormal,Aspirin
+1260,Carolyn Keller,B+,Jacqueline Fry,"Hernandez, And Taylor Smith",142,Urgent,Cancer,Normal,Aspirin
+1261,Gary Collins,B-,Frank Williams,Inc Gomez,350,Elective,Cancer,Inconclusive,Aspirin
+1262,Sandra Miller,B+,Deanna Wade,"And Hoover Long, Johnson",226,Elective,Diabetes,Inconclusive,Penicillin
+1263,Brianna Williams,A+,Stephanie Cox,Sons And Johnson,477,Elective,Obesity,Normal,Penicillin
+1264,Bruce Kim,B+,Zoe Alexander,Sons And Diaz,197,Elective,Arthritis,Abnormal,Paracetamol
+1265,Donald White,A+,Justin Ayala,Sons And Garcia,228,Emergency,Obesity,Normal,Lipitor
+1266,Mark Ryan,A+,Gregory Harvey,"Griffin Espinoza, Berg And",164,Urgent,Arthritis,Inconclusive,Aspirin
+1267,Casey Parker,A-,Rose Malone,Lyons-Wiley,239,Urgent,Obesity,Inconclusive,Aspirin
+1268,Ryan Patterson,Ab-,Sara Sutton,White-Phillips,366,Urgent,Hypertension,Abnormal,Lipitor
+1269,Theodore Martin,B-,Lee Beck,"Trujillo Thompson, And Hoffman",284,Urgent,Cancer,Abnormal,Aspirin
+1270,Maria Haley,A+,Jerry Hinton,Christian Inc,486,Urgent,Arthritis,Normal,Aspirin
+1271,Jason Sanders,O+,Diana Jones,Rogers-Garcia,463,Urgent,Diabetes,Abnormal,Ibuprofen
+1272,Jorge Singleton,Ab-,Donna Carr,Rosales-Haynes,493,Emergency,Diabetes,Abnormal,Aspirin
+1273,Thomas Kramer,A+,Kathleen Wang,Beasley-Cain,454,Elective,Arthritis,Abnormal,Lipitor
+1274,Elizabeth James,O-,Mrs. Ruth Sheppard,"Myers Alvarez And Marshall,",127,Emergency,Cancer,Abnormal,Aspirin
+1275,Brett Cobb,B-,Erika Bright,Erickson And Sons,342,Emergency,Hypertension,Normal,Lipitor
+1276,Brett Gallegos,A+,Elizabeth Hall,Gutierrez Plc,273,Elective,Diabetes,Inconclusive,Ibuprofen
+1277,Lisa Dean,B+,Jennifer Jones,Benson-Johnson,327,Urgent,Hypertension,Abnormal,Paracetamol
+1278,Curtis Diaz,A-,Connie Hurst,"And Flores Smith Williams,",178,Elective,Hypertension,Inconclusive,Paracetamol
+1279,Alexander Morgan,A-,Taylor Pace,"Baker Armstrong, And Schneider",289,Urgent,Arthritis,Inconclusive,Lipitor
+1280,Stacy Wright,Ab+,Karen Wolf,Browning-Moore,148,Elective,Arthritis,Normal,Penicillin
+1281,Brian Mcdaniel,B+,Brian George,Bates-Torres,269,Emergency,Asthma,Abnormal,Ibuprofen
+1282,Samuel Barton,O+,Robert Levine,Group Hunt,392,Emergency,Obesity,Abnormal,Penicillin
+1283,Tommy Farrell,O+,Penny Hill,"Weaver And Parks, Odom",432,Urgent,Cancer,Abnormal,Lipitor
+1284,Thomas Hamilton,O-,Laura Wheeler,Russo Llc,371,Emergency,Obesity,Inconclusive,Penicillin
+1285,Joan Glover,A-,Erik Lambert Dvm,"Hester, Thomas Richards And",194,Urgent,Diabetes,Abnormal,Aspirin
+1286,Dr. Julia Watson,A+,Sherry Vazquez,Ltd Torres,394,Urgent,Obesity,Normal,Penicillin
+1287,Chelsea Reed,O+,Summer Gonzalez,"Garcia White, And Cobb",456,Elective,Obesity,Inconclusive,Penicillin
+1288,Jason Romero,A+,Ashley Washington,"And Stephens Ortiz Campbell,",480,Elective,Diabetes,Normal,Penicillin
+1289,Alexandra Carlson,O-,Meredith King,Stevenson Ltd,303,Urgent,Cancer,Abnormal,Ibuprofen
+1290,Maria Dorsey,Ab+,Deborah Yoder,Chandler-Ballard,350,Elective,Asthma,Normal,Lipitor
+1291,Joy Mack,B+,Jack Hale,Sons And Hernandez,114,Emergency,Obesity,Inconclusive,Lipitor
+1292,Kimberly Haney,Ab-,Stephanie Suarez,Plc Chavez,288,Urgent,Asthma,Inconclusive,Paracetamol
+1293,Donald Matthews,B-,Raymond Duncan,Escobar-Briggs,150,Emergency,Arthritis,Normal,Penicillin
+1294,Joshua Meyers,Ab+,Johnny Nash,Santiago-Sloan,256,Emergency,Diabetes,Normal,Aspirin
+1295,Sabrina Miller,O-,Bryan Hill,Sampson And Sons,267,Emergency,Asthma,Normal,Penicillin
+1296,Melissa Montgomery,Ab+,Anthony Howell,"And Lee Rodriguez Morris,",251,Urgent,Asthma,Normal,Penicillin
+1297,Reginald Johnson,Ab+,Sarah Smith,Gonzalez-Maldonado,360,Elective,Diabetes,Abnormal,Penicillin
+1298,Amy Nguyen,B+,Benjamin Ritter,Thompson-Hays,466,Emergency,Arthritis,Inconclusive,Ibuprofen
+1299,Scott Dalton,A+,Benjamin Turner,"David And Byrd Alexander,",159,Elective,Cancer,Abnormal,Ibuprofen
+1300,Frank Mendez,Ab-,Martha Palmer,And Dixon Sons,332,Urgent,Hypertension,Abnormal,Penicillin
+1301,Dawn Lutz,A+,Thomas Martinez,Group Martinez,263,Urgent,Hypertension,Inconclusive,Lipitor
+1302,James Miller,O+,Maureen Mcknight,Lawson-Williams,329,Elective,Cancer,Normal,Aspirin
+1303,Gregory Shannon,B+,Leslie Smith,"Diaz Chaney Russell, And",166,Emergency,Asthma,Abnormal,Aspirin
+1304,Dale Russell,O+,Brian Friedman,Guzman-Griffin,492,Urgent,Diabetes,Inconclusive,Lipitor
+1305,Albert Walters,A+,Shelby Walters,"Cox Stone, And Merritt",108,Elective,Arthritis,Abnormal,Penicillin
+1306,Kimberly Ferrell,Ab-,Angela Jones,Ltd Trujillo,299,Urgent,Asthma,Inconclusive,Penicillin
+1307,Erica Peters,Ab+,Mrs. Mary Brown,"And Williams Schmidt, Jennings",371,Elective,Asthma,Abnormal,Penicillin
+1308,Barbara Poole,A+,Joseph Wallace,Frazier-White,367,Emergency,Asthma,Abnormal,Lipitor
+1309,Erin Rose,A+,Danielle Davis,Romero-Sanchez,126,Elective,Obesity,Inconclusive,Aspirin
+1310,Erik Walker,A-,Sherry Williamson,Ltd Cline,486,Elective,Obesity,Inconclusive,Paracetamol
+1311,Alexandria Williams,O+,Joseph Brooks,"And Melton, Lee Williams",463,Urgent,Arthritis,Inconclusive,Aspirin
+1312,Mary Ramos,Ab-,Diane Sellers,Llc Thompson,491,Elective,Asthma,Inconclusive,Penicillin
+1313,John Johnson,Ab-,Mary Armstrong,Johnson Plc,454,Urgent,Hypertension,Normal,Ibuprofen
+1314,Gregory Frederick,A+,Megan Olson,Sanchez Group,180,Urgent,Arthritis,Abnormal,Penicillin
+1315,Luis Lopez,A+,Michael Nguyen,Barnes-Floyd,129,Emergency,Asthma,Normal,Paracetamol
+1316,Anita Warren,O-,Jennifer Kaiser,"And Davies, Wilson Ortiz",138,Elective,Diabetes,Inconclusive,Paracetamol
+1317,Tasha Dawson,Ab+,Douglas Barnes,"Duffy And Hull, Wright",123,Urgent,Arthritis,Normal,Paracetamol
+1318,Michael Douglas,O-,Terry Gibson,Sons And Flores,323,Emergency,Obesity,Normal,Aspirin
+1319,Tammy Merritt,A-,Glenn Martinez,Thomas-Martin,474,Urgent,Hypertension,Normal,Lipitor
+1320,Elizabeth Reed,B-,Carla Curtis,Davis-Lee,166,Urgent,Diabetes,Abnormal,Ibuprofen
+1321,Mr. Austin Maldonado,B+,Jared Henderson,"Hardy Flynn, And Park",407,Urgent,Cancer,Inconclusive,Paracetamol
+1322,Kathleen Green,Ab-,Clarence Harrington,Inc Smith,347,Urgent,Cancer,Inconclusive,Aspirin
+1323,Jody Shaw,O-,Patty Morrison,"Williams Scott Melton, And",286,Elective,Diabetes,Inconclusive,Paracetamol
+1324,Jerome Jordan,B-,Lori Chapman,Green-Sweeney,127,Elective,Arthritis,Normal,Ibuprofen
+1325,Alexandra Collins,B-,Robert Mata,"And Reid, Williams Hernandez",471,Emergency,Arthritis,Abnormal,Paracetamol
+1326,Ryan Tran,A+,Jesse Wiley,Martinez-Ortega,353,Elective,Asthma,Abnormal,Penicillin
+1327,William Allen,B-,Sarah Campbell,Hawkins-Delacruz,413,Urgent,Diabetes,Normal,Paracetamol
+1328,Daniel Dean,A+,Sharon Adkins,Smith-Copeland,372,Emergency,Cancer,Abnormal,Paracetamol
+1329,John Espinoza,O+,Kristen King,Reid Llc,430,Emergency,Diabetes,Abnormal,Aspirin
+1330,Denise Coleman,B-,Allen Salas,Hawkins-Campbell,262,Elective,Asthma,Abnormal,Lipitor
+1331,Tammy Hernandez,A-,Madison Campos,"And Park Burke, Weber",309,Urgent,Asthma,Normal,Penicillin
+1332,Sean Bradley,Ab+,Timothy Rodriguez,"Maldonado Kelly Lewis, And",370,Urgent,Arthritis,Normal,Penicillin
+1333,Shelby Martinez,B+,Victoria Evans,"Bass And Hudson, Pittman",326,Elective,Diabetes,Normal,Penicillin
+1334,Antonio Jenkins,Ab-,Justin Martinez,Aguirre-Williams,215,Elective,Asthma,Inconclusive,Ibuprofen
+1335,James Curtis,B+,Matthew Sellers,Watson-Gillespie,230,Urgent,Arthritis,Inconclusive,Paracetamol
+1336,Julie Young,O-,Jeffrey Wilson,Taylor Llc,236,Elective,Cancer,Normal,Paracetamol
+1337,Raymond Nelson,O+,Stephen Mills,"Graham Nelson Shelton, And",205,Elective,Obesity,Abnormal,Aspirin
+1338,Jill Smith,O-,Michelle Sanchez,Boyd-King,303,Urgent,Obesity,Normal,Ibuprofen
+1339,Adrian Mcbride,B+,Jasmine Hernandez,"Smith And Gomez, Cook",451,Emergency,Diabetes,Inconclusive,Ibuprofen
+1340,Jeffrey Farley,Ab+,Olivia Martin,Thomas-Logan,183,Urgent,Obesity,Abnormal,Paracetamol
+1341,Breanna Garcia,B+,Jason West,"Swanson Robinson, And Sanchez",338,Emergency,Asthma,Abnormal,Lipitor
+1342,Amy Dyer,O+,Daniel King,"And Mccormick Nelson, Parker",495,Emergency,Cancer,Normal,Paracetamol
+1343,Kristen Garcia,A-,Kelly Fowler,Ltd Reed,243,Urgent,Asthma,Inconclusive,Lipitor
+1344,Mr. Gregory Jordan,B-,Carol West,Inc Taylor,269,Urgent,Obesity,Inconclusive,Lipitor
+1345,Jennifer Morgan,A+,Kevin Sanford,And Mclaughlin Sons,418,Urgent,Hypertension,Normal,Lipitor
+1346,Alexandria Stephens,Ab+,Michael Bean,Day Llc,357,Emergency,Hypertension,Inconclusive,Paracetamol
+1347,Dr. Jordan Hartman,Ab-,Eric Santiago,Jordan-Allen,464,Emergency,Asthma,Abnormal,Penicillin
+1348,Elizabeth Mcgee,Ab-,Charles Nixon,Plc Stone,280,Elective,Asthma,Abnormal,Aspirin
+1349,Andrew Johnson,A+,David Edwards,"Klein Johnson And Lopez,",388,Emergency,Cancer,Abnormal,Ibuprofen
+1350,Sharon Schmidt,O-,Steven Bailey,Henson-Smith,440,Elective,Hypertension,Normal,Aspirin
+1351,Michael Phillips,Ab+,Jesse Welch,Morrison-Thomas,372,Urgent,Cancer,Inconclusive,Penicillin
+1352,Jennifer Bennett,A+,Sandy Green,"Ross Gibson And Rios,",339,Emergency,Hypertension,Inconclusive,Paracetamol
+1353,Charles Meyers,A-,Richard Gonzalez,Garcia-Newman,306,Elective,Asthma,Normal,Ibuprofen
+1354,Jonathan Baker,A-,Emily Gross,Llc Buchanan,412,Elective,Cancer,Inconclusive,Penicillin
+1355,Lisa Holder,O-,James Navarro,Miller-Lambert,281,Urgent,Obesity,Inconclusive,Paracetamol
+1356,Nicole Smith,Ab+,Jennifer Mendez,Wheeler-Richards,274,Urgent,Diabetes,Abnormal,Ibuprofen
+1357,Kristen Copeland,B+,Jennifer Smith,Davis-Young,268,Emergency,Diabetes,Normal,Aspirin
+1358,Kathy Morales,B+,Angela King,Knight-Thomas,491,Urgent,Obesity,Abnormal,Ibuprofen
+1359,Randall Fitzgerald,B+,Stephanie Chan,Llc Brewer,133,Elective,Asthma,Normal,Ibuprofen
+1360,Monique Alexander,Ab+,Hector Pena,Llc Jones,160,Urgent,Hypertension,Inconclusive,Penicillin
+1361,Heidi Harmon,Ab+,Chad Kelley,Madden-Pope,460,Urgent,Arthritis,Normal,Penicillin
+1362,Brian Johns,B+,Madison Phillips,Plc Hunt,429,Emergency,Hypertension,Normal,Aspirin
+1363,Ryan Wolfe,O-,Kevin Maldonado,Inc Hernandez,263,Urgent,Cancer,Abnormal,Aspirin
+1364,Robin Lopez,B+,Elizabeth Phillips,"Fernandez, Robertson Maxwell And",116,Emergency,Arthritis,Normal,Paracetamol
+1365,Debra Downs,B-,John Crawford,"Miller And Riley, Gillespie",229,Urgent,Asthma,Normal,Ibuprofen
+1366,Benjamin Townsend,Ab-,Laura Jenkins,Group Herman,185,Emergency,Cancer,Inconclusive,Lipitor
+1367,Maurice Boone,O-,Abigail Salas,Jones-Patel,181,Urgent,Arthritis,Inconclusive,Lipitor
+1368,Brian Mayer,B-,Holly Smith,"Garcia Obrien, Casey And",374,Emergency,Diabetes,Normal,Lipitor
+1369,Tracy Hammond,A-,Stacy Knight,Nolan Plc,400,Emergency,Hypertension,Inconclusive,Ibuprofen
+1370,Matthew Roberts,B-,Amber Olsen,Miller-Guzman,489,Emergency,Diabetes,Inconclusive,Ibuprofen
+1371,Richard West,O-,Brooke Hernandez,Davidson-Keith,239,Emergency,Asthma,Abnormal,Penicillin
+1372,Kristine Montoya,O+,Eric Calderon,Sons And Gray,117,Urgent,Diabetes,Normal,Penicillin
+1373,Eric Mack,A+,Matthew Hayes,"Campbell Murray And Anderson,",367,Emergency,Obesity,Inconclusive,Paracetamol
+1374,Gary Adkins,B+,Karen Robinson,Kelly-Owens,338,Urgent,Cancer,Normal,Aspirin
+1375,Christopher Russell,O-,Susan Brandt,Paul Ltd,276,Elective,Cancer,Inconclusive,Lipitor
+1376,Nicole Pollard,A-,Jaime Blair,Harris Inc,234,Urgent,Obesity,Normal,Lipitor
+1377,Amber Rodriguez,Ab+,Eddie Hall,Ltd Moore,102,Emergency,Asthma,Normal,Aspirin
+1378,Lisa Thompson,O-,Jared Leon,Taylor-Valenzuela,498,Elective,Hypertension,Normal,Ibuprofen
+1379,Daniel Huang,B+,Craig Cordova,Jackson-Morton,134,Urgent,Obesity,Inconclusive,Ibuprofen
+1380,Kelly Simon,Ab-,Juan Evans,"And Williams Aguilar Jones,",416,Urgent,Asthma,Inconclusive,Aspirin
+1381,Mr. Michael Lee,Ab+,John Butler,Patrick-Levine,106,Urgent,Hypertension,Normal,Aspirin
+1382,John Stewart,O+,Isaac Cabrera,Patel Plc,256,Urgent,Asthma,Abnormal,Paracetamol
+1383,Karen Gonzalez,O-,Andre Young,"Griffin, Ali And Mckinney",111,Elective,Asthma,Abnormal,Penicillin
+1384,Curtis Hurst,O+,Jennifer Mullins,"George Vasquez, Russell And",474,Urgent,Asthma,Normal,Lipitor
+1385,Kevin Cobb,Ab-,Kelly Morales,Ward-Vega,125,Emergency,Cancer,Abnormal,Penicillin
+1386,Gregory Henderson,A-,Lauren Bowman,Brown-Warner,115,Emergency,Cancer,Normal,Lipitor
+1387,Samuel Humphrey,Ab+,Shawn Townsend,Daugherty-Smith,205,Elective,Asthma,Abnormal,Aspirin
+1388,Jessica Medina,B+,Deanna Riggs,"Richards Edwards And Taylor,",327,Emergency,Asthma,Inconclusive,Ibuprofen
+1389,Riley Stanley,A+,Shelley Martinez,Mcclure-Williams,306,Emergency,Obesity,Inconclusive,Lipitor
+1390,Jennifer Taylor,B+,Kimberly Gonzalez,English Ltd,156,Emergency,Asthma,Normal,Lipitor
+1391,Julie Buck,O+,Katie Fletcher,Sanchez-Wilson,265,Urgent,Cancer,Abnormal,Ibuprofen
+1392,Amanda Cruz,B+,Paula Murray,"Patterson And Hall, Kidd",254,Emergency,Cancer,Normal,Penicillin
+1393,Chad Morgan,O-,Bradley Smith,"Mitchell Sanders, And Beasley",412,Urgent,Diabetes,Abnormal,Penicillin
+1394,Richard Tran,A+,Brandi Houston,"Palmer And Fisher Baker,",450,Urgent,Cancer,Inconclusive,Paracetamol
+1395,Victoria Durham,A+,Roberta Carter,"And Morris Davis, Soto",225,Emergency,Arthritis,Abnormal,Paracetamol
+1396,Jessica Cox,Ab-,Stephanie Williams,"May Shepherd, And Mathis",279,Emergency,Asthma,Normal,Aspirin
+1397,Amy Fowler,B-,John Macdonald,Ltd Page,360,Elective,Asthma,Normal,Lipitor
+1398,Cody Wilson,O+,William Matthews,"And Schneider, Scott Jackson",432,Emergency,Diabetes,Inconclusive,Aspirin
+1399,Patricia Bowman,B-,Andrea Campbell,Ltd Reed,145,Emergency,Arthritis,Normal,Lipitor
+1400,Katelyn Case,O-,James Clark,Inc Brewer,367,Elective,Cancer,Inconclusive,Penicillin
+1401,Stuart Hernandez,A+,Sandra Brooks,"Ramos Anderson And Sanchez,",397,Urgent,Arthritis,Normal,Ibuprofen
+1402,Curtis Hill,Ab-,Jose Bautista,Pollard-Burton,489,Emergency,Asthma,Normal,Lipitor
+1403,Melvin Cross,B+,Mrs. Stephanie Galvan Md,Davis-Ingram,260,Emergency,Cancer,Normal,Ibuprofen
+1404,Vincent Bass,Ab+,Brian Drake,"And Allen Conley Rhodes,",234,Elective,Obesity,Inconclusive,Penicillin
+1405,Taylor Lang,A+,Joseph Grant,Nunez-Lyons,178,Elective,Cancer,Inconclusive,Aspirin
+1406,Kevin Garcia,O-,Sandra Murray,Gilmore-Washington,149,Emergency,Obesity,Inconclusive,Ibuprofen
+1407,Michael Nicholson,A-,Caitlin Wyatt,"Schwartz, And Hansen Kim",165,Elective,Hypertension,Abnormal,Lipitor
+1408,Valerie Jones,O+,Doris Allen,"Palmer Barnes And Turner,",434,Urgent,Obesity,Normal,Paracetamol
+1409,Lindsay Nelson,B-,Jamie West,"Walker, Smith And Aguilar",210,Urgent,Diabetes,Normal,Ibuprofen
+1410,Scott Gilbert,A-,Bradley Byrd,"Lee And Miranda, Watson",197,Urgent,Arthritis,Abnormal,Aspirin
+1411,Christopher Brown,B+,Christina Estrada,"Delacruz Ruiz, Haynes And",156,Emergency,Diabetes,Abnormal,Ibuprofen
+1412,David Gregory,Ab-,Susan Wade,"Sims And Vazquez, Wilson",491,Emergency,Asthma,Normal,Lipitor
+1413,Christopher Lam,Ab-,John Johns,Plc Moore,310,Elective,Arthritis,Abnormal,Penicillin
+1414,Eric Carter,O+,Kathryn Jackson,"And Farley Ball, Myers",176,Urgent,Hypertension,Abnormal,Aspirin
+1415,Elizabeth Spence,B+,Adam Velez,Walter-Holmes,415,Urgent,Cancer,Normal,Lipitor
+1416,Candace Smith,Ab+,Tiffany Jennings,"Morrow And Bauer Oconnor,",180,Emergency,Obesity,Normal,Penicillin
+1417,Alexis Lopez,O+,John Mathis,Plc Harrison,222,Elective,Hypertension,Inconclusive,Penicillin
+1418,Richard Ward,A+,Daniel Peters,Plc Marshall,362,Elective,Hypertension,Inconclusive,Aspirin
+1419,Amber Jones,O-,Benjamin Mcconnell,Williams-Cruz,346,Emergency,Asthma,Inconclusive,Ibuprofen
+1420,Mariah Oliver,B-,Savannah Harrell,Castro-Pierce,301,Emergency,Asthma,Normal,Paracetamol
+1421,Donald Gardner,B-,Rebecca Evans,Walker-Maxwell,151,Emergency,Arthritis,Abnormal,Ibuprofen
+1422,Joseph Butler,A-,Brittany Dixon,"Wilkinson Stark Smith, And",162,Elective,Obesity,Abnormal,Ibuprofen
+1423,Kevin Ochoa,A+,Glenda Alexander,"Dean Webster And Gibson,",270,Elective,Cancer,Abnormal,Lipitor
+1424,Kelly Mcdonald,Ab+,Bradley Knight,Colon-Mckenzie,182,Urgent,Diabetes,Inconclusive,Lipitor
+1425,Aaron Stuart,O+,Jennifer Bailey,Garcia Sons And,160,Urgent,Cancer,Normal,Lipitor
+1426,Tammy Williams,Ab+,Teresa Wood,Decker-Cardenas,142,Elective,Diabetes,Normal,Ibuprofen
+1427,Catherine Lawrence,B+,Colleen Jimenez,"Martinez Garrison And Kim,",185,Elective,Cancer,Inconclusive,Aspirin
+1428,Heidi Gonzales,O+,Zachary Cuevas,"Torres, Parker Gibson And",123,Emergency,Cancer,Normal,Aspirin
+1429,Brent Taylor,O+,Catherine Nelson,James-Simon,281,Emergency,Asthma,Inconclusive,Aspirin
+1430,Theresa White,B+,Rose Meyers,King Llc,403,Urgent,Arthritis,Normal,Penicillin
+1431,Daniel Byrd,Ab-,David Taylor,Jacobson Ltd,433,Urgent,Diabetes,Inconclusive,Ibuprofen
+1432,Danielle Cruz Dvm,Ab-,Dr. Steven Vasquez,"Galvan, Moore Alexander And",386,Elective,Obesity,Normal,Penicillin
+1433,Heather Petersen,A+,Amy Brown,Mitchell-Murphy,395,Emergency,Arthritis,Normal,Lipitor
+1434,Diana Gross,B-,Amy Davenport,Campbell-Bridges,187,Elective,Obesity,Inconclusive,Aspirin
+1435,Brenda Browning,B-,Hannah Gray,Wilson-Mcconnell,491,Urgent,Cancer,Inconclusive,Paracetamol
+1436,Bryan Mendoza,Ab+,Miss Sharon Martinez,Plc Lopez,354,Emergency,Hypertension,Inconclusive,Lipitor
+1437,Jordan Boyd,Ab-,Alison Joyce,Smith-Roberts,408,Elective,Arthritis,Normal,Paracetamol
+1438,Amanda Cox,B-,Lisa Colon,"And Watkins, Shaw Nguyen",137,Emergency,Hypertension,Abnormal,Ibuprofen
+1439,Tiffany Benjamin,O+,Jeffrey Bruce,Group Harris,370,Elective,Diabetes,Normal,Penicillin
+1440,Kathy Olson,O+,Dennis French,Bass-Hunt,466,Urgent,Diabetes,Inconclusive,Aspirin
+1441,William Matthews,A+,James Mcguire,Inc Frazier,346,Urgent,Hypertension,Inconclusive,Lipitor
+1442,Matthew Higgins,A+,Kari Foster,"Martin Olson, And Johnson",288,Elective,Arthritis,Abnormal,Lipitor
+1443,Christina Douglas,Ab-,Michelle Torres,"And Jones Phillips Garner,",486,Emergency,Asthma,Abnormal,Lipitor
+1444,Karen Watkins,Ab+,Amy Palmer,"Campbell, Thomas Irwin And",338,Elective,Cancer,Inconclusive,Ibuprofen
+1445,Melanie Charles Dvm,A+,Krystal Lindsey,"Obrien And Snyder, Rodriguez",310,Urgent,Diabetes,Abnormal,Paracetamol
+1446,Hayley Garcia,Ab-,Kim Miller,Jones Llc,376,Elective,Diabetes,Abnormal,Paracetamol
+1447,Marissa Jones,Ab+,Hannah Wright,Ali-Adams,244,Urgent,Cancer,Normal,Lipitor
+1448,John Edwards,B+,Sean Garcia,Alvarez-Zamora,174,Elective,Diabetes,Inconclusive,Ibuprofen
+1449,Mrs. Carla Bonilla,O-,Jeffrey Miller,"Tran Ruiz Sexton, And",234,Emergency,Arthritis,Normal,Lipitor
+1450,Charles Briggs,Ab-,Abigail Williams,"Martin, And Robinson Graham",332,Elective,Hypertension,Inconclusive,Aspirin
+1451,John Luna,A-,Heidi Juarez,Ltd Phillips,465,Elective,Obesity,Inconclusive,Penicillin
+1452,Joseph Cruz,A-,Tiffany Moore,Group Cook,380,Emergency,Cancer,Inconclusive,Lipitor
+1453,Derek Smith,Ab+,David Gross,Bridges-Lynch,273,Emergency,Arthritis,Normal,Ibuprofen
+1454,Deborah Schroeder,Ab+,Darlene Shaw,"Miles Williams Kaufman, And",172,Elective,Hypertension,Inconclusive,Paracetamol
+1455,Matthew White,Ab-,Kevin Jones,Banks-Smith,276,Urgent,Cancer,Inconclusive,Paracetamol
+1456,Adam Marquez,B-,Brian Davis,Llc Ross,291,Elective,Cancer,Inconclusive,Paracetamol
+1457,Steven Stevens,Ab+,Travis Ross,Castro-Moore,479,Emergency,Arthritis,Abnormal,Lipitor
+1458,Mrs. Amy Wise,O-,Jerry Jimenez,"And Lewis Thomas Carter,",285,Emergency,Obesity,Normal,Paracetamol
+1459,Rebecca Jenkins,Ab+,Tracy Wells,Brown Llc,263,Elective,Obesity,Abnormal,Aspirin
+1460,Kevin Thomas,Ab-,Elizabeth Carter,"Fritz Gonzalez, Rodgers And",450,Urgent,Diabetes,Normal,Lipitor
+1461,Dustin Guzman,B-,Michele Haynes,Moon Inc,210,Elective,Diabetes,Normal,Lipitor
+1462,Laura Copeland,B-,Tyler Weiss,Myers-Ryan,374,Elective,Arthritis,Normal,Ibuprofen
+1463,Carolyn Manning,Ab+,Lisa Rodriguez,"Austin And Lowery, Robinson",125,Urgent,Arthritis,Abnormal,Paracetamol
+1464,Scott Nelson,B-,Alejandra Ruiz,Hill-Velez,269,Elective,Diabetes,Normal,Penicillin
+1465,Kim Morgan,O-,Jessica Brown,"Hayden, Zamora Riley And",199,Emergency,Cancer,Inconclusive,Paracetamol
+1466,Michael Christian,A+,Ronald Smith,"Graham Williams, Brooks And",244,Emergency,Diabetes,Normal,Lipitor
+1467,Edward Ramirez,Ab+,Barry Walker,Hogan-Ho,257,Elective,Obesity,Normal,Aspirin
+1468,Erin Rios,B-,Morgan Smith,"Gray, And Carr Martin",184,Emergency,Diabetes,Inconclusive,Ibuprofen
+1469,Megan White,O+,Yvonne Hernandez,Harris-Dominguez,298,Urgent,Cancer,Normal,Lipitor
+1470,Shawn Diaz,B+,John Gregory,"Haynes And Navarro, Jackson",466,Emergency,Hypertension,Normal,Aspirin
+1471,Lisa Perry,Ab+,Eduardo Valenzuela,Inc Leonard,420,Emergency,Cancer,Normal,Ibuprofen
+1472,Amy Ellis,O-,Thomas Riley,Jones-Griffin,270,Emergency,Cancer,Normal,Ibuprofen
+1473,Sarah Peterson,Ab+,Adam Parker,Harris-Melendez,197,Urgent,Arthritis,Inconclusive,Ibuprofen
+1474,Edward Foster,O+,Matthew Wallace,"Morgan Thomas, Baker And",195,Emergency,Arthritis,Abnormal,Lipitor
+1475,Matthew Young,O+,Mark Brown,Clark-Stewart,176,Urgent,Obesity,Abnormal,Penicillin
+1476,Rebecca Garcia,B+,Lisa Garcia,Group Gonzalez,394,Elective,Arthritis,Abnormal,Aspirin
+1477,Alexis Johnson,B+,Willie Smith,Bell-Kelly,341,Urgent,Diabetes,Normal,Ibuprofen
+1478,David Smith,B+,Juan Robertson,Sons And Hernandez,245,Elective,Cancer,Normal,Ibuprofen
+1479,Tiffany Ward,O+,Mary Mckay,"Hernandez Anderson Owens, And",442,Elective,Cancer,Normal,Paracetamol
+1480,Jamie Haynes,O-,Tamara Miles,"Avila Washington, Burton And",387,Emergency,Arthritis,Inconclusive,Penicillin
+1481,Jonathan Soto,O+,Brianna Tucker,Ltd Martinez,466,Elective,Cancer,Normal,Aspirin
+1482,April Ford,A+,Brent Nguyen,Romero-Murphy,193,Urgent,Hypertension,Abnormal,Penicillin
+1483,David Burton,A+,Terry Lopez Md,Clark-Weber,318,Urgent,Hypertension,Inconclusive,Paracetamol
+1484,Kimberly Clark,A+,Kenneth Richardson,"Kane And Sandoval, Hall",127,Elective,Cancer,Normal,Penicillin
+1485,Brandi Wagner,Ab+,Krystal Brown,Johnson Plc,105,Elective,Hypertension,Inconclusive,Paracetamol
+1486,Mr. Kenneth Williams Dds,A-,George Santiago,And Sons Richardson,156,Elective,Asthma,Inconclusive,Ibuprofen
+1487,Miss Olivia Petty Md,Ab+,Richard Smith,"And White Malone Crawford,",325,Emergency,Diabetes,Normal,Penicillin
+1488,Christopher Robertson,O-,Gary Jones,"Smith, And Davis Warner",236,Elective,Asthma,Inconclusive,Paracetamol
+1489,Michael Brown,B+,Rachel House,Ltd Herring,346,Emergency,Cancer,Normal,Paracetamol
+1490,James Curry,Ab+,Kristi Jones,Burton-Davenport,232,Emergency,Obesity,Abnormal,Ibuprofen
+1491,Matthew Payne,O+,Austin Thompson,Dickerson-Gordon,181,Urgent,Diabetes,Abnormal,Aspirin
+1492,Taylor Walker,A+,Theresa Harris,Rowe-Hayden,493,Emergency,Asthma,Inconclusive,Aspirin
+1493,Julie Steele,Ab+,Laura Luna,Inc Lopez,354,Urgent,Obesity,Normal,Aspirin
+1494,Pamela Baker,O-,Walter Leon,Group Gonzales,340,Emergency,Asthma,Inconclusive,Penicillin
+1495,Yvette Mcconnell,B-,Terrence James,Llc Woods,106,Elective,Hypertension,Normal,Aspirin
+1496,Sara Williams,B-,Stacy Rodriguez,Valenzuela Group,415,Urgent,Asthma,Abnormal,Penicillin
+1497,Yolanda Hall,A-,Kyle Valdez,"Kelley, Harris And Welch",382,Urgent,Hypertension,Normal,Ibuprofen
+1498,Kelsey James,A-,Jack Hicks,"Taylor Morales, And Stewart",176,Elective,Cancer,Normal,Aspirin
+1499,Mallory Cordova,A-,Eric Maddox,Inc Jones,487,Emergency,Arthritis,Inconclusive,Aspirin
+1500,Glenn Cook,A-,Joshua Moran,Moore Llc,317,Emergency,Obesity,Normal,Aspirin
+1501,Brianna Tate,O-,Diana Morales,Barton-Phillips,217,Elective,Hypertension,Normal,Aspirin
+1502,Donna Wright,O+,Terri Baker,"Watkins, And Young Perry",120,Elective,Asthma,Inconclusive,Aspirin
+1503,Dr. Stacy Simpson,O+,Edward Garza,Group Morales,186,Elective,Arthritis,Inconclusive,Aspirin
+1504,Jerome Jenkins,Ab+,Patricia Wilson,Llc Ramirez,471,Emergency,Asthma,Inconclusive,Lipitor
+1505,Amanda Vasquez,A+,John Butler,"And Boyer Boone, Nelson",104,Elective,Cancer,Normal,Lipitor
+1506,Mitchell Wells,B-,Jennifer Sullivan,Hunter-Kelly,174,Emergency,Obesity,Abnormal,Ibuprofen
+1507,Eric Carney,O+,Charles Bishop,"And Alvarez, Choi Jackson",283,Elective,Arthritis,Inconclusive,Penicillin
+1508,Valerie Marquez,O+,Brenda Munoz,Llc Martin,221,Emergency,Hypertension,Normal,Aspirin
+1509,Robin Ortiz,B+,Eugene Cabrera,"Strong And Bell, Ortiz",161,Elective,Arthritis,Inconclusive,Paracetamol
+1510,Angela Campbell,A+,Rachel Parrish,Thornton Inc,269,Emergency,Obesity,Abnormal,Lipitor
+1511,Michael Lee,B+,Laura Harmon,Martinez-Gentry,332,Urgent,Hypertension,Abnormal,Penicillin
+1512,Theresa Waters,Ab+,Tracy Shelton,Sons And Dunn,203,Elective,Hypertension,Abnormal,Paracetamol
+1513,Paul Paul,B-,Robert Harmon,Wright-Orr,148,Urgent,Asthma,Normal,Penicillin
+1514,Joshua Turner,B-,Chad Nolan,Sons And Ramos,340,Urgent,Obesity,Inconclusive,Aspirin
+1515,Thomas Rowe,Ab+,Adrienne Stevens,Cruz-Smith,182,Elective,Diabetes,Normal,Ibuprofen
+1516,Jessica Malone,B+,Carrie Hernandez,Inc Wyatt,440,Elective,Arthritis,Inconclusive,Penicillin
+1517,Stephanie Petty,A+,Kim Castillo,Knight-Rhodes,285,Urgent,Obesity,Normal,Penicillin
+1518,Anthony Moreno,O+,Regina Ramirez,"Jackson Contreras And Byrd,",214,Elective,Asthma,Abnormal,Penicillin
+1519,Arthur York,A+,Scott Burton,Group Stein,324,Urgent,Hypertension,Normal,Penicillin
+1520,Cassandra Williams,O+,John Allen,Nunez-Hamilton,344,Elective,Cancer,Normal,Penicillin
+1521,Nicholas Hernandez,A-,Andrea Browning,"Adams Odonnell And Cook,",200,Elective,Diabetes,Abnormal,Ibuprofen
+1522,Jesse Thomas,B+,Randy Robinson,"Price Duarte And Ferguson,",249,Elective,Hypertension,Normal,Paracetamol
+1523,Gregory Phillips,A-,Zoe Avery,"Parker And Walter Cook,",209,Emergency,Arthritis,Inconclusive,Ibuprofen
+1524,Jessica Johnson Phd,A+,John Taylor,Group Sandoval,218,Elective,Diabetes,Abnormal,Paracetamol
+1525,Mr. Richard Ferrell,Ab+,Loretta Davis,And Parks Sons,337,Urgent,Hypertension,Abnormal,Aspirin
+1526,April Gomez,O+,Adam Torres Dds,"And Rodriguez Anderson, Kennedy",423,Elective,Cancer,Normal,Aspirin
+1527,Anthony Rivera,Ab-,Stephanie Harrison,"Morgan, Levy And Mitchell",354,Urgent,Asthma,Normal,Paracetamol
+1528,Nathan Campbell,A-,Michelle Cruz,"Ellis And Thompson Nunez,",250,Emergency,Asthma,Abnormal,Lipitor
+1529,Christopher Bishop,Ab+,Joan Valenzuela,And Sons Lindsey,454,Urgent,Diabetes,Abnormal,Penicillin
+1530,Joseph Jacobs,B+,Jason Elliott,"Martin, Porter Perry And",431,Elective,Diabetes,Abnormal,Paracetamol
+1531,Lori Price,B-,Michael Anderson,Llc Sullivan,212,Emergency,Cancer,Abnormal,Paracetamol
+1532,Elijah Hanson,O+,Joshua Anderson,Lindsey Ltd,423,Elective,Cancer,Abnormal,Penicillin
+1533,Michelle Wallace,A-,Natalie Banks,Nolan-Kelley,175,Urgent,Obesity,Abnormal,Aspirin
+1534,Linda Lopez,O+,Blake Orr,"And Watkins, Benson Wilson",431,Elective,Hypertension,Inconclusive,Penicillin
+1535,Stephen Obrien,B-,Edgar Ryan,"Murray, Guzman And James",458,Emergency,Diabetes,Inconclusive,Lipitor
+1536,Mark Nicholson,B-,Stephanie Vazquez,Robinson-Stevens,489,Emergency,Hypertension,Inconclusive,Penicillin
+1537,Paul Brennan,Ab-,Tina Young,Plc Williams,220,Elective,Cancer,Inconclusive,Ibuprofen
+1538,Erin Patel,B+,Kristin Gilbert,Moore-Fields,440,Urgent,Asthma,Inconclusive,Aspirin
+1539,Emily Walker,Ab-,Brenda Davis,"Martin Curry, Jordan And",379,Emergency,Arthritis,Inconclusive,Paracetamol
+1540,Gabrielle Montoya,B+,Felicia Khan,Johnson-Zamora,129,Elective,Cancer,Inconclusive,Lipitor
+1541,Noah Roberts,A+,Keith Henry,Sons And Heath,413,Emergency,Cancer,Normal,Paracetamol
+1542,Joseph Christian,A+,David Duran,Clark-Everett,154,Elective,Cancer,Inconclusive,Paracetamol
+1543,Theresa Mitchell,A+,Aaron Moore,Hall Llc,469,Urgent,Obesity,Abnormal,Aspirin
+1544,Samantha Gonzales,Ab+,Faith Hughes,Gutierrez Plc,454,Emergency,Asthma,Normal,Penicillin
+1545,Laura Webb,O-,Lori Gordon,Alvarez-Miranda,368,Elective,Cancer,Normal,Aspirin
+1546,Carlos Trevino,B-,Michael Harvey,"Clark And Cuevas, Davis",360,Elective,Asthma,Abnormal,Paracetamol
+1547,Katrina Martin,A-,Nicholas Vaughn,Mcbride-Park,390,Urgent,Diabetes,Normal,Penicillin
+1548,Matthew Garcia,A-,Robert Garcia,Singh-Turner,422,Elective,Asthma,Abnormal,Penicillin
+1549,Stephanie Lee,B-,Cynthia Rhodes,"And Williamson Cunningham, Anderson",209,Elective,Obesity,Abnormal,Lipitor
+1550,Jodi Lara,O-,Marc Williams,"Miller, Nicholson Ortega And",403,Urgent,Hypertension,Abnormal,Ibuprofen
+1551,Alexandra Vega,Ab+,Cameron Tanner,"Moran, Henderson And Dalton",481,Urgent,Diabetes,Normal,Aspirin
+1552,Kristen Tucker,B+,Kristen Bautista,"Ho, And Crawford Fitzpatrick",469,Elective,Cancer,Inconclusive,Lipitor
+1553,Monica Cole,O-,Jeffrey Harris,"And James Watts Herman,",242,Elective,Asthma,Abnormal,Ibuprofen
+1554,Christian Johnson,B+,Brandon Brown,Wolf-Hernandez,436,Emergency,Diabetes,Inconclusive,Ibuprofen
+1555,Timothy Hamilton,A+,Terry Mejia,"Richard And Williams, Robles",129,Emergency,Asthma,Normal,Paracetamol
+1556,Julie Wright,B+,Ronald Snyder,"Brooks, Perry And Lawrence",124,Emergency,Diabetes,Inconclusive,Paracetamol
+1557,Dustin Bell,A+,Matthew Calderon,Nguyen-Walters,384,Urgent,Asthma,Normal,Aspirin
+1558,Tina Montes,Ab-,Allison Jackson,"Ward And Christensen, Russell",329,Emergency,Cancer,Inconclusive,Penicillin
+1559,Cheryl Strickland,B-,Nichole Carney,Moore Sons And,377,Urgent,Hypertension,Inconclusive,Penicillin
+1560,Melinda Williams,B+,Dustin Wilson,"Hardy And Ramsey, Patel",497,Urgent,Cancer,Inconclusive,Aspirin
+1561,Jessica Clark,Ab-,Ana Williams,Murray Plc,147,Urgent,Hypertension,Inconclusive,Lipitor
+1562,Mrs. Dawn Mclean,O+,Brittany Horton,Cuevas-Juarez,144,Elective,Hypertension,Inconclusive,Lipitor
+1563,Christopher Hughes,O+,Joshua Evans,Duffy-Brown,164,Urgent,Hypertension,Normal,Penicillin
+1564,Tammie Brown,Ab-,Jamie Miller,"Wallace And Rosario, Moore",251,Urgent,Cancer,Abnormal,Lipitor
+1565,Jordan Russell,Ab+,Timothy Stewart,Jones-Humphrey,490,Elective,Diabetes,Normal,Penicillin
+1566,Alejandro Gordon,O-,Mallory Freeman,"Barker, Moody And Johnson",206,Emergency,Diabetes,Abnormal,Penicillin
+1567,Christopher Strickland,Ab+,Tiffany Simmons,"And Adkins Woods, Lowery",109,Emergency,Cancer,Abnormal,Aspirin
+1568,Jordan Mccarthy,A+,Rodney Manning,Keller Llc,309,Elective,Hypertension,Abnormal,Lipitor
+1569,Charles Jenkins,Ab+,Ronald Lutz,Group Rodriguez,102,Emergency,Asthma,Abnormal,Ibuprofen
+1570,Jason Davis,A+,Tyler Morales,Khan-Frye,349,Urgent,Asthma,Inconclusive,Paracetamol
+1571,Brian Clay,Ab-,David Pierce,Gray-Sanchez,336,Urgent,Arthritis,Inconclusive,Penicillin
+1572,Jeremy Costa,B-,George Smith,Hunt-Anderson,104,Emergency,Asthma,Abnormal,Lipitor
+1573,Mark Jones,A+,Emily Harper,Willis-Gomez,441,Elective,Cancer,Abnormal,Paracetamol
+1574,Sophia Brown,B+,Lacey Hunter,"And Friedman, Nichols Lewis",166,Elective,Asthma,Abnormal,Ibuprofen
+1575,Jesse Wilson,A+,Thomas Hill,Inc Green,313,Elective,Hypertension,Abnormal,Paracetamol
+1576,Kim Young,Ab-,Sean Thompson,Vasquez-Smith,387,Elective,Obesity,Normal,Aspirin
+1577,Diana Singh Dvm,A+,Taylor Bradley,Rogers-Moore,250,Emergency,Diabetes,Inconclusive,Paracetamol
+1578,Cynthia Henry,Ab-,Kimberly Harrison,Aguilar-Hill,304,Urgent,Diabetes,Normal,Lipitor
+1579,Terry Weaver,O+,Connie Thompson,Thompson-Brown,230,Emergency,Diabetes,Normal,Paracetamol
+1580,Allison Harris,O+,Mariah Boyer,Webster-Walters,180,Elective,Arthritis,Inconclusive,Paracetamol
+1581,Bridget Frazier,B-,Jesus Smith,"Byrd, Morris And Riddle",243,Elective,Arthritis,Abnormal,Lipitor
+1582,Rita Parker,O+,Sean Curry,"And Zuniga Thompson, Blake",284,Elective,Arthritis,Normal,Lipitor
+1583,Jason Schwartz,O+,Bryan Jones,Roth-Perry,451,Emergency,Diabetes,Inconclusive,Ibuprofen
+1584,Aaron Bryant,Ab-,Laura Hodges,Boyd-Clark,111,Urgent,Hypertension,Inconclusive,Penicillin
+1585,Ashley Reyes,A+,Joshua Kelly,"And Fernandez, Morales Jensen",442,Elective,Cancer,Abnormal,Ibuprofen
+1586,Jacob Stewart,O-,Matthew Manning,Ruiz-Roman,122,Elective,Diabetes,Inconclusive,Paracetamol
+1587,Richard Green,O-,Kimberly Lane Dvm,Mcpherson-Gibbs,440,Urgent,Obesity,Normal,Paracetamol
+1588,Travis Oliver,O-,Kathleen Strong,Winters-Powers,348,Emergency,Cancer,Abnormal,Aspirin
+1589,Daniel Smith,B+,Mark Simmons,Llc Jones,358,Elective,Hypertension,Normal,Penicillin
+1590,Jeremy Neal,Ab-,Jose Smith,Sons Wilson And,181,Elective,Diabetes,Normal,Lipitor
+1591,Allison Hernandez,A+,Mrs. Jasmine Wood,Llc Myers,371,Urgent,Cancer,Normal,Paracetamol
+1592,Robert Lee,A-,Linda Henry,Plc Grant,366,Elective,Cancer,Inconclusive,Lipitor
+1593,Rebecca Nicholson,A-,Leslie Hines,"And Figueroa Robinson, Casey",164,Urgent,Cancer,Abnormal,Paracetamol
+1594,Regina Turner,Ab+,Melissa Lee,Manning-Compton,329,Emergency,Asthma,Abnormal,Aspirin
+1595,Lucas Schwartz,A-,Leah Simmons,"And Davis Blankenship Mcdowell,",264,Emergency,Obesity,Inconclusive,Lipitor
+1596,Nicole Perez,B-,Dr. Ian Bentley,"And Schmidt Schultz, Smith",486,Emergency,Hypertension,Inconclusive,Ibuprofen
+1597,Ian Atkinson,Ab+,John Burch,Anderson-Warner,366,Emergency,Asthma,Inconclusive,Lipitor
+1598,Donald Zuniga,A+,Sherry Turner,"And Massey May Lopez,",486,Emergency,Diabetes,Inconclusive,Lipitor
+1599,Kimberly Warren,B+,Donald Sherman,Plc Thomas,379,Urgent,Obesity,Abnormal,Aspirin
+1600,Bradley Castro,Ab+,Kevin Ruiz,Knight-Hayes,495,Urgent,Asthma,Normal,Ibuprofen
+1601,Angela Mullen,B-,Scott Contreras,Novak-Gutierrez,334,Elective,Arthritis,Abnormal,Penicillin
+1602,Joshua Moreno,B-,Lauren Watson,"And Perez Phillips Brown,",158,Elective,Hypertension,Inconclusive,Lipitor
+1603,Michele Mcmillan,A-,Kelsey Davis,Osborn-Park,302,Emergency,Hypertension,Normal,Lipitor
+1604,Deborah Cole,A+,Marc Davidson,Crawford Plc,473,Emergency,Hypertension,Inconclusive,Paracetamol
+1605,Dennis Robbins,Ab-,Dawn Russell,"Fisher Alvarado, And Wright",266,Emergency,Arthritis,Normal,Ibuprofen
+1606,Charles Morrison,O-,Jennifer Espinoza,"Dean And Mitchell, Jordan",254,Elective,Hypertension,Abnormal,Penicillin
+1607,Melissa Rice,Ab+,Spencer Gallagher,Willis Llc,393,Emergency,Cancer,Inconclusive,Ibuprofen
+1608,Amanda Manning,A-,Jeremiah Hughes,"And Willis Nunez, Le",410,Elective,Cancer,Normal,Paracetamol
+1609,Kyle Rodriguez,O-,Sarah Salazar,Miller Group,393,Elective,Hypertension,Inconclusive,Lipitor
+1610,Ronald Brewer,B+,Desiree Wright,"Yoder Washington And Williams,",486,Urgent,Cancer,Abnormal,Ibuprofen
+1611,Kelsey Jackson,Ab+,Sarah Mason,Moore Inc,348,Urgent,Hypertension,Normal,Aspirin
+1612,Carlos Bradley,Ab+,Joshua Long,Werner-Medina,265,Elective,Asthma,Abnormal,Penicillin
+1613,Justin English,Ab+,Rebecca Thompson,Miller-Sullivan,118,Emergency,Cancer,Abnormal,Penicillin
+1614,Amy Rangel,O+,Nicole Brown,Sons Miller And,205,Elective,Diabetes,Abnormal,Ibuprofen
+1615,Barry Wilkinson,A-,Richard Shaw,Moore-Brown,268,Emergency,Asthma,Abnormal,Paracetamol
+1616,Kevin Pineda,O-,Jay Hernandez,Thomas-Jones,418,Urgent,Asthma,Normal,Aspirin
+1617,Melissa Bennett,Ab-,Kimberly Nielsen,Jones-Rodriguez,433,Urgent,Cancer,Normal,Ibuprofen
+1618,Robert Brown,A-,Brittany Macias,Smith-Wilson,359,Emergency,Arthritis,Abnormal,Ibuprofen
+1619,Tiffany Davenport,B-,Michael Baker,"Brown Callahan And Perkins,",354,Emergency,Diabetes,Abnormal,Ibuprofen
+1620,Jessica Sanchez,A-,Misty Spencer,Sons Mason And,124,Elective,Hypertension,Normal,Ibuprofen
+1621,Paul Rodriguez,Ab-,John Johnson,Ltd Cervantes,286,Emergency,Arthritis,Normal,Aspirin
+1622,Mr. William Mahoney,A-,Michael Strickland,Llc Howard,287,Emergency,Asthma,Abnormal,Lipitor
+1623,John Waters,Ab+,Michael Smith,"Finley Long And Juarez,",219,Emergency,Arthritis,Inconclusive,Ibuprofen
+1624,Susan Miller,Ab-,Jennifer Gibson,Lynch Inc,327,Elective,Hypertension,Inconclusive,Lipitor
+1625,Ronald Olson,O-,Kathryn Rojas Phd,Black-Sandoval,244,Elective,Hypertension,Abnormal,Penicillin
+1626,Gina Rosales,O+,Darryl Weiss,Zamora And Sons,493,Emergency,Hypertension,Inconclusive,Lipitor
+1627,Oscar Lopez,A-,Jennifer Daniel,Sons And Roth,204,Emergency,Diabetes,Abnormal,Lipitor
+1628,Erin Stanley,Ab-,Sean Gill,Hart-Stone,369,Urgent,Obesity,Inconclusive,Lipitor
+1629,Julie Bullock,O-,Amanda Perez,Plc Hall,420,Elective,Hypertension,Abnormal,Penicillin
+1630,Tyler Church,Ab+,Joann Hunter,"Griffin Williams, Harding And",103,Urgent,Cancer,Inconclusive,Ibuprofen
+1631,Craig Gray,B+,Colleen Wilkins,Hall Inc,470,Elective,Obesity,Abnormal,Aspirin
+1632,Brandy Moore,B-,Angel Jones,Bradley-Gonzalez,168,Urgent,Diabetes,Inconclusive,Ibuprofen
+1633,Daniel Taylor,Ab+,Angela Anderson,May Plc,291,Emergency,Obesity,Normal,Lipitor
+1634,Seth Fernandez,A+,Tammy Hudson,And Sons Mahoney,157,Elective,Hypertension,Normal,Lipitor
+1635,Janet Harris,A-,Sarah Hahn,Cox-Smith,333,Urgent,Asthma,Normal,Aspirin
+1636,Jason Kelly,B-,David Small,"And King Sanchez, Lee",256,Urgent,Hypertension,Normal,Ibuprofen
+1637,Erin Carter,B+,Nichole Lopez,Johnson Inc,189,Elective,Diabetes,Inconclusive,Ibuprofen
+1638,Ann Morrison,B-,Patricia Smith,"Ramirez, Torres Brown And",234,Emergency,Obesity,Abnormal,Paracetamol
+1639,Barbara Garcia,A+,Lisa Phillips,Walker-Smith,188,Urgent,Obesity,Inconclusive,Paracetamol
+1640,Cynthia Hayes,A-,Anna Brown,"Peters, And Williams Cox",314,Emergency,Diabetes,Normal,Ibuprofen
+1641,John Henderson,O+,Brandy Sawyer,"Nelson Cisneros Stark, And",118,Urgent,Cancer,Normal,Aspirin
+1642,Cody Bass,A+,David Elliott,Ford-Goodwin,316,Emergency,Hypertension,Inconclusive,Lipitor
+1643,Caleb Lyons,A-,Steven Dawson,Jones Llc,470,Emergency,Hypertension,Abnormal,Aspirin
+1644,Lawrence Watkins,B-,Michael Hernandez,Lester Llc,208,Elective,Asthma,Abnormal,Aspirin
+1645,Sara Roberts,O+,William Brown,"Bell Henry, Russell And",422,Urgent,Asthma,Abnormal,Lipitor
+1646,Bradley Gomez,B+,Heather Townsend,"Ramos Rodgers, Cannon And",472,Urgent,Arthritis,Normal,Penicillin
+1647,Christine Leon,O+,Beth Alexander,"Bennett, Pierce And Davis",496,Urgent,Arthritis,Inconclusive,Paracetamol
+1648,Curtis Kaufman,Ab-,Paige Miller,"Williamson And Marshall, Brown",336,Urgent,Asthma,Normal,Aspirin
+1649,Jenny Ramirez,A+,William Turner,"Smith, Roberts And Morris",477,Elective,Diabetes,Normal,Lipitor
+1650,Lisa Evans,B-,Larry Marquez,Inc Delgado,298,Emergency,Arthritis,Abnormal,Paracetamol
+1651,Michael Brown,B+,Charles Keller,"Aguirre Turner, Reed And",276,Emergency,Obesity,Inconclusive,Aspirin
+1652,Amber Hubbard,O-,Zachary Gilmore,Ltd Brown,291,Elective,Arthritis,Abnormal,Lipitor
+1653,Sue Lopez,B+,Robert Meyers,Pearson-Gibson,136,Emergency,Diabetes,Normal,Ibuprofen
+1654,Robert Schroeder,B-,Amy Mooney,Tran Plc,118,Urgent,Obesity,Inconclusive,Penicillin
+1655,Steven Rios,A-,Kevin Wu,Plc Rich,392,Emergency,Arthritis,Normal,Lipitor
+1656,William Sullivan,A+,Alyssa Blankenship,Cruz Inc,159,Emergency,Obesity,Inconclusive,Ibuprofen
+1657,Trevor Conway,Ab+,Catherine Howell,And Zimmerman Sons,473,Elective,Obesity,Abnormal,Ibuprofen
+1658,Kristi Davis,B+,Andrew Smith,Riggs-Harris,492,Urgent,Arthritis,Normal,Paracetamol
+1659,Sylvia Perez Md,O-,James Carr,Anderson Inc,379,Urgent,Hypertension,Inconclusive,Ibuprofen
+1660,John Torres,B+,Ronald Barber,Gonzales-Hubbard,241,Elective,Obesity,Inconclusive,Ibuprofen
+1661,Caitlin Rodriguez,O-,Michele Franco,Group Clark,190,Elective,Obesity,Abnormal,Penicillin
+1662,Charles Contreras,O+,Chad Campbell,Schmidt-Simmons,129,Emergency,Asthma,Abnormal,Ibuprofen
+1663,Angela Vaughn,Ab+,David Brock,Jenkins-Bowers,468,Emergency,Arthritis,Abnormal,Paracetamol
+1664,Patricia Foster,B+,Christopher Mcknight,Llc Thornton,440,Urgent,Diabetes,Normal,Lipitor
+1665,Dale Miller,O-,Mr. Daniel Richard,Avery-Alvarez,422,Emergency,Obesity,Abnormal,Paracetamol
+1666,Thomas Palmer,B+,Ana Cooper,Franklin-Johnson,139,Urgent,Cancer,Inconclusive,Lipitor
+1667,James Bonilla,Ab-,Kaitlyn Carr,"Cobb And Haley, Peterson",478,Elective,Asthma,Abnormal,Penicillin
+1668,Mary Taylor,Ab-,Mr. Johnathan Washington,Lee-Hudson,366,Elective,Arthritis,Abnormal,Ibuprofen
+1669,Brooke Burns,B+,George Hogan,Young And Sons,276,Emergency,Cancer,Inconclusive,Aspirin
+1670,Thomas Gray,B-,Christine Gill,Fields Group,377,Emergency,Obesity,Inconclusive,Ibuprofen
+1671,Jennifer Jackson,Ab-,Christopher Garrison,Lee Ltd,468,Urgent,Obesity,Abnormal,Paracetamol
+1672,Christopher Moody,O-,Cynthia Davis,Hill-Watts,269,Elective,Obesity,Inconclusive,Ibuprofen
+1673,Kevin Robinson,A-,Andre Hernandez,"And Smith, Johnson Lamb",328,Urgent,Arthritis,Abnormal,Lipitor
+1674,Christopher Cain,A-,Amy Osborn,Sparks-Hanson,436,Urgent,Asthma,Abnormal,Penicillin
+1675,Jason Brown,B-,Emily Harris,Gutierrez Inc,150,Urgent,Hypertension,Normal,Lipitor
+1676,Jody Hancock,Ab-,Daniel Wong,"And Mathis, Garcia Bell",393,Elective,Asthma,Abnormal,Penicillin
+1677,Ryan Garcia,A-,Jane Davis,"Escobar, And Ward Lawson",280,Urgent,Obesity,Inconclusive,Lipitor
+1678,Peter Petersen,A+,Derrick Arnold,Moreno-Lam,423,Emergency,Cancer,Inconclusive,Aspirin
+1679,Hector Murphy,O+,Heather Lee,Llc Anderson,370,Elective,Obesity,Abnormal,Lipitor
+1680,Jessica Brooks,A+,Lisa Peters,Cochran-Sutton,471,Elective,Diabetes,Inconclusive,Ibuprofen
+1681,Melissa Ross,B+,Amanda Perry,"Rogers, Kennedy And Adams",325,Emergency,Hypertension,Inconclusive,Lipitor
+1682,Rachel Martin,A-,Kayla Leblanc,Reed Llc,464,Urgent,Cancer,Inconclusive,Penicillin
+1683,Linda Sparks,A-,John Ferguson,"Brown, Lopez And Stokes",477,Emergency,Obesity,Normal,Paracetamol
+1684,David Stone,Ab-,Alexis Morris,Llc Calhoun,305,Emergency,Asthma,Normal,Paracetamol
+1685,David Stephenson,O+,Brent Alexander,"Brown Martin, Bradford And",336,Emergency,Hypertension,Inconclusive,Paracetamol
+1686,Brian Waller,Ab+,Gabrielle Conway,"Bailey, Chandler Knight And",421,Emergency,Diabetes,Normal,Ibuprofen
+1687,Mary Rios,Ab+,Marcia Braun,"Sutton, And Arroyo Ware",408,Urgent,Cancer,Inconclusive,Penicillin
+1688,Charles Delgado,O-,Patrick Green,"Jackson, Griffith And Conner",131,Emergency,Diabetes,Normal,Penicillin
+1689,Richard Mayo,Ab+,Yvette Thompson,Wright-Bowman,105,Urgent,Arthritis,Normal,Lipitor
+1690,Stanley Hunter,O-,David Saunders,Inc Salazar,374,Emergency,Cancer,Abnormal,Penicillin
+1691,Dominique Burton,A+,Melinda Lopez,"Gonzalez, And Glenn Greene",474,Urgent,Cancer,Inconclusive,Penicillin
+1692,Matthew Mcfarland,O+,Kevin Shaw,"Brown, And Foster Gordon",215,Elective,Cancer,Abnormal,Lipitor
+1693,Mary Wiggins,Ab+,Mary Rose,Bishop-Williams,404,Urgent,Arthritis,Inconclusive,Aspirin
+1694,Phillip Allen,O+,Aaron Ryan,Hamilton-Dudley,362,Elective,Asthma,Inconclusive,Ibuprofen
+1695,Francis Wilcox,A+,Deborah Austin,Clark-Flores,182,Urgent,Cancer,Abnormal,Paracetamol
+1696,Michael Hernandez,Ab-,Mark Mason,"Hansen, Mendez And Smith",426,Urgent,Asthma,Abnormal,Aspirin
+1697,Jennifer Brennan,A-,Lee Graham,Thompson Plc,462,Emergency,Arthritis,Inconclusive,Aspirin
+1698,Kristen Warren,O+,Veronica Green,Robinson-Johnson,424,Urgent,Hypertension,Abnormal,Lipitor
+1699,Samantha Simon,B-,Tammy Steele,"And Howell Mendoza, Williams",452,Emergency,Arthritis,Inconclusive,Aspirin
+1700,Grace Mcneil,B+,Sean Fernandez,Ltd Jones,403,Emergency,Diabetes,Normal,Ibuprofen
+1701,Mrs. Julie Roberts,O-,David West,"Perez, And Meyer Summers",201,Elective,Diabetes,Normal,Paracetamol
+1702,Christine Molina,O+,Anthony Kim,Group Long,451,Urgent,Diabetes,Abnormal,Paracetamol
+1703,Sara Clark,A-,Drew Blackwell,Rasmussen-Huynh,190,Emergency,Diabetes,Normal,Lipitor
+1704,Lauren Baker,B+,Dr. Karen Smith,Gonzalez Plc,137,Emergency,Asthma,Abnormal,Penicillin
+1705,Jerry Young,A+,Allen Lee,"Malone Gonzalez, And Ramos",311,Emergency,Obesity,Abnormal,Lipitor
+1706,Brittany Gutierrez,A+,Jordan Grant,Figueroa-Reyes,373,Elective,Hypertension,Inconclusive,Lipitor
+1707,Laura Duke,O-,Dawn Harper,"Edwards Conway And Carey,",301,Urgent,Hypertension,Abnormal,Penicillin
+1708,Alice Thomas,O+,Desiree Rojas,Wilson-Lewis,159,Emergency,Obesity,Normal,Paracetamol
+1709,Linda West,Ab-,Jasmine Todd,"Watts Weaver Knight, And",110,Emergency,Arthritis,Abnormal,Ibuprofen
+1710,Brianna Sanchez,A-,Mr. Jesse Howard Md,Group Cline,222,Urgent,Hypertension,Inconclusive,Aspirin
+1711,Alexandria Melton,A-,Diane Morgan,Plc Johnson,490,Urgent,Cancer,Inconclusive,Paracetamol
+1712,Roger Merritt,Ab-,David Costa,Washington-Carter,313,Emergency,Obesity,Abnormal,Paracetamol
+1713,David Moore,Ab+,Jacob Nguyen,"Conner Owen, Newton And",461,Emergency,Hypertension,Normal,Penicillin
+1714,Thomas Alvarez,Ab+,Justin Rivers,Johnson Inc,477,Elective,Asthma,Abnormal,Paracetamol
+1715,Kathryn Banks,Ab+,Katelyn Diaz,"Robbins Gonzalez, Anderson And",389,Urgent,Diabetes,Abnormal,Ibuprofen
+1716,Carrie Ruiz,Ab+,Kathryn Kent,Turner-Curtis,248,Urgent,Asthma,Inconclusive,Penicillin
+1717,Julie Gonzalez,Ab-,Matthew Shannon,Weber-Browning,146,Urgent,Arthritis,Abnormal,Ibuprofen
+1718,Vernon Gilmore,B-,Colleen Sanders,Burton-Duncan,189,Emergency,Asthma,Normal,Penicillin
+1719,David Perez,O+,Donald Cooley,Vance-Hunter,335,Urgent,Asthma,Normal,Ibuprofen
+1720,Micheal Miller,A+,Rebecca Bennett,Zhang Inc,492,Urgent,Cancer,Normal,Aspirin
+1721,Steven Snyder,O-,Bruce Keller,Lane Ltd,359,Emergency,Arthritis,Normal,Aspirin
+1722,Keith Allen,B+,Sherri Frazier,Ortiz-Franklin,259,Elective,Cancer,Inconclusive,Lipitor
+1723,Olivia Mitchell,O+,Nancy Hudson,Llc Barnes,469,Emergency,Asthma,Inconclusive,Ibuprofen
+1724,Alicia Woodard,O+,Robert Leonard,Guzman-Dunn,430,Urgent,Diabetes,Normal,Aspirin
+1725,Haley Dunn,O-,Kenneth Ponce,Austin Group,268,Elective,Arthritis,Normal,Lipitor
+1726,James Terry,B-,Anna Keith,"And Pearson Mullins, Kennedy",223,Emergency,Asthma,Abnormal,Lipitor
+1727,Michael Barnett Dds,A+,Alice Adkins,Reilly-Taylor,373,Elective,Asthma,Inconclusive,Penicillin
+1728,Kylie Johnson,Ab-,Devin Marshall,Llc Daniels,463,Urgent,Arthritis,Abnormal,Lipitor
+1729,Ralph Booker,O+,Sara Butler,"Sullivan And Young Gonzalez,",259,Emergency,Cancer,Inconclusive,Ibuprofen
+1730,Austin Jones,O+,Michael Morse,"Cook And Escobar Calhoun,",288,Emergency,Hypertension,Abnormal,Paracetamol
+1731,Amy Fisher,B+,Jeffrey Wood,"Jones Stone, Randolph And",260,Elective,Obesity,Normal,Aspirin
+1732,Tristan Smith,B+,James Hamilton,Inc Hardy,318,Urgent,Cancer,Abnormal,Lipitor
+1733,Timothy Martinez,B+,Brendan Park,"Ewing And Stout, Howard",167,Urgent,Asthma,Normal,Ibuprofen
+1734,Andrew Simmons,Ab-,Troy Blackburn Jr.,"Quinn Cole, Clay And",290,Emergency,Hypertension,Abnormal,Lipitor
+1735,Mr. James Mitchell,O+,Cindy Cooper,Guerrero Llc,151,Elective,Arthritis,Abnormal,Aspirin
+1736,Gina Flynn,B-,Melissa Holmes,Ashley Inc,479,Urgent,Asthma,Abnormal,Paracetamol
+1737,Melvin Moore,B+,Lauren Rodriguez,"Gross Bell Cross, And",145,Elective,Asthma,Abnormal,Ibuprofen
+1738,Jay Parrish,B-,Alexander Lee,Patel-Robertson,135,Urgent,Arthritis,Normal,Penicillin
+1739,Sean Armstrong,O+,Stephanie Lewis,Rodriguez-Carpenter,496,Urgent,Cancer,Abnormal,Lipitor
+1740,Kaitlyn Schroeder,B+,Adrian Olsen,Miller-White,412,Urgent,Cancer,Abnormal,Aspirin
+1741,Kristen Dean,A-,Karen Hurley,Jones-Bird,258,Elective,Diabetes,Abnormal,Ibuprofen
+1742,David Morgan,Ab+,Kelly Wilson,Farmer-Rogers,272,Elective,Cancer,Inconclusive,Penicillin
+1743,Johnny Olson,A-,Andrea Walsh,Black-Foster,211,Urgent,Obesity,Normal,Lipitor
+1744,Crystal Cobb,B-,Karen Green,"And May Douglas, Perry",310,Urgent,Obesity,Inconclusive,Paracetamol
+1745,Craig Ruiz,Ab-,Todd Colon,"White Norman And Williams,",431,Elective,Obesity,Normal,Lipitor
+1746,Rachel Davis,O+,Collin Weiss,"And Martin Olson, Hurst",188,Urgent,Hypertension,Abnormal,Lipitor
+1747,Jay Wood,Ab-,Shelley Stevens,Plc Fisher,306,Elective,Arthritis,Normal,Ibuprofen
+1748,Amber Mahoney,O+,Daniel Torres,Ware Plc,263,Urgent,Cancer,Inconclusive,Aspirin
+1749,Ross Thompson,B+,Samantha Jackson,Plc Lopez,256,Urgent,Obesity,Inconclusive,Ibuprofen
+1750,Mrs. Jane Curry,B-,Micheal Stokes,"Foley, And Cruz Hernandez",469,Emergency,Asthma,Normal,Aspirin
+1751,Evan Hodge,B-,Vanessa Hoover,"Reyes And Gonzales Miller,",101,Emergency,Diabetes,Inconclusive,Ibuprofen
+1752,James Miller,A+,Susan Solomon,"Owens And Calderon Cannon,",294,Emergency,Hypertension,Normal,Ibuprofen
+1753,Sarah Martinez,O-,Lisa Lee,Becker Llc,243,Elective,Obesity,Normal,Aspirin
+1754,Ellen Neal,B+,Timothy Benson,Bauer-King,500,Emergency,Diabetes,Inconclusive,Penicillin
+1755,Jordan Mcdonald,Ab+,Melissa Hansen,"Lewis Washington And Walker,",102,Urgent,Hypertension,Inconclusive,Lipitor
+1756,Jacob Grant Jr.,Ab-,Brian Todd,Jones-Williams,205,Emergency,Asthma,Normal,Penicillin
+1757,Eric Joseph,Ab-,Tina Johnson,And Sons Sherman,324,Urgent,Obesity,Normal,Ibuprofen
+1758,Jeffrey James,O-,Grace Walker,Ford-Thomas,355,Elective,Cancer,Normal,Penicillin
+1759,Rebecca Anderson,A-,Melinda Thornton,"And Dominguez Williams Edwards,",147,Urgent,Cancer,Abnormal,Ibuprofen
+1760,Mrs. Rachel Johnson,Ab+,Joann Valenzuela,"King And Grant Hines,",418,Elective,Obesity,Normal,Penicillin
+1761,Crystal Lindsey,Ab-,Bradley Dunn,Orozco Ltd,121,Emergency,Diabetes,Abnormal,Ibuprofen
+1762,William Dominguez,A+,Travis Barry,Powell-Scott,299,Elective,Arthritis,Normal,Paracetamol
+1763,Denise Bradford,A-,Glenn Thomas,Newton Llc,319,Emergency,Arthritis,Inconclusive,Paracetamol
+1764,Julia Fisher,A+,Mrs. Emma Johnson,Campos-Johnson,219,Emergency,Hypertension,Normal,Lipitor
+1765,Anthony Smith,Ab-,Alexandra Garcia,Ltd Glass,121,Elective,Asthma,Abnormal,Paracetamol
+1766,Vicki Howard,O-,David Tate,Lucas Group,213,Urgent,Asthma,Normal,Aspirin
+1767,William Turner,B-,Melissa Miller,"Hernandez Wong Allen, And",242,Urgent,Hypertension,Inconclusive,Penicillin
+1768,Marcia Morris,Ab+,Ian Carroll,Taylor-Flynn,255,Urgent,Arthritis,Normal,Paracetamol
+1769,Charles Peterson,Ab-,Jeffrey Hodges,"Robinson And Hoover Rhodes,",418,Elective,Cancer,Abnormal,Aspirin
+1770,Jennifer Glover,A-,Cody Jefferson,Group Mann,495,Emergency,Obesity,Normal,Lipitor
+1771,William Wood,B-,Anthony Smith,Woods Ltd,225,Emergency,Arthritis,Abnormal,Aspirin
+1772,Mr. Christopher Alvarado,Ab+,Mr. Dean Guzman Dds,Johnson Inc,257,Elective,Obesity,Inconclusive,Paracetamol
+1773,Miguel Walton,Ab+,Deborah Jones,Duncan-Howell,208,Elective,Obesity,Normal,Aspirin
+1774,Jeffery Harrison,B-,Tina Perez,Oliver-Taylor,460,Urgent,Diabetes,Normal,Paracetamol
+1775,Patricia Morris,A+,Diane Flores,"And Robertson Armstrong Pittman,",308,Emergency,Asthma,Inconclusive,Penicillin
+1776,Jim Hendrix,B+,Rachel Simmons,"Parker, And Knapp Johnson",343,Elective,Arthritis,Abnormal,Penicillin
+1777,Andrew Green,A-,Anthony Holmes,Johnson Inc,272,Elective,Obesity,Normal,Ibuprofen
+1778,Victoria Sullivan,A-,John Guzman,Anderson-Silva,376,Urgent,Cancer,Normal,Penicillin
+1779,Scott Hunt,O+,James Gilmore,"And Murray Greene Wolfe,",442,Emergency,Arthritis,Normal,Ibuprofen
+1780,Jason Lewis,Ab+,Amy Daniels,Flowers-Mills,480,Urgent,Obesity,Normal,Lipitor
+1781,Sarah Hubbard,O-,Jacob Reid,Plc Harper,348,Emergency,Hypertension,Inconclusive,Penicillin
+1782,Larry Wilson,B-,Julie Morgan,Huff-Graham,401,Elective,Cancer,Inconclusive,Penicillin
+1783,Sharon Wilkins,B+,Grace Henson,"Sullivan And Daniels Hart,",232,Elective,Obesity,Inconclusive,Aspirin
+1784,Albert Vasquez,B-,Edwin Terrell,"And Thompson Brock, Castro",220,Urgent,Asthma,Inconclusive,Aspirin
+1785,Kelly Guzman,A-,Angela Ortega,Craig Inc,464,Elective,Obesity,Normal,Lipitor
+1786,Phillip Clark,Ab-,Joshua Ayers,"Burke, Evans Martinez And",442,Urgent,Obesity,Abnormal,Penicillin
+1787,Anthony Harvey,A+,Amanda Gutierrez,Ramirez-Cruz,378,Emergency,Cancer,Abnormal,Ibuprofen
+1788,Kelly Martinez,A+,Lori Fields,Inc Douglas,290,Elective,Cancer,Inconclusive,Ibuprofen
+1789,Stacy Rice,A+,Janet Carter,"Rodriguez, And Fischer Young",111,Elective,Asthma,Inconclusive,Aspirin
+1790,Lauren Brandt,B+,Sarah Jennings,Robertson-Richards,222,Urgent,Obesity,Normal,Penicillin
+1791,Amy Blackwell,A+,Dylan Gray,Allen-Cowan,187,Elective,Arthritis,Abnormal,Lipitor
+1792,Chase Garcia,Ab-,Caitlin Leon Dds,Hernandez-Morales,398,Urgent,Arthritis,Abnormal,Aspirin
+1793,Judy Smith,B-,Ruth Griffith,Gillespie-Scott,365,Emergency,Hypertension,Inconclusive,Paracetamol
+1794,Ronald Wright,B+,Christine Short,"Mcmahon, Smith And Crawford",345,Elective,Asthma,Inconclusive,Aspirin
+1795,Jesse Dominguez,B+,Megan Hall,Garcia Inc,174,Emergency,Hypertension,Normal,Lipitor
+1796,Logan Barber,Ab+,Eileen Delgado,"Morris Lewis, And Fletcher",195,Elective,Hypertension,Normal,Ibuprofen
+1797,Jennifer Everett,B+,Peter Graham,Myers-Robertson,152,Emergency,Cancer,Abnormal,Paracetamol
+1798,David Collins,B+,Randall Golden,"And Leon Cooper, Smith",371,Emergency,Cancer,Abnormal,Aspirin
+1799,Jacob Bright,A-,Joy Wiley,Sanchez Llc,315,Emergency,Cancer,Normal,Ibuprofen
+1800,Samantha Henderson,B+,Paul Bowman,Reed-Henry,252,Elective,Obesity,Abnormal,Penicillin
+1801,Sally Smith,B-,Patricia Rodriguez,Bradley-Glover,231,Elective,Obesity,Inconclusive,Aspirin
+1802,Debra Ortiz,O+,Andrew Wade,"Pitts And Wheeler, Crawford",485,Emergency,Cancer,Inconclusive,Paracetamol
+1803,Stephen Flynn,B-,Christopher Combs,"And Lindsey Smith, Gay",186,Emergency,Hypertension,Normal,Lipitor
+1804,Thomas Jarvis,Ab-,Pamela Vega,"Clark Medina, And Taylor",496,Urgent,Cancer,Normal,Paracetamol
+1805,Nathan Tanner,B+,Elizabeth Davis,"Smith Pugh And Lambert,",215,Urgent,Obesity,Abnormal,Paracetamol
+1806,Dr. Brian Hamilton Md,B-,Michael Herrera,Gray-Yoder,106,Elective,Diabetes,Inconclusive,Paracetamol
+1807,Ashlee Harris,B+,Dana Bailey,Sons Miller And,115,Elective,Hypertension,Abnormal,Aspirin
+1808,Renee Williams,O+,Jennifer Collins,"And Klein Thomas, Miller",417,Elective,Diabetes,Normal,Aspirin
+1809,John Joseph,B-,Crystal Dixon,"And Figueroa Duke Mason,",435,Urgent,Hypertension,Normal,Penicillin
+1810,Linda Cole,Ab+,Diane Sutton,Hansen-Booker,230,Elective,Diabetes,Inconclusive,Penicillin
+1811,Jesse Figueroa,A-,Manuel Mcdowell,Mosley-Martin,463,Emergency,Diabetes,Inconclusive,Aspirin
+1812,Logan Horton,B-,Jacqueline Thompson,"And Scott Ward, Davis",258,Elective,Obesity,Inconclusive,Penicillin
+1813,Meredith Jordan,B-,Laurie Lewis,Elliott-Jackson,354,Elective,Arthritis,Normal,Aspirin
+1814,George Garcia Iii,O+,Emily Holt,Rodriguez-Bell,435,Elective,Arthritis,Normal,Penicillin
+1815,Eric Kim,B-,Tony Baker,"And Green Russell Smith,",210,Elective,Cancer,Abnormal,Lipitor
+1816,William Wilkins,A-,Holly Smith,Hill-Johnson,230,Elective,Cancer,Inconclusive,Penicillin
+1817,Derek Conley,B+,Melissa Guzman,"Russo, Allen Maldonado And",404,Urgent,Obesity,Normal,Penicillin
+1818,Steven Jackson,B+,Andrew Hill,King Group,264,Elective,Asthma,Inconclusive,Paracetamol
+1819,Danielle Kelley,O+,William Padilla,"Browning Dominguez And Hodges,",339,Emergency,Asthma,Inconclusive,Ibuprofen
+1820,Nicholas Ibarra,Ab-,Paige Griffin,"Wise Mccoy And Ward,",486,Urgent,Hypertension,Abnormal,Paracetamol
+1821,Alicia Mathews,Ab-,Zachary Stanley,"Wilson Young, Ballard And",250,Elective,Cancer,Normal,Penicillin
+1822,John Hardy,B+,Cristina Rosales,"And Krause Atkinson, Rodgers",188,Elective,Arthritis,Normal,Ibuprofen
+1823,Jon Johnson,O+,James Ruiz,Wyatt-Alexander,413,Urgent,Diabetes,Abnormal,Ibuprofen
+1824,Deanna Wood,A+,Robert Parsons,Cunningham-Li,250,Elective,Obesity,Inconclusive,Penicillin
+1825,Tara Jefferson,O+,Joseph Long,Plc Parks,375,Emergency,Hypertension,Inconclusive,Penicillin
+1826,Elizabeth Castillo,A+,Patty Bullock,"And Long Simmons Clark,",254,Urgent,Arthritis,Normal,Aspirin
+1827,Sharon Franklin,O+,Fernando Gamble,Norton-White,402,Elective,Arthritis,Inconclusive,Penicillin
+1828,Richard Rodriguez,Ab-,Charles Austin,Inc Wright,141,Elective,Diabetes,Abnormal,Aspirin
+1829,Timothy Macias,A-,Peter Cruz,"Lambert Jackson Clark, And",322,Elective,Diabetes,Abnormal,Paracetamol
+1830,Connie Rodriguez,O+,Courtney Taylor,Whitney Inc,352,Urgent,Obesity,Abnormal,Lipitor
+1831,Derek Hubbard,Ab+,Brandy Bailey,Chambers-Smith,266,Urgent,Hypertension,Normal,Penicillin
+1832,Jasmine Harris,A+,Felicia Williams,"Richmond, And Vaughn Fowler",315,Emergency,Obesity,Inconclusive,Paracetamol
+1833,Justin Snow,Ab-,Henry Waller,Martinez-Carr,208,Emergency,Arthritis,Normal,Paracetamol
+1834,Andrea Vance,B-,Alicia Porter,Walker-Ray,197,Urgent,Cancer,Inconclusive,Aspirin
+1835,Samantha Alvarez,A-,Samantha Mendoza,"Sims And Henderson Meza,",419,Emergency,Cancer,Abnormal,Paracetamol
+1836,Scott Wilcox Jr.,Ab+,Luis Hale,"Wu, Lee Rivera And",341,Elective,Obesity,Abnormal,Paracetamol
+1837,Brianna Moore,B+,Edward Martinez,"Gonzales Chen, Anderson And",254,Urgent,Diabetes,Normal,Aspirin
+1838,Scott Reyes,B+,Veronica Leonard,Pratt Group,476,Urgent,Hypertension,Abnormal,Aspirin
+1839,Erin Vaughan,A-,Todd Kirby,Schultz-Holmes,486,Elective,Cancer,Inconclusive,Paracetamol
+1840,Kelli Wilson,O+,Courtney Morales,Jones-Harris,241,Elective,Obesity,Abnormal,Lipitor
+1841,Lori Cook,A-,Richard Torres,"Davis, Wilson Ho And",354,Elective,Arthritis,Abnormal,Ibuprofen
+1842,Jason Reyes,O-,Daniel Williams,"And Harris Ortega Macias,",371,Emergency,Diabetes,Normal,Lipitor
+1843,Elizabeth Nelson,Ab-,Derek Taylor,"Rodriguez, Harris And Horton",483,Elective,Obesity,Normal,Penicillin
+1844,Darren Flowers,Ab-,April Palmer,Hernandez Llc,131,Emergency,Arthritis,Normal,Lipitor
+1845,Theresa Myers,O+,Keith Wilson,Molina-Jones,303,Elective,Cancer,Abnormal,Penicillin
+1846,Steven Moore,Ab+,Jose Powell,Avila Group,108,Urgent,Obesity,Normal,Penicillin
+1847,Tamara Fritz,B-,Jeffrey Robles,Sons Maldonado And,111,Elective,Diabetes,Abnormal,Paracetamol
+1848,Ronald Davenport,A+,Kristi Jackson,"And Perry, Park Mclean",247,Urgent,Asthma,Normal,Paracetamol
+1849,Gordon Davis,B-,Mark Newman,Ball-Miller,243,Emergency,Arthritis,Inconclusive,Aspirin
+1850,Troy Stevens,Ab-,Kim Lee,"And Hill Alvarez, Bridges",410,Elective,Arthritis,Normal,Paracetamol
+1851,Kenneth Quinn,B-,Darlene Robertson,"Phillips, Brooks Heath And",236,Elective,Arthritis,Abnormal,Penicillin
+1852,Alyssa Curry,B+,Lisa Cowan,Reyes-Delacruz,379,Urgent,Hypertension,Normal,Penicillin
+1853,Jacob Guzman,A-,Priscilla Williams,Inc Ramos,209,Emergency,Diabetes,Abnormal,Lipitor
+1854,Daniel Knight,B+,Ms. Rachel Wilson Dds,Walters Llc,126,Emergency,Arthritis,Normal,Ibuprofen
+1855,Stephanie Wood,A+,Deborah Harris,Plc Murray,455,Elective,Cancer,Abnormal,Paracetamol
+1856,Charles Boyd,A+,Patricia Li Dvm,"And Hendricks Page Li,",141,Elective,Arthritis,Abnormal,Aspirin
+1857,Victoria Rivas,A-,Timothy Wolfe,Ross-Navarro,439,Emergency,Diabetes,Normal,Penicillin
+1858,David Webb,Ab-,Sean Hodges,Group Wilson,195,Emergency,Cancer,Inconclusive,Lipitor
+1859,Dawn Richard,A-,Andre Morris,Llc Reed,265,Elective,Cancer,Abnormal,Ibuprofen
+1860,Joshua Ortiz,A+,Luke Cohen,Payne Llc,452,Elective,Obesity,Normal,Lipitor
+1861,Michael Hart,A+,Sarah Rivas,"Scott Vasquez Ray, And",308,Emergency,Cancer,Abnormal,Paracetamol
+1862,Nicholas Munoz,O-,Robert Brown,And Olson Sons,401,Urgent,Obesity,Abnormal,Penicillin
+1863,Mark Alvarez,B-,Mrs. Rebecca Blair,Group Valdez,408,Elective,Obesity,Inconclusive,Aspirin
+1864,Michelle Brown,O+,Troy Ross,Kim-Reilly,101,Urgent,Asthma,Abnormal,Aspirin
+1865,Laura Mathis,O-,Regina Anderson,Inc Lopez,420,Emergency,Asthma,Inconclusive,Paracetamol
+1866,Darren Lee,A-,Erin Ortega,Moore Plc,271,Urgent,Arthritis,Inconclusive,Paracetamol
+1867,Haley Wu,Ab+,Dustin Barker,Phillips-Knox,350,Elective,Arthritis,Normal,Penicillin
+1868,Andrew Castillo,Ab+,Rachel Clark,"And Contreras Lewis, Flores",328,Emergency,Arthritis,Inconclusive,Penicillin
+1869,Jennifer Hicks,Ab+,Megan Adams,Henderson-Newton,465,Urgent,Obesity,Normal,Paracetamol
+1870,Amber Alexander,A-,Diana Ross,Phelps Inc,394,Elective,Asthma,Normal,Penicillin
+1871,Christine Gregory,Ab+,Michael Bell,Bruce-Lewis,309,Elective,Asthma,Normal,Paracetamol
+1872,William Willis,A-,Robert Johnson,And Sons Wilkerson,138,Elective,Diabetes,Abnormal,Lipitor
+1873,Laura Davis,Ab+,Karen Salazar,Plc Perez,340,Elective,Obesity,Abnormal,Lipitor
+1874,Heather Montgomery,B-,Darlene Mooney,"And Anderson Kennedy, Owens",166,Emergency,Obesity,Normal,Paracetamol
+1875,Erika Oneal,B-,Judith Maxwell,"White, Decker Freeman And",359,Urgent,Obesity,Abnormal,Aspirin
+1876,Mallory Travis,Ab-,Jeffrey Olson,Inc Levine,464,Emergency,Arthritis,Abnormal,Lipitor
+1877,Tyler Bowers,B+,Brad Pollard,Llc Matthews,111,Elective,Cancer,Inconclusive,Ibuprofen
+1878,Melissa Zimmerman,A+,Dana Roth,Suarez-Chavez,158,Urgent,Asthma,Inconclusive,Penicillin
+1879,James Nelson,A+,Jackie Jones,Group Simpson,499,Urgent,Arthritis,Abnormal,Penicillin
+1880,Stephen Clark,B-,April Mcclure,Long-Mullins,489,Emergency,Hypertension,Inconclusive,Lipitor
+1881,Gregory Hicks,O-,Gregory Thompson,Johnson Llc,367,Emergency,Hypertension,Abnormal,Lipitor
+1882,Sue Adams,B-,Terri White,Plc Hawkins,155,Urgent,Asthma,Abnormal,Ibuprofen
+1883,Jennifer Clark,B-,Anthony Villegas,Johnson Inc,180,Elective,Arthritis,Normal,Penicillin
+1884,Mark Gray,B-,Shannon Benson,Wolfe-Taylor,238,Emergency,Arthritis,Normal,Penicillin
+1885,Angel Taylor,Ab-,Gabriela Rodriguez,"Nelson, Horton Burgess And",272,Emergency,Cancer,Inconclusive,Penicillin
+1886,Ms. Allison Thomas Md,O+,James Myers,"Fuller Brown And Blevins,",291,Urgent,Diabetes,Inconclusive,Ibuprofen
+1887,Amber Monroe,Ab+,Jessica Garcia,Hunter Plc,124,Urgent,Obesity,Abnormal,Paracetamol
+1888,George Chavez,B+,Christy Mathews,Pugh And Sons,149,Elective,Asthma,Abnormal,Lipitor
+1889,Kristin Fletcher,Ab-,Timothy Ramos,Garner-Collier,111,Elective,Hypertension,Inconclusive,Penicillin
+1890,Jennifer Hayes,Ab-,Theresa Lynch,Black-Kirby,291,Urgent,Diabetes,Abnormal,Penicillin
+1891,Joel Mccoy,Ab-,Anthony Jackson,Ltd Peterson,234,Emergency,Obesity,Normal,Paracetamol
+1892,James Mejia,A+,Jordan Smith,Mcconnell-Sellers,386,Elective,Asthma,Inconclusive,Paracetamol
+1893,Elizabeth Kim,A-,Troy Washington,Lee-Mays,234,Elective,Arthritis,Inconclusive,Aspirin
+1894,Melissa Hall,O+,Kathleen Jimenez,Carr Group,475,Urgent,Diabetes,Abnormal,Paracetamol
+1895,John Griffin,O+,Mrs. Dawn Fuller,Hudson-Carter,135,Emergency,Cancer,Normal,Lipitor
+1896,Melissa Miller,B+,Scott Mcdaniel,"And Richards Barrera, Olson",472,Urgent,Hypertension,Normal,Penicillin
+1897,Ashley Spencer,B+,Michael Jennings,Plc Robinson,317,Emergency,Diabetes,Inconclusive,Paracetamol
+1898,James Durham,O+,James Howard,"Mendez, Ayala And Rivera",254,Elective,Asthma,Normal,Penicillin
+1899,Mark Miller,A+,Matthew Jones,Diaz-Ballard,342,Emergency,Diabetes,Normal,Aspirin
+1900,Daniel Greene,Ab-,Jose Carter,"And Copeland Webster, Thomas",378,Urgent,Diabetes,Abnormal,Ibuprofen
+1901,Susan Watson,A+,Andrew Nolan,Winters-Middleton,363,Emergency,Obesity,Inconclusive,Ibuprofen
+1902,James Collins,B-,Timothy Stout,"Hall Walker, And Petty",272,Elective,Arthritis,Inconclusive,Ibuprofen
+1903,Cynthia Washington,Ab-,Erica Sampson,"Bell And Archer, Jimenez",158,Emergency,Diabetes,Inconclusive,Lipitor
+1904,Brian Davis,O+,Ryan Humphrey,Austin-Ross,477,Elective,Obesity,Abnormal,Lipitor
+1905,Brenda Horton,O-,Charles Bell,Tran-Mathis,314,Urgent,Asthma,Normal,Ibuprofen
+1906,Susan Graves,Ab-,Crystal Davis,Group Davis,347,Urgent,Arthritis,Inconclusive,Penicillin
+1907,Michael Townsend,O+,Jasmine Campbell,Miller-Johnson,365,Emergency,Cancer,Abnormal,Paracetamol
+1908,Lynn Cain,O+,Kathryn Parker,Burns Ltd,423,Elective,Cancer,Inconclusive,Paracetamol
+1909,Rebecca Pace,B+,Thomas Black,"Mosley And Hobbs Gill,",433,Emergency,Cancer,Normal,Paracetamol
+1910,Justin Huff,Ab-,Joe Russell,Booth Llc,403,Urgent,Obesity,Normal,Ibuprofen
+1911,Daniel Daniels,B+,Catherine Hansen,Lara Plc,325,Elective,Cancer,Inconclusive,Paracetamol
+1912,Kathleen Butler,B-,April Berry,Group Snyder,484,Elective,Hypertension,Normal,Ibuprofen
+1913,Carl Mccarthy,O-,Richard Booker,"Cochran Whitney, And Novak",102,Elective,Obesity,Inconclusive,Aspirin
+1914,Derek Patel,B+,Connor Booker,Pittman Llc,245,Emergency,Diabetes,Normal,Penicillin
+1915,Brenda Stewart,A+,Matthew Thompson,"Fuentes, And Morales Ramsey",265,Urgent,Cancer,Abnormal,Ibuprofen
+1916,Jennifer King,B-,Sharon Howell,Mckenzie Plc,496,Elective,Cancer,Normal,Lipitor
+1917,Anthony Gonzales,O+,Jesse Collins,"Lee, Miller Lynch And",458,Emergency,Cancer,Abnormal,Ibuprofen
+1918,Dakota Welch,Ab+,Bryan Copeland,And Matthews Sons,314,Emergency,Hypertension,Abnormal,Paracetamol
+1919,Joshua Macdonald,A-,Micheal Bradley,"Cooper And Arnold Hernandez,",428,Elective,Cancer,Abnormal,Aspirin
+1920,Miranda Long,O-,Dawn Wallace,Reyes-Farley,496,Elective,Diabetes,Normal,Ibuprofen
+1921,Tina Smith,B+,Abigail Solomon,Burton-Chambers,274,Emergency,Cancer,Abnormal,Lipitor
+1922,Justin Sanchez,O-,Craig King,Lewis Group,287,Elective,Arthritis,Abnormal,Paracetamol
+1923,Louis Green,B-,Melissa Jones,"Harrison Foster And Daniel,",401,Elective,Cancer,Abnormal,Penicillin
+1924,Emily Hunter,A+,Jorge Torres,"Lucas, Ward And Leonard",396,Urgent,Asthma,Inconclusive,Aspirin
+1925,Deanna Berry,O+,Willie Solomon Iii,"Brown Roberts, Webb And",338,Urgent,Diabetes,Normal,Aspirin
+1926,Patricia White,O+,Rachel Phillips,Lee-Moran,235,Emergency,Asthma,Abnormal,Lipitor
+1927,Martha Silva,O-,Daniel Spears,Group Wright,402,Elective,Hypertension,Abnormal,Lipitor
+1928,Sara Long,O+,Nicole Gibson Dvm,French Ltd,335,Urgent,Cancer,Normal,Lipitor
+1929,Frank Jones,B+,Jenna Sanchez,Llc Edwards,157,Urgent,Asthma,Abnormal,Ibuprofen
+1930,Autumn Finley,A+,John Sherman,"Hicks, Yates Morris And",176,Emergency,Diabetes,Inconclusive,Paracetamol
+1931,Jason Jackson,A+,Jennifer Gonzalez,"And Butler Cordova, Rodriguez",187,Elective,Asthma,Abnormal,Ibuprofen
+1932,David Horne,O+,Timothy Buck,And Sons Taylor,184,Emergency,Hypertension,Abnormal,Lipitor
+1933,James Smith,Ab-,Erika Mcconnell Md,"Griffin, Moran And Kirby",383,Urgent,Asthma,Normal,Ibuprofen
+1934,Jaime Daniels,Ab+,Keith Robinson,Inc Tate,101,Emergency,Asthma,Abnormal,Aspirin
+1935,Darlene Kelly,O+,Michael Kaiser,Carroll-Daniels,147,Emergency,Hypertension,Normal,Lipitor
+1936,Monica Sandoval,A-,Elizabeth Poole,"Perez, Case Pierce And",432,Emergency,Cancer,Normal,Lipitor
+1937,Stephanie Parks,A+,Charles Jones,Clark-Swanson,281,Elective,Hypertension,Inconclusive,Lipitor
+1938,Dr. Nathan Davis,O-,Tonya Cummings,"Griffin, Williams And Rivera",498,Urgent,Asthma,Normal,Aspirin
+1939,Kirk Hill,O+,Jennifer Acosta,Shaw Group,277,Elective,Asthma,Inconclusive,Paracetamol
+1940,Nancy Payne,A+,Larry Turner,"And Brewer Knight, Ortiz",267,Urgent,Diabetes,Inconclusive,Lipitor
+1941,Kristen Wade Dds,A-,Richard Taylor,Collins-Scott,258,Emergency,Hypertension,Abnormal,Aspirin
+1942,Matthew Harvey,O+,Alexis Ramos,Boyd-Gomez,314,Elective,Diabetes,Abnormal,Lipitor
+1943,Elizabeth Davidson,O+,Wayne Moreno,Santos-Mcdaniel,241,Emergency,Cancer,Inconclusive,Paracetamol
+1944,Jason Lewis,B+,Hannah Anderson,"And Brewer, Marshall Nelson",484,Emergency,Obesity,Abnormal,Aspirin
+1945,David Navarro,O-,Jack Todd,Day-Diaz,385,Elective,Hypertension,Inconclusive,Lipitor
+1946,Robert Thomas,O-,Elizabeth Williams,Brown-Baird,363,Elective,Arthritis,Normal,Ibuprofen
+1947,David Velazquez,Ab-,Christopher Marquez,"And Anthony, Valdez Tapia",181,Elective,Obesity,Inconclusive,Aspirin
+1948,Sarah Boyd,B-,Amber Mays,Ltd Douglas,217,Emergency,Hypertension,Inconclusive,Ibuprofen
+1949,Beverly Cruz,Ab-,Bernard Ross,Walters-Buchanan,343,Elective,Hypertension,Inconclusive,Ibuprofen
+1950,William Hubbard,Ab+,Joel Hunter,Martin-Grimes,289,Urgent,Obesity,Inconclusive,Paracetamol
+1951,Brandon Gallagher,B-,Denise Vega,Smith And Sons,313,Emergency,Diabetes,Normal,Aspirin
+1952,Omar Dorsey,Ab-,Michael Jacobs,Llc Oneill,246,Urgent,Diabetes,Inconclusive,Aspirin
+1953,Lisa Forbes,B+,Julie Mccormick,Manning-Blair,325,Urgent,Asthma,Abnormal,Aspirin
+1954,Mrs. Samantha Hernandez Dds,B-,Brendan Cantrell,Plc Anderson,228,Emergency,Asthma,Inconclusive,Penicillin
+1955,Craig Holloway,O-,Lisa Ellis,Martinez-Pearson,499,Urgent,Cancer,Normal,Paracetamol
+1956,Spencer Burke,A-,Christopher Elliott,"And Garcia, Martin Jackson",270,Urgent,Hypertension,Inconclusive,Paracetamol
+1957,Amy Osborn,B+,James Wilson,Plc Gonzalez,253,Emergency,Cancer,Inconclusive,Lipitor
+1958,Kaitlin Newton,O+,Travis Mendoza,"Garcia Scott And French,",454,Elective,Diabetes,Normal,Penicillin
+1959,Brooke Miles,Ab+,Kyle Becker,Davis-Andrews,476,Emergency,Obesity,Abnormal,Ibuprofen
+1960,Reginald Wright,Ab-,Michael Arias,"Clark, And Estes Thomas",210,Urgent,Asthma,Abnormal,Paracetamol
+1961,Brian Mitchell,A-,David Williamson,"And Pennington, Sweeney Lin",412,Urgent,Diabetes,Normal,Ibuprofen
+1962,Valerie Ward,A-,Dr. Maurice Jones,Freeman-Cole,175,Emergency,Arthritis,Normal,Ibuprofen
+1963,Joshua Eaton,Ab-,Shawn Wilson,Thomas Llc,480,Elective,Arthritis,Normal,Paracetamol
+1964,Andrea Howard,A-,Alison Krause,Williams-Hill,340,Urgent,Diabetes,Inconclusive,Paracetamol
+1965,Amy Cunningham,B-,Madeline Robinson,"And Orozco Greene, Decker",363,Urgent,Diabetes,Normal,Paracetamol
+1966,Jennifer Fisher,O-,Peter Jenkins,"And Robertson Moore Nelson,",363,Elective,Arthritis,Inconclusive,Aspirin
+1967,Jennifer Taylor,O-,William Tran,"And Rodriguez Bell, Short",497,Elective,Cancer,Inconclusive,Penicillin
+1968,Lisa Ingram,Ab+,Jose Curtis,"And Hatfield Mann, Strong",497,Elective,Hypertension,Inconclusive,Penicillin
+1969,Jessica Lynch,B-,Thomas Valdez,"Waller And Walker, Martin",456,Urgent,Obesity,Inconclusive,Ibuprofen
+1970,William Hughes,Ab+,Nathan Vargas,Cox-Schwartz,408,Emergency,Arthritis,Inconclusive,Paracetamol
+1971,Karen Singh,O+,Susan Russell,Scott-Davidson,448,Elective,Diabetes,Abnormal,Ibuprofen
+1972,Kayla Smith,A-,James Dixon,Fisher-Mclean,322,Urgent,Asthma,Abnormal,Lipitor
+1973,Denise James,A+,Megan Vasquez Md,And Sons Davis,351,Elective,Hypertension,Abnormal,Penicillin
+1974,Michael Ho,O+,Dr. Brandon Gonzalez Md,Padilla-Lopez,293,Urgent,Hypertension,Inconclusive,Ibuprofen
+1975,Amy Warren,A+,Gregory Pena,"And Holloway, Collins Marsh",388,Urgent,Hypertension,Normal,Penicillin
+1976,Shelly Johnston,O-,Christine Martin,Smith-Sanders,154,Emergency,Cancer,Abnormal,Penicillin
+1977,Craig Doyle,Ab+,Tony Carroll,Hunt-White,317,Urgent,Asthma,Abnormal,Ibuprofen
+1978,Brianna Turner,A+,Daniel Burton,"Walsh, And Russell Scott",421,Elective,Cancer,Abnormal,Aspirin
+1979,Carlos Hampton,O+,Jessica Macdonald,Diaz-Grimes,104,Emergency,Obesity,Normal,Paracetamol
+1980,Shawn Miller,B+,Christian Preston,"And Graham Bowers, Stanley",489,Emergency,Cancer,Abnormal,Penicillin
+1981,Richard Franklin,Ab-,Megan Booth,Plc Schmitt,291,Emergency,Diabetes,Normal,Paracetamol
+1982,Rachel Martinez Dvm,Ab+,Annette Schaefer,"And Webb Knapp Williams,",133,Elective,Hypertension,Inconclusive,Lipitor
+1983,Stephanie Stephenson,Ab+,Duane Johns,"And Brown Avila Cruz,",233,Elective,Hypertension,Normal,Aspirin
+1984,Terri Torres,B+,Michael Campbell,Goodman-Griffin,152,Elective,Arthritis,Normal,Ibuprofen
+1985,Andre Carr,B+,Amber Bailey,"Ward And Henderson Savage,",303,Elective,Asthma,Abnormal,Lipitor
+1986,Robert Ellis,B+,Priscilla Sweeney,"Crawford Rhodes, Cruz And",305,Urgent,Cancer,Inconclusive,Penicillin
+1987,Ricardo Tucker,A+,Cassandra Willis,"Maldonado And Obrien Miller,",118,Emergency,Diabetes,Normal,Ibuprofen
+1988,Caroline Price,O+,Alexis Espinoza,Brooks Ltd,489,Emergency,Asthma,Normal,Penicillin
+1989,Leslie Davis,B-,Christian Bautista,"Park And Willis Joseph,",326,Emergency,Asthma,Inconclusive,Aspirin
+1990,Kimberly Lyons,Ab-,Manuel Tucker,Sons And Vang,427,Urgent,Arthritis,Normal,Aspirin
+1991,Jenny Nichols,Ab+,Adam Mccoy,Holt And Sons,103,Urgent,Hypertension,Abnormal,Lipitor
+1992,Michael Friedman,Ab-,Brittany Melendez,Sons Franklin And,370,Emergency,Arthritis,Abnormal,Ibuprofen
+1993,Samantha Dorsey,A+,Brent Hill,"Singh Barton, And Taylor",286,Emergency,Cancer,Inconclusive,Lipitor
+1994,James Thompson,A-,Timothy Potter,Larson-Hernandez,385,Emergency,Obesity,Abnormal,Aspirin
+1995,Michelle Beltran,B+,Betty Anderson,"And Roberts, Deleon Nash",133,Emergency,Arthritis,Abnormal,Lipitor
+1996,Mark Berger,B+,Dr. Jennifer Houston,Martinez Group,469,Emergency,Obesity,Normal,Ibuprofen
+1997,Donald Mcdaniel,B+,Benjamin Taylor,"Rodriguez Christensen Brown, And",353,Emergency,Cancer,Abnormal,Paracetamol
+1998,James Walsh,B+,Danielle Miller,Group Clark,277,Elective,Obesity,Normal,Penicillin
+1999,Michelle Ellis,B+,Nicholas Lee,"And Espinoza Shields Porter,",309,Urgent,Asthma,Normal,Aspirin

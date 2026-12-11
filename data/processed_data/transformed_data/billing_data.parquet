@@ -1,0 +1,2001 @@
+S. No.,Name,Date of Admission,Date of Discharge,Net_Amount,Insurance Provider,Length_of_Stay,Billing_Status,Gross_Charge,Credit_Adjustment
+0,Matthew Glover,2021-12-11,2021-12-17,10498.99,Cigna,6,Charge,10498.99,0.0
+1,Tina Frey,2023-07-27,2023-08-18,14030.36,Medicare,22,Charge,14030.36,0.0
+2,Mark Cox,2020-08-03,2020-08-31,14558.19,Unitedhealthcare,28,Charge,14558.19,0.0
+3,Bryan Jones,2022-02-27,2022-02-28,3027.99,Aetna,1,Charge,3027.99,0.0
+4,Kelly Williams,2024-03-04,2024-03-18,35294.68,Blue Cross,14,Charge,35294.68,0.0
+5,Aaron Wilson,2020-01-19,2020-02-10,18181.53,Blue Cross,22,Charge,18181.53,0.0
+6,Samuel Phillips,2024-03-16,2024-03-17,29950.72,Cigna,1,Charge,29950.72,0.0
+7,Steven Sullivan,2020-06-25,2020-07-24,13661.06,Cigna,29,Charge,13661.06,0.0
+8,Kelly Harris,2024-04-21,2024-04-26,32857.62,Medicare,5,Charge,32857.62,0.0
+9,Eugene Hoffman,2022-10-23,2022-10-27,15702.03,Unitedhealthcare,4,Charge,15702.03,0.0
+10,Chelsea Mendoza,2023-06-17,2023-07-12,41948.64,Blue Cross,25,Charge,41948.64,0.0
+11,Phillip Wallace,2019-11-10,2019-12-09,35792.12,Cigna,29,Charge,35792.12,0.0
+12,Brett Griffin,2020-07-02,2020-07-05,47540.28,Aetna,3,Charge,47540.28,0.0
+13,Antonio Barnes,2020-08-01,2020-08-09,6664.53,Cigna,8,Charge,6664.53,0.0
+14,Kimberly Williams,2020-01-20,2020-01-30,37765.35,Medicare,10,Charge,37765.35,0.0
+15,James Benson,2021-11-18,2021-12-15,25974.62,Aetna,27,Charge,25974.62,0.0
+16,Frederick Mcfarland,2022-04-21,2022-05-03,43630.8,Cigna,12,Charge,43630.8,0.0
+17,Justin Long,2022-08-11,2022-08-12,6948.14,Aetna,1,Charge,6948.14,0.0
+18,Abigail Tucker,2020-08-10,2020-08-26,1773.46,Blue Cross,16,Charge,1773.46,0.0
+19,Amy Powers,2022-02-11,2022-02-28,4525.2,Cigna,17,Charge,4525.2,0.0
+20,Michael Gonzalez,2019-09-01,2019-09-06,2250.83,Cigna,5,Charge,2250.83,0.0
+21,Michael Williams,2021-08-07,2021-08-14,47511.51,Unitedhealthcare,7,Charge,47511.51,0.0
+22,Donna Melendez,2021-02-24,2021-02-26,19390.27,Blue Cross,2,Charge,19390.27,0.0
+23,Ann Fitzgerald,2022-11-12,2022-11-24,12377.4,Aetna,12,Charge,12377.4,0.0
+24,Keith Wilson,2020-12-25,2021-01-11,23934.24,Blue Cross,17,Charge,23934.24,0.0
+25,Brandi Cross,2024-04-22,2024-05-04,8896.02,Aetna,12,Charge,8896.02,0.0
+26,Ashley Rogers,2023-08-27,2023-09-25,35513.77,Cigna,29,Charge,35513.77,0.0
+27,Shawn Ramirez,2022-04-25,2022-04-29,41365.0,Medicare,4,Charge,41365.0,0.0
+28,Johnny Jenkins,2021-02-10,2021-03-04,2776.78,Medicare,22,Charge,2776.78,0.0
+29,Regina Mitchell,2022-12-29,2023-01-04,33473.55,Aetna,6,Charge,33473.55,0.0
+30,Michael Stevens,2023-02-03,2023-02-08,46947.04,Unitedhealthcare,5,Charge,46947.04,0.0
+31,Megan Reese,2021-02-27,2021-03-16,31013.92,Blue Cross,17,Charge,31013.92,0.0
+32,Kaitlyn Vazquez,2023-06-12,2023-07-05,32746.57,Medicare,23,Charge,32746.57,0.0
+33,Jason Ross,2023-07-11,2023-07-25,24668.5,Unitedhealthcare,14,Charge,24668.5,0.0
+34,Andrew Black,2019-08-06,2019-08-28,15023.73,Cigna,22,Charge,15023.73,0.0
+35,Terrence Richard,2023-08-12,2023-08-18,41438.75,Aetna,6,Charge,41438.75,0.0
+36,Sharon Chapman,2020-08-02,2020-08-19,31446.97,Cigna,17,Charge,31446.97,0.0
+37,Sharon Goodwin,2023-07-14,2023-07-20,36047.17,Unitedhealthcare,6,Charge,36047.17,0.0
+38,Matthew Watts,2021-08-06,2021-08-31,6186.13,Unitedhealthcare,25,Charge,6186.13,0.0
+39,Bruce Le,2020-08-23,2020-09-03,39188.95,Cigna,11,Charge,39188.95,0.0
+40,Benjamin Bernard,2022-06-29,2022-07-13,8501.15,Unitedhealthcare,14,Charge,8501.15,0.0
+41,Robert Tucker,2023-12-07,2023-12-14,32922.81,Unitedhealthcare,7,Charge,32922.81,0.0
+42,Sarah Morris,2023-06-11,2023-06-13,45005.55,Medicare,2,Charge,45005.55,0.0
+43,Adrienne Oneal,2020-03-29,2020-04-09,20393.96,Blue Cross,11,Charge,20393.96,0.0
+44,Kevin Marshall,2021-05-11,2021-05-16,20874.04,Aetna,5,Charge,20874.04,0.0
+45,Jessica Evans,2021-03-21,2021-04-19,44524.64,Medicare,29,Charge,44524.64,0.0
+46,Robert Grant,2019-05-11,2019-06-01,6549.17,Unitedhealthcare,21,Charge,6549.17,0.0
+47,Jonathan Clarke,2023-04-17,2023-05-06,13964.15,Unitedhealthcare,19,Charge,13964.15,0.0
+48,James Bryan,2020-08-05,2020-08-25,35523.14,Cigna,20,Charge,35523.14,0.0
+49,Julie Harvey,2021-05-06,2021-06-01,40391.33,Unitedhealthcare,26,Charge,40391.33,0.0
+50,Kevin Glass,2023-12-11,2023-12-31,35325.38,Unitedhealthcare,20,Charge,35325.38,0.0
+51,Lucas Charles,2021-05-17,2021-05-18,5402.66,Aetna,1,Charge,5402.66,0.0
+52,Jimmy Arnold,2023-04-20,2023-05-07,14571.42,Blue Cross,17,Charge,14571.42,0.0
+53,William Herrera,2019-08-30,2019-09-13,46400.48,Unitedhealthcare,14,Charge,46400.48,0.0
+54,Bradley Pham,2023-06-11,2023-06-15,10029.2,Unitedhealthcare,4,Charge,10029.2,0.0
+55,Paula Montoya,2021-04-23,2021-05-11,38147.0,Aetna,18,Charge,38147.0,0.0
+56,Karen Ferguson,2024-01-24,2024-02-17,39379.02,Blue Cross,24,Charge,39379.02,0.0
+57,Kimberly Nelson,2021-11-27,2021-12-08,367.99,Blue Cross,11,Charge,367.99,0.0
+58,Joseph Brooks,2021-04-16,2021-04-30,6006.06,Blue Cross,14,Charge,6006.06,0.0
+59,Caleb Branch,2021-08-25,2021-08-26,7271.64,Aetna,1,Charge,7271.64,0.0
+60,Christopher Thomas,2021-05-19,2021-05-30,8590.19,Medicare,11,Charge,8590.19,0.0
+61,Jeremy Barrett,2021-10-03,2021-10-15,18563.45,Medicare,12,Charge,18563.45,0.0
+62,Richard Sanchez,2022-05-27,2022-06-22,40700.1,Blue Cross,26,Charge,40700.1,0.0
+63,Anthony Ray,2021-04-21,2021-05-17,27271.22,Medicare,26,Charge,27271.22,0.0
+64,Benjamin Taylor,2023-11-12,2023-11-13,11242.74,Medicare,1,Charge,11242.74,0.0
+65,Jamie Lamb,2023-09-30,2023-10-12,23082.24,Unitedhealthcare,12,Charge,23082.24,0.0
+66,Dustin Mclaughlin,2024-04-01,2024-04-17,11124.84,Unitedhealthcare,16,Charge,11124.84,0.0
+67,Teresa Green,2020-11-18,2020-12-11,12721.9,Cigna,23,Charge,12721.9,0.0
+68,Cody Mahoney,2022-03-24,2022-04-21,45956.23,Aetna,28,Charge,45956.23,0.0
+69,Molly Mendez,2022-12-04,2022-12-12,18646.95,Cigna,8,Charge,18646.95,0.0
+70,Amy Thomas,2024-01-06,2024-01-20,5030.85,Medicare,14,Charge,5030.85,0.0
+71,William Smith,2021-11-16,2021-12-10,6860.89,Medicare,24,Charge,6860.89,0.0
+72,Richard York,2019-07-20,2019-08-07,25857.54,Blue Cross,18,Charge,25857.54,0.0
+73,Megan Paul,2020-08-31,2020-09-09,13575.16,Aetna,9,Charge,13575.16,0.0
+74,Joshua Davis,2023-05-25,2023-06-10,2168.17,Blue Cross,16,Charge,2168.17,0.0
+75,Samuel Reed,2022-09-21,2022-10-15,10581.43,Medicare,24,Charge,10581.43,0.0
+76,Joshua Anderson,2019-11-01,2019-11-20,48687.01,Medicare,19,Charge,48687.01,0.0
+77,Andrew Marshall,2021-04-04,2021-04-16,24692.84,Blue Cross,12,Charge,24692.84,0.0
+78,Joan Miller,2020-04-04,2020-04-05,40818.3,Blue Cross,1,Charge,40818.3,0.0
+79,Kristin Fry,2021-09-17,2021-09-25,14854.85,Blue Cross,8,Charge,14854.85,0.0
+80,Jasmine Oliver,2023-01-03,2023-01-04,28906.05,Blue Cross,1,Charge,28906.05,0.0
+81,Tracy Johnson,2019-07-14,2019-07-15,21439.12,Aetna,1,Charge,21439.12,0.0
+82,Dalton Davis,2021-07-03,2021-07-24,37957.27,Blue Cross,21,Charge,37957.27,0.0
+83,Johnny Gallegos,2022-10-31,2022-11-25,11702.12,Blue Cross,25,Charge,11702.12,0.0
+84,Christopher Aguilar,2019-12-22,2020-01-12,17243.7,Medicare,21,Charge,17243.7,0.0
+85,Lauren Reed,2022-04-04,2022-04-13,41851.42,Cigna,9,Charge,41851.42,0.0
+86,Kimberly Carpenter,2023-06-05,2023-06-25,26725.43,Blue Cross,20,Charge,26725.43,0.0
+87,Cheryl Herrera,2020-04-05,2020-04-11,28518.43,Medicare,6,Charge,28518.43,0.0
+88,Maria Reed,2023-11-27,2023-12-03,26816.71,Medicare,6,Charge,26816.71,0.0
+89,Eric Henderson,2020-03-08,2020-04-05,8920.64,Aetna,28,Charge,8920.64,0.0
+90,Jennifer Grimes,2023-08-30,2023-09-01,2951.28,Cigna,2,Charge,2951.28,0.0
+91,Samantha Nguyen,2019-11-23,2019-12-01,7003.64,Aetna,8,Charge,7003.64,0.0
+92,Elizabeth Wang,2021-07-05,2021-07-15,32667.25,Cigna,10,Charge,32667.25,0.0
+93,Jason Young,2020-06-23,2020-07-11,47329.72,Aetna,18,Charge,47329.72,0.0
+94,John Smith,2022-06-03,2022-06-09,33698.4,Aetna,6,Charge,33698.4,0.0
+95,Jill Fritz,2022-04-21,2022-05-09,41796.27,Cigna,18,Charge,41796.27,0.0
+96,Kathryn Rowe,2020-11-16,2020-11-18,46597.29,Cigna,2,Charge,46597.29,0.0
+97,Paul Ross,2023-09-16,2023-10-04,1041.72,Unitedhealthcare,18,Charge,1041.72,0.0
+98,Jessica Orozco,2023-11-06,2023-11-26,39828.22,Blue Cross,20,Charge,39828.22,0.0
+99,Lauren Dixon,2023-12-21,2024-01-03,9994.75,Cigna,13,Charge,9994.75,0.0
+100,Jennifer Navarro,2021-01-30,2021-02-13,29254.05,Aetna,14,Charge,29254.05,0.0
+101,Victoria Anderson,2024-03-25,2024-04-22,20268.68,Aetna,28,Charge,20268.68,0.0
+102,Blake Hayes,2023-06-23,2023-06-26,19904.84,Blue Cross,3,Charge,19904.84,0.0
+103,Joshua Williamson,2021-03-21,2021-04-17,-576.73,Blue Cross,27,Credit / Adjustment,0.0,576.73
+104,Marie Wilkins,2021-12-10,2022-01-05,19564.11,Unitedhealthcare,26,Charge,19564.11,0.0
+105,Trevor Hall,2021-01-13,2021-02-04,41755.66,Cigna,22,Charge,41755.66,0.0
+106,Tamara Todd,2019-09-02,2019-09-14,23792.25,Cigna,12,Charge,23792.25,0.0
+107,Stephanie Palmer,2020-10-06,2020-10-07,50015.41,Unitedhealthcare,1,Charge,50015.41,0.0
+108,Isaiah Richardson,2021-03-25,2021-03-31,22355.78,Unitedhealthcare,6,Charge,22355.78,0.0
+109,Paul Watkins,2021-01-10,2021-01-16,40333.87,Blue Cross,6,Charge,40333.87,0.0
+110,Allison Crosby,2021-09-23,2021-09-25,8982.43,Blue Cross,2,Charge,8982.43,0.0
+111,Matthew Williamson,2021-04-02,2021-05-01,10276.91,Unitedhealthcare,29,Charge,10276.91,0.0
+112,Melissa Maynard,2022-01-03,2022-01-25,27741.5,Aetna,22,Charge,27741.5,0.0
+113,Tara Li,2023-01-18,2023-02-04,25816.42,Aetna,17,Charge,25816.42,0.0
+114,Kayla Clark,2020-02-19,2020-03-02,9218.64,Medicare,12,Charge,9218.64,0.0
+115,Carla Gonzalez,2021-09-21,2021-09-24,36677.2,Cigna,3,Charge,36677.2,0.0
+116,Jeremy Nelson,2023-06-13,2023-07-08,27052.75,Aetna,25,Charge,27052.75,0.0
+117,Andrew James,2022-04-29,2022-05-26,17741.25,Blue Cross,27,Charge,17741.25,0.0
+118,Melissa Rodriguez,2021-11-21,2021-11-28,23025.62,Medicare,7,Charge,23025.62,0.0
+119,Jeremiah Martinez,2020-08-14,2020-08-30,43095.33,Cigna,16,Charge,43095.33,0.0
+120,Tyler Brewer,2023-12-16,2024-01-04,29409.49,Cigna,19,Charge,29409.49,0.0
+121,Carrie Obrien,2024-04-17,2024-05-17,10820.78,Blue Cross,30,Charge,10820.78,0.0
+122,Deborah Davis,2021-08-15,2021-09-04,50063.82,Cigna,20,Charge,50063.82,0.0
+123,Michelle Lopez,2022-10-09,2022-10-18,18164.71,Medicare,9,Charge,18164.71,0.0
+124,Kathryn Boyd,2021-01-24,2021-02-14,32166.97,Medicare,21,Charge,32166.97,0.0
+125,Stacey Huffman,2023-04-23,2023-05-03,45722.07,Medicare,10,Charge,45722.07,0.0
+126,Kathryn Young,2022-08-23,2022-09-18,34828.81,Blue Cross,26,Charge,34828.81,0.0
+127,Brittney Weiss,2020-01-13,2020-02-03,43457.08,Medicare,21,Charge,43457.08,0.0
+128,Jamie Doyle,2019-05-16,2019-06-07,50240.7,Cigna,22,Charge,50240.7,0.0
+129,Jesse Weber,2020-01-13,2020-02-04,21899.5,Cigna,22,Charge,21899.5,0.0
+130,Eric Taylor,2022-11-17,2022-11-26,6558.04,Unitedhealthcare,9,Charge,6558.04,0.0
+131,Courtney Jones,2022-03-30,2022-04-11,15197.3,Medicare,12,Charge,15197.3,0.0
+132,James Hudson,2022-09-07,2022-09-09,32365.23,Aetna,2,Charge,32365.23,0.0
+133,Thomas Sharp,2022-06-15,2022-06-25,50506.1,Blue Cross,10,Charge,50506.1,0.0
+134,Wesley Harrington,2022-07-10,2022-08-05,39201.82,Unitedhealthcare,26,Charge,39201.82,0.0
+135,Wendy Long,2024-04-12,2024-04-20,16521.9,Unitedhealthcare,8,Charge,16521.9,0.0
+136,Douglas Farley,2022-01-24,2022-02-13,45206.78,Aetna,20,Charge,45206.78,0.0
+137,Dana Hardy,2019-07-10,2019-08-03,50463.98,Aetna,24,Charge,50463.98,0.0
+138,Margaret Klein,2023-04-09,2023-05-06,47405.77,Cigna,27,Charge,47405.77,0.0
+139,Kristen Anderson,2023-04-20,2023-05-19,2207.03,Cigna,29,Charge,2207.03,0.0
+140,Julia Edwards,2020-12-01,2020-12-28,4808.31,Aetna,27,Charge,4808.31,0.0
+141,Kevin Powell,2022-08-13,2022-09-02,47173.49,Cigna,20,Charge,47173.49,0.0
+142,Charles Gonzalez,2024-04-06,2024-04-24,43317.62,Cigna,18,Charge,43317.62,0.0
+143,Megan Bass,2019-06-17,2019-06-19,42201.9,Unitedhealthcare,2,Charge,42201.9,0.0
+144,Dr. Christine Patel,2020-03-04,2020-03-31,45269.41,Medicare,27,Charge,45269.41,0.0
+145,Ricardo Miller,2021-05-23,2021-06-09,7101.97,Aetna,17,Charge,7101.97,0.0
+146,Dennis Melendez,2020-12-03,2020-12-12,6395.25,Aetna,9,Charge,6395.25,0.0
+147,Kelly Rios,2021-02-07,2021-02-22,27143.39,Medicare,15,Charge,27143.39,0.0
+148,Kerri Caldwell,2021-07-11,2021-07-26,15013.78,Aetna,15,Charge,15013.78,0.0
+149,Dana Potter,2022-06-14,2022-06-19,9955.32,Cigna,5,Charge,9955.32,0.0
+150,Paul Harris,2021-02-07,2021-02-23,10871.62,Aetna,16,Charge,10871.62,0.0
+151,Brian Wilson,2019-07-28,2019-08-21,20944.95,Unitedhealthcare,24,Charge,20944.95,0.0
+152,Claudia Garcia,2020-05-24,2020-05-26,5036.83,Medicare,2,Charge,5036.83,0.0
+153,Timothy Sanchez,2020-03-28,2020-04-25,47087.83,Aetna,28,Charge,47087.83,0.0
+154,Sharon Jenkins Dvm,2021-11-08,2021-11-09,8852.59,Blue Cross,1,Charge,8852.59,0.0
+155,Kimberly Contreras,2021-01-16,2021-01-27,10283.18,Unitedhealthcare,11,Charge,10283.18,0.0
+156,Leah Mercer,2021-07-13,2021-07-16,37500.87,Medicare,3,Charge,37500.87,0.0
+157,Jamie Duran,2021-05-30,2021-06-23,18465.92,Blue Cross,24,Charge,18465.92,0.0
+158,Denise Mcguire,2023-02-14,2023-02-23,37657.55,Unitedhealthcare,9,Charge,37657.55,0.0
+159,Kevin Kim,2020-01-23,2020-02-21,39156.12,Medicare,29,Charge,39156.12,0.0
+160,Julie White,2023-09-23,2023-09-26,40460.0,Cigna,3,Charge,40460.0,0.0
+161,Anthony House,2020-09-02,2020-09-16,46334.88,Aetna,14,Charge,46334.88,0.0
+162,Mary Flores,2023-08-14,2023-09-11,19359.61,Medicare,28,Charge,19359.61,0.0
+163,Michael Robinson,2021-09-23,2021-09-30,5621.47,Blue Cross,7,Charge,5621.47,0.0
+164,Oscar Brown,2020-06-11,2020-07-06,20619.89,Medicare,25,Charge,20619.89,0.0
+165,Michael Jensen,2020-06-26,2020-07-17,48607.42,Unitedhealthcare,21,Charge,48607.42,0.0
+166,Erica Anderson,2021-05-14,2021-05-22,18153.82,Medicare,8,Charge,18153.82,0.0
+167,Ryan Hoffman,2020-05-27,2020-06-01,26862.52,Unitedhealthcare,5,Charge,26862.52,0.0
+168,Shannon Gay,2022-01-11,2022-01-14,29864.24,Cigna,3,Charge,29864.24,0.0
+169,Andrew Morgan,2022-11-12,2022-11-21,33211.68,Unitedhealthcare,9,Charge,33211.68,0.0
+170,Michael Rice,2023-10-23,2023-11-15,26760.94,Aetna,23,Charge,26760.94,0.0
+171,Charles Knapp,2020-03-25,2020-04-05,7334.59,Medicare,11,Charge,7334.59,0.0
+172,Amanda Swanson,2023-08-24,2023-09-13,23483.59,Unitedhealthcare,20,Charge,23483.59,0.0
+173,Barbara Khan,2020-10-06,2020-10-12,12502.75,Medicare,6,Charge,12502.75,0.0
+174,Michael Wilson,2022-05-12,2022-05-15,7602.57,Cigna,3,Charge,7602.57,0.0
+175,Elizabeth Moran,2022-12-15,2023-01-13,40831.05,Medicare,29,Charge,40831.05,0.0
+176,Jeffery Ibarra,2022-04-02,2022-04-09,25447.58,Aetna,7,Charge,25447.58,0.0
+177,Alyssa Mendoza,2021-06-13,2021-07-11,16666.1,Cigna,28,Charge,16666.1,0.0
+178,Nicole Jackson,2020-06-03,2020-06-05,20402.05,Blue Cross,2,Charge,20402.05,0.0
+179,David Nelson,2021-02-09,2021-03-06,30140.93,Blue Cross,25,Charge,30140.93,0.0
+180,Howard Taylor,2021-03-11,2021-03-14,8267.94,Medicare,3,Charge,8267.94,0.0
+181,Mr. Brandon Bernard,2020-02-24,2020-03-03,12204.23,Medicare,8,Charge,12204.23,0.0
+182,Patrick White,2020-07-03,2020-07-27,5228.63,Cigna,24,Charge,5228.63,0.0
+183,Madison Lee,2019-11-12,2019-12-04,43886.6,Unitedhealthcare,22,Charge,43886.6,0.0
+184,Robin Lopez,2020-07-31,2020-08-14,17869.43,Medicare,14,Charge,17869.43,0.0
+185,Marcus King,2023-09-01,2023-09-20,2748.55,Medicare,19,Charge,2748.55,0.0
+186,Bill Cunningham,2022-10-14,2022-10-28,3028.83,Aetna,14,Charge,3028.83,0.0
+187,Jason Gonzales,2019-11-02,2019-11-08,16762.41,Blue Cross,6,Charge,16762.41,0.0
+188,Thomas Davis,2022-07-17,2022-07-28,15689.9,Aetna,11,Charge,15689.9,0.0
+189,April Dean,2021-08-03,2021-08-27,22579.84,Aetna,24,Charge,22579.84,0.0
+190,David Barnett,2021-09-19,2021-10-07,7701.04,Medicare,18,Charge,7701.04,0.0
+191,Rhonda Griffin,2023-06-04,2023-06-05,3163.79,Blue Cross,1,Charge,3163.79,0.0
+192,Rachel Lewis,2022-01-28,2022-02-21,38026.85,Cigna,24,Charge,38026.85,0.0
+193,Michael Arnold,2020-05-10,2020-06-05,44878.64,Medicare,26,Charge,44878.64,0.0
+194,Andrew Nguyen,2020-02-27,2020-03-05,42665.27,Medicare,7,Charge,42665.27,0.0
+195,Julie Williams,2022-04-18,2022-05-12,29270.44,Cigna,24,Charge,29270.44,0.0
+196,Robert West,2021-04-17,2021-05-13,18259.58,Blue Cross,26,Charge,18259.58,0.0
+197,Ryan Gill,2020-03-29,2020-04-03,4009.19,Aetna,5,Charge,4009.19,0.0
+198,David Smith,2022-10-08,2022-10-25,22741.66,Blue Cross,17,Charge,22741.66,0.0
+199,Tyler Austin,2019-10-10,2019-11-01,30281.64,Cigna,22,Charge,30281.64,0.0
+200,Douglas Rivas,2021-12-28,2022-01-23,1475.96,Medicare,26,Charge,1475.96,0.0
+201,Julia Lloyd,2022-01-07,2022-01-12,7812.26,Cigna,5,Charge,7812.26,0.0
+202,Mary Watkins,2021-02-08,2021-02-19,38896.4,Blue Cross,11,Charge,38896.4,0.0
+203,Lucas Jones,2021-12-30,2022-01-20,27764.23,Unitedhealthcare,21,Charge,27764.23,0.0
+204,Joshua Rodriguez,2021-02-17,2021-03-10,14648.17,Blue Cross,21,Charge,14648.17,0.0
+205,Edward Reed,2022-06-25,2022-07-02,20216.37,Cigna,7,Charge,20216.37,0.0
+206,Lindsay Elliott,2019-11-11,2019-11-14,33762.13,Aetna,3,Charge,33762.13,0.0
+207,Brandi Sullivan,2019-10-27,2019-11-07,20831.03,Blue Cross,11,Charge,20831.03,0.0
+208,Susan Coleman,2021-01-09,2021-01-11,27927.09,Unitedhealthcare,2,Charge,27927.09,0.0
+209,Kelly Johnson,2021-11-17,2021-12-14,46267.99,Blue Cross,27,Charge,46267.99,0.0
+210,Victoria Ford,2024-03-11,2024-03-23,13294.12,Unitedhealthcare,12,Charge,13294.12,0.0
+211,Maria Ballard,2019-11-01,2019-11-27,23876.42,Medicare,26,Charge,23876.42,0.0
+212,Benjamin Chandler,2022-11-04,2022-11-28,43873.39,Unitedhealthcare,24,Charge,43873.39,0.0
+213,Andrea Moody,2023-06-18,2023-06-28,46533.54,Blue Cross,10,Charge,46533.54,0.0
+214,Michele Smith,2020-01-07,2020-01-30,29549.52,Cigna,23,Charge,29549.52,0.0
+215,Clinton Bauer,2023-06-30,2023-07-05,39115.31,Blue Cross,5,Charge,39115.31,0.0
+216,Meredith Ross,2021-03-23,2021-04-22,45884.32,Medicare,30,Charge,45884.32,0.0
+217,Steven Allen,2020-10-09,2020-11-03,6157.97,Cigna,25,Charge,6157.97,0.0
+218,Andrew Tran,2021-06-10,2021-06-18,11299.56,Aetna,8,Charge,11299.56,0.0
+219,Charles Olsen,2021-01-16,2021-02-03,25629.33,Medicare,18,Charge,25629.33,0.0
+220,Andrew Gonzalez,2022-01-22,2022-02-14,15870.73,Cigna,23,Charge,15870.73,0.0
+221,Nicole Carpenter,2024-01-31,2024-02-04,2431.84,Medicare,4,Charge,2431.84,0.0
+222,George Larsen,2020-10-03,2020-10-13,10023.49,Cigna,10,Charge,10023.49,0.0
+223,Colleen Harris,2021-10-04,2021-10-28,14028.62,Cigna,24,Charge,14028.62,0.0
+224,Steven Beck,2022-06-15,2022-06-22,27850.55,Medicare,7,Charge,27850.55,0.0
+225,Andrew Smith,2021-12-14,2022-01-10,41044.13,Aetna,27,Charge,41044.13,0.0
+226,Joseph Wang,2020-01-13,2020-01-27,41929.22,Blue Cross,14,Charge,41929.22,0.0
+227,Monica Silva,2020-12-04,2020-12-06,8547.57,Blue Cross,2,Charge,8547.57,0.0
+228,Carrie Peterson,2022-04-29,2022-05-04,45116.79,Blue Cross,5,Charge,45116.79,0.0
+229,Leon Smith,2024-03-01,2024-03-15,36045.06,Unitedhealthcare,14,Charge,36045.06,0.0
+230,Richard Juarez,2020-08-10,2020-08-31,22120.41,Blue Cross,21,Charge,22120.41,0.0
+231,Natalie Velez,2020-09-24,2020-10-20,9629.32,Medicare,26,Charge,9629.32,0.0
+232,Brenda Rogers,2023-06-07,2023-06-24,11908.08,Unitedhealthcare,17,Charge,11908.08,0.0
+233,Maria Ramirez,2022-08-30,2022-09-20,27538.84,Unitedhealthcare,21,Charge,27538.84,0.0
+234,Kelly Clay,2019-12-10,2019-12-16,23061.2,Medicare,6,Charge,23061.2,0.0
+235,Michelle Vega,2020-05-20,2020-06-15,13564.72,Medicare,26,Charge,13564.72,0.0
+236,Misty Tate,2021-07-04,2021-07-25,43396.85,Aetna,21,Charge,43396.85,0.0
+237,William Ferrell,2020-06-04,2020-06-08,29500.47,Unitedhealthcare,4,Charge,29500.47,0.0
+238,Donna Turner,2021-07-20,2021-08-03,20833.17,Medicare,14,Charge,20833.17,0.0
+239,Garrett Stanley,2021-10-08,2021-10-22,28324.9,Blue Cross,14,Charge,28324.9,0.0
+240,Robert Cameron,2023-06-15,2023-06-23,40236.82,Blue Cross,8,Charge,40236.82,0.0
+241,Emily Brown,2022-04-24,2022-05-23,38749.43,Medicare,29,Charge,38749.43,0.0
+242,Susan Young,2023-01-12,2023-02-06,29249.67,Blue Cross,25,Charge,29249.67,0.0
+243,William Brewer,2022-09-07,2022-09-23,44882.52,Aetna,16,Charge,44882.52,0.0
+244,David Becker,2024-04-17,2024-05-17,38265.07,Cigna,30,Charge,38265.07,0.0
+245,Matthew Smith,2022-06-25,2022-06-30,43550.08,Aetna,5,Charge,43550.08,0.0
+246,Richard Moore,2021-11-17,2021-12-09,47649.7,Aetna,22,Charge,47649.7,0.0
+247,Robert Hahn,2024-01-13,2024-01-26,27101.87,Medicare,13,Charge,27101.87,0.0
+248,Christopher Clark,2022-06-18,2022-07-16,20593.46,Medicare,28,Charge,20593.46,0.0
+249,Kim Rogers,2023-05-02,2023-05-09,49188.65,Unitedhealthcare,7,Charge,49188.65,0.0
+250,Deanna Fitzgerald,2020-02-13,2020-03-13,41022.4,Unitedhealthcare,29,Charge,41022.4,0.0
+251,Christina Moore,2019-07-26,2019-08-21,35542.6,Cigna,26,Charge,35542.6,0.0
+252,Allen Sanders,2020-12-04,2020-12-10,30043.79,Medicare,6,Charge,30043.79,0.0
+253,Renee Myers,2019-10-05,2019-10-17,43090.66,Aetna,12,Charge,43090.66,0.0
+254,Sydney Price,2019-09-05,2019-09-16,18773.29,Blue Cross,11,Charge,18773.29,0.0
+255,John Moore,2024-02-06,2024-02-27,43726.58,Blue Cross,21,Charge,43726.58,0.0
+256,Katelyn Armstrong,2022-08-09,2022-09-07,28903.44,Blue Cross,29,Charge,28903.44,0.0
+257,Kristin Martinez,2019-09-29,2019-10-14,38860.56,Aetna,15,Charge,38860.56,0.0
+258,Edward Mitchell,2020-04-13,2020-05-02,22072.37,Aetna,19,Charge,22072.37,0.0
+259,Stephanie Garrett,2024-02-29,2024-03-16,18853.15,Aetna,16,Charge,18853.15,0.0
+260,Nicole Gay,2021-01-09,2021-02-06,23532.24,Cigna,28,Charge,23532.24,0.0
+261,Courtney Edwards,2022-10-27,2022-11-21,14070.32,Blue Cross,25,Charge,14070.32,0.0
+262,Phillip Alvarez,2021-05-16,2021-05-20,6020.55,Unitedhealthcare,4,Charge,6020.55,0.0
+263,Mr. Brent Nguyen,2021-07-30,2021-08-10,5160.38,Unitedhealthcare,11,Charge,5160.38,0.0
+264,Barbara Webb,2024-01-23,2024-02-09,23882.14,Aetna,17,Charge,23882.14,0.0
+265,Elizabeth Hill,2022-02-14,2022-02-18,6297.69,Medicare,4,Charge,6297.69,0.0
+266,Maurice Carpenter,2020-09-20,2020-09-24,12874.82,Blue Cross,4,Charge,12874.82,0.0
+267,Carolyn Robbins,2023-05-09,2023-05-11,40306.68,Blue Cross,2,Charge,40306.68,0.0
+268,Amanda Beck,2020-08-29,2020-09-13,28070.47,Blue Cross,15,Charge,28070.47,0.0
+269,Aaron Trevino,2019-09-29,2019-10-24,6624.36,Unitedhealthcare,25,Charge,6624.36,0.0
+270,James Good,2023-03-24,2023-04-03,2626.52,Unitedhealthcare,10,Charge,2626.52,0.0
+271,Brent Nelson,2023-10-22,2023-10-30,20218.57,Cigna,8,Charge,20218.57,0.0
+272,Dorothy Doyle,2022-11-28,2022-12-24,24500.13,Blue Cross,26,Charge,24500.13,0.0
+273,Lynn Moore,2023-08-29,2023-09-11,33152.35,Medicare,13,Charge,33152.35,0.0
+274,Patrick Cannon,2019-06-24,2019-07-24,45899.81,Unitedhealthcare,30,Charge,45899.81,0.0
+275,Paula Bryan,2022-06-29,2022-07-06,46361.96,Aetna,7,Charge,46361.96,0.0
+276,Brittany Watson,2019-10-06,2019-10-15,27679.35,Cigna,9,Charge,27679.35,0.0
+277,Michael Anderson,2019-08-31,2019-09-09,24838.28,Cigna,9,Charge,24838.28,0.0
+278,Charles Whitaker,2021-07-06,2021-08-05,44045.05,Blue Cross,30,Charge,44045.05,0.0
+279,Cindy Davis,2023-11-08,2023-12-04,7913.64,Cigna,26,Charge,7913.64,0.0
+280,Jamie Garcia,2024-03-06,2024-03-14,43281.6,Unitedhealthcare,8,Charge,43281.6,0.0
+281,Megan Martin,2019-08-10,2019-09-04,18548.76,Cigna,25,Charge,18548.76,0.0
+282,Sara Nelson,2022-10-24,2022-11-11,9301.51,Medicare,18,Charge,9301.51,0.0
+283,Cathy Schmitt,2023-06-23,2023-07-03,43315.68,Medicare,10,Charge,43315.68,0.0
+284,Janice Briggs,2019-09-20,2019-10-14,48327.05,Blue Cross,24,Charge,48327.05,0.0
+285,Mr. James Blanchard,2023-02-01,2023-02-24,49926.71,Medicare,23,Charge,49926.71,0.0
+286,Michelle Callahan,2022-01-26,2022-02-11,34697.35,Unitedhealthcare,16,Charge,34697.35,0.0
+287,Sara Patterson,2020-02-15,2020-02-17,2190.56,Blue Cross,2,Charge,2190.56,0.0
+288,Rose Lewis,2024-01-14,2024-02-08,24617.97,Medicare,25,Charge,24617.97,0.0
+289,Amy Kirk,2023-03-06,2023-03-30,32385.77,Medicare,24,Charge,32385.77,0.0
+290,Dr. Leah Gibson Dds,2021-02-08,2021-03-07,13063.77,Unitedhealthcare,27,Charge,13063.77,0.0
+291,Jonathan Hamilton,2022-06-03,2022-06-27,7340.62,Blue Cross,24,Charge,7340.62,0.0
+292,Richard Sullivan,2020-10-31,2020-11-01,3397.89,Cigna,1,Charge,3397.89,0.0
+293,Leon Walter,2019-05-17,2019-06-01,12020.72,Medicare,15,Charge,12020.72,0.0
+294,John Mcbride,2020-06-13,2020-07-04,16810.28,Medicare,21,Charge,16810.28,0.0
+295,Katherine Anderson,2019-11-28,2019-12-22,17820.25,Blue Cross,24,Charge,17820.25,0.0
+296,Charles Olsen,2019-06-13,2019-06-14,17769.64,Aetna,1,Charge,17769.64,0.0
+297,Cody Watson,2024-02-16,2024-02-24,15500.84,Medicare,8,Charge,15500.84,0.0
+298,Holly Dunn,2022-10-31,2022-11-29,19667.0,Aetna,29,Charge,19667.0,0.0
+299,Dana Scott,2019-12-31,2020-01-21,9585.07,Medicare,21,Charge,9585.07,0.0
+300,Bryan Kelly,2023-11-21,2023-12-19,45918.41,Medicare,28,Charge,45918.41,0.0
+301,Sherry Quinn,2024-02-14,2024-03-11,13907.32,Aetna,26,Charge,13907.32,0.0
+302,Sharon Herrera,2023-03-21,2023-04-07,36063.78,Unitedhealthcare,17,Charge,36063.78,0.0
+303,Patrick Cox,2022-04-30,2022-05-08,4875.1,Cigna,8,Charge,4875.1,0.0
+304,Joshua House,2022-05-27,2022-06-26,28536.87,Unitedhealthcare,30,Charge,28536.87,0.0
+305,Dale Peterson,2023-02-04,2023-02-18,33756.61,Aetna,14,Charge,33756.61,0.0
+306,Matthew Scott,2020-05-15,2020-05-18,28935.13,Blue Cross,3,Charge,28935.13,0.0
+307,Audrey Taylor,2023-09-29,2023-10-28,49723.61,Medicare,29,Charge,49723.61,0.0
+308,John Curtis,2019-12-17,2020-01-05,15526.46,Aetna,19,Charge,15526.46,0.0
+309,Robert Phillips,2019-09-02,2019-09-25,14880.6,Unitedhealthcare,23,Charge,14880.6,0.0
+310,Rachel Bush,2020-03-27,2020-04-15,26163.99,Cigna,19,Charge,26163.99,0.0
+311,Edward Clark,2022-05-17,2022-06-12,24744.11,Blue Cross,26,Charge,24744.11,0.0
+312,Cathy Rodriguez,2023-08-13,2023-08-14,33510.32,Aetna,1,Charge,33510.32,0.0
+313,John Bauer,2024-04-24,2024-05-03,7381.42,Unitedhealthcare,9,Charge,7381.42,0.0
+314,Stephanie Mathews,2019-10-12,2019-11-09,13893.53,Blue Cross,28,Charge,13893.53,0.0
+315,Lisa Williams,2020-05-13,2020-06-03,33207.14,Aetna,21,Charge,33207.14,0.0
+316,Tammy Johnson,2023-01-19,2023-01-27,20269.15,Unitedhealthcare,8,Charge,20269.15,0.0
+317,Brandon Dixon,2019-11-04,2019-11-06,21224.01,Unitedhealthcare,2,Charge,21224.01,0.0
+318,Richard Taylor,2022-02-19,2022-03-05,28185.07,Unitedhealthcare,14,Charge,28185.07,0.0
+319,Gina Brooks,2022-04-14,2022-04-27,39507.86,Cigna,13,Charge,39507.86,0.0
+320,Isabella James,2019-12-09,2019-12-11,28696.25,Blue Cross,2,Charge,28696.25,0.0
+321,Victoria Johnson,2021-08-26,2021-09-23,7753.11,Cigna,28,Charge,7753.11,0.0
+322,Richard Allison,2021-10-06,2021-10-19,32353.02,Unitedhealthcare,13,Charge,32353.02,0.0
+323,Richard Taylor,2022-05-19,2022-06-16,20145.93,Aetna,28,Charge,20145.93,0.0
+324,Tiffany Duke,2020-08-18,2020-09-03,43834.15,Unitedhealthcare,16,Charge,43834.15,0.0
+325,Jessica Malone,2021-08-15,2021-09-14,46064.44,Aetna,30,Charge,46064.44,0.0
+326,Michael Dawson,2022-10-05,2022-10-14,35202.44,Blue Cross,9,Charge,35202.44,0.0
+327,Matthew Lopez,2022-12-01,2022-12-15,45910.54,Unitedhealthcare,14,Charge,45910.54,0.0
+328,Raymond Morris,2021-01-05,2021-01-17,17413.01,Aetna,12,Charge,17413.01,0.0
+329,Virginia Strickland,2021-04-04,2021-04-08,41335.69,Medicare,4,Charge,41335.69,0.0
+330,Lynn Fernandez,2023-12-01,2023-12-08,39004.17,Unitedhealthcare,7,Charge,39004.17,0.0
+331,Kimberly Evans,2020-08-13,2020-09-03,7771.54,Blue Cross,21,Charge,7771.54,0.0
+332,Robert Nolan Phd,2024-01-10,2024-01-15,5432.02,Aetna,5,Charge,5432.02,0.0
+333,David Warren,2021-07-16,2021-07-20,6890.12,Blue Cross,4,Charge,6890.12,0.0
+334,David Nguyen,2021-02-21,2021-02-26,7068.27,Medicare,5,Charge,7068.27,0.0
+335,Dawn Ward,2023-02-15,2023-03-02,41184.23,Blue Cross,15,Charge,41184.23,0.0
+336,Brooke Gross,2023-10-15,2023-10-26,28169.76,Blue Cross,11,Charge,28169.76,0.0
+337,Andrew Moore,2021-04-27,2021-04-28,33057.66,Unitedhealthcare,1,Charge,33057.66,0.0
+338,Cynthia Rosales,2020-10-18,2020-10-31,17104.78,Cigna,13,Charge,17104.78,0.0
+339,Nichole Rose,2023-02-24,2023-03-19,9000.22,Cigna,23,Charge,9000.22,0.0
+340,Amy Taylor,2020-03-10,2020-03-25,962.24,Cigna,15,Charge,962.24,0.0
+341,Sheri Houston,2020-07-31,2020-08-08,25483.52,Cigna,8,Charge,25483.52,0.0
+342,Michele Montoya,2023-07-05,2023-07-18,42214.96,Cigna,13,Charge,42214.96,0.0
+343,Janice Thomas,2022-09-04,2022-09-11,45722.42,Aetna,7,Charge,45722.42,0.0
+344,Jacqueline Watkins,2022-10-01,2022-10-02,43400.8,Blue Cross,1,Charge,43400.8,0.0
+345,Valerie Lang,2019-08-02,2019-08-11,25618.41,Aetna,9,Charge,25618.41,0.0
+346,Michael Decker,2019-06-26,2019-07-10,11195.24,Blue Cross,14,Charge,11195.24,0.0
+347,Jennifer Montgomery,2024-03-10,2024-03-14,24166.14,Unitedhealthcare,4,Charge,24166.14,0.0
+348,Justin Pearson,2021-06-02,2021-06-14,3553.74,Cigna,12,Charge,3553.74,0.0
+349,Michael Bartlett,2023-01-20,2023-02-11,32156.99,Cigna,22,Charge,32156.99,0.0
+350,Kelly Simpson,2021-02-24,2021-03-07,7284.74,Cigna,11,Charge,7284.74,0.0
+351,Thomas Williams,2020-12-09,2021-01-02,15801.69,Aetna,24,Charge,15801.69,0.0
+352,Michael Wilson,2019-08-21,2019-09-16,41030.24,Unitedhealthcare,26,Charge,41030.24,0.0
+353,Larry Johnston,2023-12-12,2024-01-05,43236.42,Cigna,24,Charge,43236.42,0.0
+354,Chad Rodgers,2019-08-10,2019-08-18,22132.68,Unitedhealthcare,8,Charge,22132.68,0.0
+355,Jason Chung,2022-12-22,2023-01-04,25297.76,Aetna,13,Charge,25297.76,0.0
+356,Dr. Jennifer Ward,2020-03-19,2020-03-28,3579.15,Blue Cross,9,Charge,3579.15,0.0
+357,Michelle Cummings,2021-06-21,2021-07-20,46615.4,Medicare,29,Charge,46615.4,0.0
+358,Sandra Pacheco,2023-10-31,2023-11-05,3466.05,Blue Cross,5,Charge,3466.05,0.0
+359,Mark Knight,2022-02-15,2022-02-16,33203.49,Unitedhealthcare,1,Charge,33203.49,0.0
+360,Jessica Sullivan,2020-05-13,2020-05-24,10785.82,Aetna,11,Charge,10785.82,0.0
+361,Cindy Mendoza,2019-10-31,2019-11-25,23450.78,Aetna,25,Charge,23450.78,0.0
+362,Tommy Gaines,2019-09-24,2019-10-05,19536.96,Aetna,11,Charge,19536.96,0.0
+363,Thomas Gonzales,2023-05-29,2023-06-08,662.61,Aetna,10,Charge,662.61,0.0
+364,Valerie Collins,2021-03-23,2021-04-04,32664.89,Medicare,12,Charge,32664.89,0.0
+365,John Bowen,2022-01-07,2022-01-26,38449.53,Medicare,19,Charge,38449.53,0.0
+366,Daniel Wheeler,2019-10-12,2019-10-28,8082.54,Cigna,16,Charge,8082.54,0.0
+367,Jennifer Jones,2021-10-15,2021-11-11,24184.49,Cigna,27,Charge,24184.49,0.0
+368,Walter Bennett,2022-05-18,2022-06-11,17157.23,Medicare,24,Charge,17157.23,0.0
+369,William Diaz,2023-06-13,2023-06-21,30040.21,Aetna,8,Charge,30040.21,0.0
+370,Emily Cummings,2022-01-06,2022-01-13,18768.43,Blue Cross,7,Charge,18768.43,0.0
+371,Valerie Klein,2021-01-20,2021-02-04,48261.26,Aetna,15,Charge,48261.26,0.0
+372,Brandon Mendez,2022-06-29,2022-07-06,38530.6,Blue Cross,7,Charge,38530.6,0.0
+373,Ashley Sullivan,2023-09-14,2023-10-09,4536.95,Unitedhealthcare,25,Charge,4536.95,0.0
+374,Andrea Rivera,2023-07-19,2023-07-22,28531.77,Unitedhealthcare,3,Charge,28531.77,0.0
+375,Patricia Allen,2024-01-22,2024-02-04,2348.44,Unitedhealthcare,13,Charge,2348.44,0.0
+376,Donna Berry,2023-08-15,2023-09-08,46402.33,Medicare,24,Charge,46402.33,0.0
+377,Catherine Fernandez,2023-07-27,2023-07-30,29047.52,Unitedhealthcare,3,Charge,29047.52,0.0
+378,Samuel Landry,2022-08-28,2022-09-19,34740.22,Aetna,22,Charge,34740.22,0.0
+379,Dillon Johnson,2023-05-05,2023-05-06,32801.72,Blue Cross,1,Charge,32801.72,0.0
+380,Mary James,2021-07-24,2021-08-04,24792.17,Medicare,11,Charge,24792.17,0.0
+381,Tammy Hall,2024-02-02,2024-02-10,1474.18,Unitedhealthcare,8,Charge,1474.18,0.0
+382,Christine Evans,2022-01-11,2022-01-29,43378.35,Medicare,18,Charge,43378.35,0.0
+383,Mark Serrano,2022-07-24,2022-07-31,26873.01,Blue Cross,7,Charge,26873.01,0.0
+384,Kathleen Roberts,2023-05-21,2023-05-28,21230.53,Cigna,7,Charge,21230.53,0.0
+385,Wendy Blanchard,2019-08-11,2019-08-18,44685.29,Medicare,7,Charge,44685.29,0.0
+386,Lisa Clark,2020-11-20,2020-11-25,24815.04,Aetna,5,Charge,24815.04,0.0
+387,Brian Small,2020-12-25,2021-01-08,36402.61,Unitedhealthcare,14,Charge,36402.61,0.0
+388,Joshua Porter,2022-10-16,2022-11-12,28946.8,Medicare,27,Charge,28946.8,0.0
+389,Shelby Sullivan,2019-12-17,2020-01-11,9646.27,Cigna,25,Charge,9646.27,0.0
+390,Michele Gonzales,2020-08-23,2020-09-18,48947.65,Cigna,26,Charge,48947.65,0.0
+391,Douglas Cervantes,2020-01-02,2020-01-27,32179.29,Medicare,25,Charge,32179.29,0.0
+392,Walter Bradley,2023-08-11,2023-09-02,8237.94,Medicare,22,Charge,8237.94,0.0
+393,Laura Smith,2021-10-21,2021-11-16,13543.55,Blue Cross,26,Charge,13543.55,0.0
+394,Daryl Noble,2022-08-20,2022-09-06,18023.21,Blue Cross,17,Charge,18023.21,0.0
+395,Eric Wells,2023-07-18,2023-08-09,32656.97,Aetna,22,Charge,32656.97,0.0
+396,Timothy Garrett,2022-05-12,2022-05-16,47811.36,Medicare,4,Charge,47811.36,0.0
+397,Jessica Ford,2021-08-08,2021-09-04,9148.56,Unitedhealthcare,27,Charge,9148.56,0.0
+398,Teresa Terry,2019-07-01,2019-07-04,49980.48,Aetna,3,Charge,49980.48,0.0
+399,Thomas Johnson,2022-06-16,2022-07-08,21182.13,Unitedhealthcare,22,Charge,21182.13,0.0
+400,Tracey Chase,2022-07-21,2022-08-11,46157.43,Medicare,21,Charge,46157.43,0.0
+401,Colleen Gibbs,2019-07-19,2019-08-01,35041.22,Unitedhealthcare,13,Charge,35041.22,0.0
+402,Tami Baker,2020-11-29,2020-12-05,23595.35,Blue Cross,6,Charge,23595.35,0.0
+403,Jeffrey Baker,2022-01-22,2022-02-05,20157.9,Blue Cross,14,Charge,20157.9,0.0
+404,Cynthia Berry,2022-12-10,2022-12-29,51199.74,Blue Cross,19,Charge,51199.74,0.0
+405,Robert Yates,2020-01-24,2020-02-23,23845.79,Blue Cross,30,Charge,23845.79,0.0
+406,William Barr,2022-12-31,2023-01-09,22176.6,Blue Cross,9,Charge,22176.6,0.0
+407,Mark Rodriguez,2023-08-22,2023-09-07,46672.8,Aetna,16,Charge,46672.8,0.0
+408,Kim Rodriguez,2021-03-09,2021-03-15,27151.44,Aetna,6,Charge,27151.44,0.0
+409,Joyce Lowery,2024-03-01,2024-03-08,24655.23,Cigna,7,Charge,24655.23,0.0
+410,Anthony Flynn,2019-05-15,2019-06-01,21619.42,Medicare,17,Charge,21619.42,0.0
+411,Michele Stone,2024-02-10,2024-02-19,30317.26,Medicare,9,Charge,30317.26,0.0
+412,Brandi Martin,2022-12-24,2023-01-05,23378.01,Aetna,12,Charge,23378.01,0.0
+413,David Hernandez,2022-09-17,2022-09-30,12624.84,Unitedhealthcare,13,Charge,12624.84,0.0
+414,Gregory Brown,2023-02-20,2023-03-04,11829.92,Blue Cross,12,Charge,11829.92,0.0
+415,Evan Miller,2022-05-18,2022-06-04,33378.64,Blue Cross,17,Charge,33378.64,0.0
+416,Megan Armstrong,2024-01-27,2024-02-05,30405.73,Cigna,9,Charge,30405.73,0.0
+417,Rebecca Ross,2021-01-01,2021-01-26,8377.4,Unitedhealthcare,25,Charge,8377.4,0.0
+418,Christopher Rivers,2023-07-09,2023-07-10,44265.86,Unitedhealthcare,1,Charge,44265.86,0.0
+419,Charles Lewis,2024-02-18,2024-02-27,36861.21,Cigna,9,Charge,36861.21,0.0
+420,Olivia Rowe,2022-03-06,2022-04-01,20379.29,Blue Cross,26,Charge,20379.29,0.0
+421,Mrs. Sheryl Wiley,2021-06-19,2021-07-18,16729.59,Cigna,29,Charge,16729.59,0.0
+422,Robert Miranda,2020-07-21,2020-07-26,6995.9,Cigna,5,Charge,6995.9,0.0
+423,Samuel Franco,2019-06-07,2019-06-12,36923.59,Blue Cross,5,Charge,36923.59,0.0
+424,Robert Martinez,2022-05-22,2022-06-20,34996.49,Medicare,29,Charge,34996.49,0.0
+425,Vickie Mclaughlin,2021-06-13,2021-07-09,49464.97,Unitedhealthcare,26,Charge,49464.97,0.0
+426,Mary Rodriguez,2019-05-26,2019-06-13,22120.6,Unitedhealthcare,18,Charge,22120.6,0.0
+427,Christopher Wilson Dds,2020-08-05,2020-08-08,22459.04,Aetna,3,Charge,22459.04,0.0
+428,Cameron Moore,2022-08-07,2022-08-30,28774.58,Cigna,23,Charge,28774.58,0.0
+429,Mary Hill,2021-07-06,2021-07-10,26081.33,Unitedhealthcare,4,Charge,26081.33,0.0
+430,Michelle Castillo,2020-01-03,2020-02-02,39878.39,Cigna,30,Charge,39878.39,0.0
+431,Daniel Davis,2022-11-16,2022-12-08,44396.73,Medicare,22,Charge,44396.73,0.0
+432,Elizabeth Hawkins,2020-09-02,2020-09-10,32893.81,Medicare,8,Charge,32893.81,0.0
+433,Stephanie Hall,2023-08-21,2023-08-30,22567.73,Aetna,9,Charge,22567.73,0.0
+434,Calvin Stokes,2022-05-14,2022-05-22,43279.73,Aetna,8,Charge,43279.73,0.0
+435,Daniel Nelson,2022-03-24,2022-04-12,28120.58,Unitedhealthcare,19,Charge,28120.58,0.0
+436,Billy Cross,2019-08-10,2019-09-04,17280.56,Aetna,25,Charge,17280.56,0.0
+437,Michael Pham,2021-11-10,2021-11-13,2134.99,Cigna,3,Charge,2134.99,0.0
+438,David White,2023-08-31,2023-09-17,34752.29,Aetna,17,Charge,34752.29,0.0
+439,William Silva,2023-11-27,2023-12-10,5854.76,Medicare,13,Charge,5854.76,0.0
+440,Penny Howell,2020-11-15,2020-11-22,13362.79,Medicare,7,Charge,13362.79,0.0
+441,Mr. Phillip Hess Phd,2020-03-08,2020-03-28,19292.54,Cigna,20,Charge,19292.54,0.0
+442,Tara Castillo,2022-12-10,2022-12-19,12250.17,Blue Cross,9,Charge,12250.17,0.0
+443,Amanda Bell,2020-04-07,2020-04-12,14305.5,Blue Cross,5,Charge,14305.5,0.0
+444,Eddie Perry,2020-03-08,2020-04-04,35534.83,Blue Cross,27,Charge,35534.83,0.0
+445,Joshua Hardy,2021-10-01,2021-10-13,45247.0,Aetna,12,Charge,45247.0,0.0
+446,Nicholas Perry,2021-05-29,2021-05-31,27954.43,Blue Cross,2,Charge,27954.43,0.0
+447,Tamara Clayton,2023-07-28,2023-08-05,46417.35,Blue Cross,8,Charge,46417.35,0.0
+448,Benjamin Hawkins,2021-06-11,2021-06-17,39741.5,Blue Cross,6,Charge,39741.5,0.0
+449,Lisa Brown,2023-05-21,2023-05-29,20827.51,Unitedhealthcare,8,Charge,20827.51,0.0
+450,Allison Ramirez,2023-02-24,2023-03-12,41586.54,Aetna,16,Charge,41586.54,0.0
+451,Elaine Peterson,2022-12-01,2022-12-05,48103.43,Medicare,4,Charge,48103.43,0.0
+452,Crystal Berry,2024-02-21,2024-03-19,38907.68,Unitedhealthcare,27,Charge,38907.68,0.0
+453,Robert Morris,2021-10-29,2021-11-22,50489.2,Blue Cross,24,Charge,50489.2,0.0
+454,Sharon Walters,2022-04-03,2022-04-05,44049.0,Unitedhealthcare,2,Charge,44049.0,0.0
+455,Gregory Gonzalez,2019-12-02,2019-12-11,18088.96,Blue Cross,9,Charge,18088.96,0.0
+456,Joel Richards,2022-03-16,2022-03-22,47628.63,Blue Cross,6,Charge,47628.63,0.0
+457,George Campbell,2021-06-18,2021-06-21,43588.85,Cigna,3,Charge,43588.85,0.0
+458,William Smith,2019-07-05,2019-07-09,19479.55,Aetna,4,Charge,19479.55,0.0
+459,Sharon Edwards,2020-05-26,2020-05-31,4005.69,Cigna,5,Charge,4005.69,0.0
+460,Jessica Richard,2020-11-25,2020-12-17,32405.47,Cigna,22,Charge,32405.47,0.0
+461,Holly Conrad,2023-11-13,2023-12-12,25195.84,Medicare,29,Charge,25195.84,0.0
+462,Jacqueline Hamilton,2020-10-26,2020-11-15,35818.9,Aetna,20,Charge,35818.9,0.0
+463,Todd Henderson,2020-06-09,2020-06-13,28513.18,Blue Cross,4,Charge,28513.18,0.0
+464,Courtney Luna,2022-08-15,2022-08-30,33307.71,Aetna,15,Charge,33307.71,0.0
+465,April Lopez,2020-07-15,2020-07-24,44218.04,Medicare,9,Charge,44218.04,0.0
+466,Connor Gonzalez,2022-03-20,2022-04-08,5655.41,Aetna,19,Charge,5655.41,0.0
+467,Kenneth Crawford Dds,2022-06-08,2022-06-16,42230.59,Unitedhealthcare,8,Charge,42230.59,0.0
+468,Erica Jones,2023-02-20,2023-03-05,47484.27,Cigna,13,Charge,47484.27,0.0
+469,Carmen Campbell,2022-07-13,2022-07-17,40495.81,Medicare,4,Charge,40495.81,0.0
+470,Katie Williams,2023-03-02,2023-03-24,20109.59,Aetna,22,Charge,20109.59,0.0
+471,Ariana Clark,2024-01-16,2024-02-03,24217.32,Cigna,18,Charge,24217.32,0.0
+472,Melissa Cruz,2024-04-30,2024-05-17,9043.85,Aetna,17,Charge,9043.85,0.0
+473,Thomas Zuniga,2021-04-04,2021-04-16,3722.79,Unitedhealthcare,12,Charge,3722.79,0.0
+474,Amy Maldonado,2019-10-25,2019-10-27,38441.51,Aetna,2,Charge,38441.51,0.0
+475,Jose Collins,2022-06-08,2022-06-25,12688.85,Aetna,17,Charge,12688.85,0.0
+476,Sherry Schultz,2020-03-13,2020-03-28,47873.97,Cigna,15,Charge,47873.97,0.0
+477,Matthew Adams,2024-04-30,2024-05-17,23390.36,Medicare,17,Charge,23390.36,0.0
+478,Grace Salazar,2024-03-28,2024-04-26,30735.48,Blue Cross,29,Charge,30735.48,0.0
+479,Dana Carey,2020-03-09,2020-03-30,35810.1,Unitedhealthcare,21,Charge,35810.1,0.0
+480,Nicole Allen,2019-08-25,2019-09-08,32015.0,Medicare,14,Charge,32015.0,0.0
+481,Amy Wheeler,2024-02-27,2024-03-07,644.37,Cigna,9,Charge,644.37,0.0
+482,Nathan Scott,2019-08-19,2019-09-11,9492.23,Blue Cross,23,Charge,9492.23,0.0
+483,Charles Gardner,2023-06-10,2023-06-13,41655.82,Blue Cross,3,Charge,41655.82,0.0
+484,Michelle Allen,2021-07-20,2021-08-09,4653.83,Medicare,20,Charge,4653.83,0.0
+485,Heather Randolph,2022-06-01,2022-06-07,46387.62,Aetna,6,Charge,46387.62,0.0
+486,Julia Perry,2020-09-30,2020-10-03,35726.73,Medicare,3,Charge,35726.73,0.0
+487,Eddie Woods,2021-03-26,2021-03-29,38842.28,Medicare,3,Charge,38842.28,0.0
+488,Dana Stephens,2022-01-15,2022-01-25,22249.96,Unitedhealthcare,10,Charge,22249.96,0.0
+489,Julie Rodriguez,2022-10-30,2022-11-10,28459.11,Unitedhealthcare,11,Charge,28459.11,0.0
+490,Victoria Olson,2024-01-31,2024-02-15,29245.59,Blue Cross,15,Charge,29245.59,0.0
+491,David Munoz,2022-12-20,2023-01-09,25773.33,Medicare,20,Charge,25773.33,0.0
+492,Angela Foster,2020-07-24,2020-08-04,22421.25,Unitedhealthcare,11,Charge,22421.25,0.0
+493,Joy Schroeder,2020-08-16,2020-08-20,16385.47,Aetna,4,Charge,16385.47,0.0
+494,Anna Merritt,2020-11-06,2020-11-18,2671.24,Blue Cross,12,Charge,2671.24,0.0
+495,Karen Zamora,2024-03-14,2024-04-04,40494.09,Cigna,21,Charge,40494.09,0.0
+496,James Garcia,2023-12-30,2024-01-11,22056.68,Medicare,12,Charge,22056.68,0.0
+497,Sara Bailey,2020-08-10,2020-08-27,9638.9,Cigna,17,Charge,9638.9,0.0
+498,Aaron Wright,2021-07-06,2021-07-24,47660.95,Aetna,18,Charge,47660.95,0.0
+499,Lance Williams,2019-09-27,2019-10-05,2765.83,Medicare,8,Charge,2765.83,0.0
+500,Steven Hall,2024-02-26,2024-02-28,4088.45,Cigna,2,Charge,4088.45,0.0
+501,Jason Johnson,2020-11-05,2020-11-30,34468.36,Blue Cross,25,Charge,34468.36,0.0
+502,Ashley Garcia,2022-08-20,2022-09-01,26795.69,Blue Cross,12,Charge,26795.69,0.0
+503,Lance Reid,2022-11-11,2022-12-06,23370.75,Blue Cross,25,Charge,23370.75,0.0
+504,Michael Price,2019-05-24,2019-06-02,34688.85,Aetna,9,Charge,34688.85,0.0
+505,Jeremy Lozano,2023-12-01,2023-12-12,28882.9,Medicare,11,Charge,28882.9,0.0
+506,Christy Nielsen,2020-04-22,2020-05-15,31914.05,Unitedhealthcare,23,Charge,31914.05,0.0
+507,Heather Davis,2023-06-07,2023-06-19,19391.54,Medicare,12,Charge,19391.54,0.0
+508,Mrs. Lori Perez,2024-04-05,2024-04-09,5954.73,Cigna,4,Charge,5954.73,0.0
+509,Beth Padilla,2022-08-03,2022-08-15,10783.81,Blue Cross,12,Charge,10783.81,0.0
+510,Angelica Navarro,2020-03-29,2020-04-02,44706.98,Unitedhealthcare,4,Charge,44706.98,0.0
+511,Samuel Yang,2019-12-31,2020-01-20,50173.25,Medicare,20,Charge,50173.25,0.0
+512,Melissa Martin,2019-05-30,2019-06-16,15263.69,Unitedhealthcare,17,Charge,15263.69,0.0
+513,Sandra Boyer,2022-11-05,2022-11-17,2120.44,Cigna,12,Charge,2120.44,0.0
+514,Neil Flores,2024-01-03,2024-01-20,31758.54,Cigna,17,Charge,31758.54,0.0
+515,Diane Nixon,2019-12-17,2020-01-11,43673.73,Unitedhealthcare,25,Charge,43673.73,0.0
+516,Brianna Lam,2019-12-30,2020-01-18,34517.82,Cigna,19,Charge,34517.82,0.0
+517,Janice Berger,2022-10-13,2022-10-27,32827.62,Medicare,14,Charge,32827.62,0.0
+518,Amy Howard,2020-01-24,2020-02-08,22334.07,Cigna,15,Charge,22334.07,0.0
+519,Jay Werner,2022-08-31,2022-09-09,6971.63,Blue Cross,9,Charge,6971.63,0.0
+520,Jason Williams,2019-08-14,2019-09-11,43577.68,Blue Cross,28,Charge,43577.68,0.0
+521,Sarah Hernandez,2022-01-19,2022-01-23,27755.63,Aetna,4,Charge,27755.63,0.0
+522,Donald Johnson,2024-05-01,2024-05-30,20257.98,Blue Cross,29,Charge,20257.98,0.0
+523,Carla Neal,2021-05-08,2021-05-23,47234.09,Blue Cross,15,Charge,47234.09,0.0
+524,Jocelyn Melendez,2019-12-28,2019-12-29,30015.39,Cigna,1,Charge,30015.39,0.0
+525,Jacqueline Hall,2023-08-12,2023-08-30,6788.42,Aetna,18,Charge,6788.42,0.0
+526,Linda Romero,2024-02-24,2024-03-04,39493.67,Medicare,9,Charge,39493.67,0.0
+527,Jessica Norton,2019-09-05,2019-09-22,23269.84,Medicare,17,Charge,23269.84,0.0
+528,Scott Tate,2024-01-13,2024-02-03,26028.64,Unitedhealthcare,21,Charge,26028.64,0.0
+529,Mitchell Stone,2023-03-08,2023-03-09,10381.48,Cigna,1,Charge,10381.48,0.0
+530,Bradley Cox,2023-07-24,2023-08-16,41989.2,Medicare,23,Charge,41989.2,0.0
+531,Noah Lowe,2023-09-06,2023-09-24,2091.77,Blue Cross,18,Charge,2091.77,0.0
+532,Keith Rodriguez,2023-08-13,2023-08-18,10614.89,Cigna,5,Charge,10614.89,0.0
+533,Christine Martinez,2024-04-05,2024-04-16,43022.49,Unitedhealthcare,11,Charge,43022.49,0.0
+534,David Levine,2023-03-30,2023-04-06,40998.76,Unitedhealthcare,7,Charge,40998.76,0.0
+535,Shawn Watson,2024-03-03,2024-03-21,3754.01,Unitedhealthcare,18,Charge,3754.01,0.0
+536,Robyn Goodman,2021-05-16,2021-05-21,37012.87,Blue Cross,5,Charge,37012.87,0.0
+537,Olivia Johnson,2020-03-08,2020-03-13,38142.4,Unitedhealthcare,5,Charge,38142.4,0.0
+538,Travis Garrett,2023-03-22,2023-03-23,29578.21,Cigna,1,Charge,29578.21,0.0
+539,Ryan Vega,2020-10-08,2020-10-29,41793.48,Medicare,21,Charge,41793.48,0.0
+540,Kimberly Smith,2022-02-08,2022-03-09,25823.1,Medicare,29,Charge,25823.1,0.0
+541,Christopher Oliver,2023-10-15,2023-11-09,5104.71,Medicare,25,Charge,5104.71,0.0
+542,Martha Morris,2022-11-03,2022-11-13,38654.74,Medicare,10,Charge,38654.74,0.0
+543,Melissa Hood,2023-01-18,2023-01-29,18728.76,Blue Cross,11,Charge,18728.76,0.0
+544,Dustin Cox,2019-09-26,2019-10-02,21398.34,Aetna,6,Charge,21398.34,0.0
+545,Jennifer Roberts,2022-03-31,2022-04-04,37424.91,Medicare,4,Charge,37424.91,0.0
+546,Kyle Morris,2022-12-19,2023-01-02,9995.72,Blue Cross,14,Charge,9995.72,0.0
+547,Kayla Frederick,2024-01-27,2024-02-26,36973.34,Unitedhealthcare,30,Charge,36973.34,0.0
+548,James Barron,2019-06-24,2019-07-03,41216.62,Aetna,9,Charge,41216.62,0.0
+549,Larry Watts,2023-02-07,2023-02-19,38466.65,Cigna,12,Charge,38466.65,0.0
+550,Albert Hensley Md,2022-11-20,2022-12-02,50066.07,Medicare,12,Charge,50066.07,0.0
+551,Amanda Duran,2020-02-08,2020-02-28,43622.67,Unitedhealthcare,20,Charge,43622.67,0.0
+552,Joseph Mason,2024-03-12,2024-03-26,14779.84,Medicare,14,Charge,14779.84,0.0
+553,Kenneth Torres,2022-02-22,2022-03-04,39205.29,Medicare,10,Charge,39205.29,0.0
+554,Alison Patterson,2021-08-20,2021-09-18,28273.01,Cigna,29,Charge,28273.01,0.0
+555,Bryan Smith,2024-03-15,2024-03-24,8031.51,Blue Cross,9,Charge,8031.51,0.0
+556,Jermaine Stephens,2020-02-15,2020-03-10,8927.67,Aetna,24,Charge,8927.67,0.0
+557,James Oconnell,2020-03-30,2020-04-29,18079.07,Unitedhealthcare,30,Charge,18079.07,0.0
+558,Jill Jordan,2022-11-21,2022-12-19,21977.82,Aetna,28,Charge,21977.82,0.0
+559,Sarah Martinez,2022-04-19,2022-04-30,12781.96,Medicare,11,Charge,12781.96,0.0
+560,Dr. Vanessa Taylor Md,2022-03-10,2022-03-18,38445.86,Cigna,8,Charge,38445.86,0.0
+561,Sarah Alvarez,2020-01-28,2020-02-03,34977.28,Medicare,6,Charge,34977.28,0.0
+562,Angela Moore,2022-11-21,2022-11-30,41900.6,Aetna,9,Charge,41900.6,0.0
+563,David Garcia,2024-04-17,2024-05-16,21091.2,Cigna,29,Charge,21091.2,0.0
+564,David Guerra,2021-01-05,2021-01-23,43210.06,Cigna,18,Charge,43210.06,0.0
+565,Valerie Taylor,2023-07-13,2023-08-08,44444.84,Blue Cross,26,Charge,44444.84,0.0
+566,Cristina Le,2023-08-17,2023-08-19,38686.99,Cigna,2,Charge,38686.99,0.0
+567,Robert Long,2022-05-24,2022-06-23,17826.61,Unitedhealthcare,30,Charge,17826.61,0.0
+568,Jesus Walker,2022-06-02,2022-06-30,22930.79,Cigna,28,Charge,22930.79,0.0
+569,Kenneth Sanchez,2019-06-12,2019-07-04,47313.71,Blue Cross,22,Charge,47313.71,0.0
+570,Stephanie Contreras,2020-07-19,2020-08-11,11002.0,Aetna,23,Charge,11002.0,0.0
+571,Jonathan Green,2024-05-02,2024-05-13,1518.44,Aetna,11,Charge,1518.44,0.0
+572,Tara Collins,2023-04-03,2023-04-07,32243.22,Aetna,4,Charge,32243.22,0.0
+573,Kenneth Mejia,2023-09-24,2023-09-28,9293.88,Blue Cross,4,Charge,9293.88,0.0
+574,David Larson,2024-04-01,2024-04-15,21484.45,Aetna,14,Charge,21484.45,0.0
+575,Eddie Long,2020-07-12,2020-08-10,5689.6,Aetna,29,Charge,5689.6,0.0
+576,Antonio Ayala,2021-08-03,2021-08-20,9899.85,Cigna,17,Charge,9899.85,0.0
+577,Mary Nguyen,2021-03-04,2021-03-10,26105.49,Cigna,6,Charge,26105.49,0.0
+578,Natalie Peterson,2024-01-04,2024-01-30,5136.3,Blue Cross,26,Charge,5136.3,0.0
+579,Michael Sutton,2020-06-07,2020-07-01,26570.72,Medicare,24,Charge,26570.72,0.0
+580,Ray Taylor,2022-12-29,2023-01-22,10892.65,Aetna,24,Charge,10892.65,0.0
+581,Jill Townsend,2023-04-21,2023-04-30,8524.5,Blue Cross,9,Charge,8524.5,0.0
+582,Amy Johnson,2019-11-09,2019-12-09,45773.95,Cigna,30,Charge,45773.95,0.0
+583,Barry Reynolds,2024-02-26,2024-03-16,46866.74,Medicare,19,Charge,46866.74,0.0
+584,Kaitlyn Mcknight,2021-02-13,2021-03-04,27214.39,Medicare,19,Charge,27214.39,0.0
+585,Tanner Raymond,2022-10-05,2022-10-16,45074.49,Medicare,11,Charge,45074.49,0.0
+586,John Travis,2019-11-17,2019-12-07,40929.59,Blue Cross,20,Charge,40929.59,0.0
+587,Cassandra Vasquez,2023-07-10,2023-07-29,1371.18,Medicare,19,Charge,1371.18,0.0
+588,Keith Hunt,2022-07-21,2022-07-30,31003.89,Cigna,9,Charge,31003.89,0.0
+589,Mark Coleman,2022-10-31,2022-11-17,26996.21,Blue Cross,17,Charge,26996.21,0.0
+590,Sarah Frazier,2020-02-18,2020-03-14,25197.8,Blue Cross,25,Charge,25197.8,0.0
+591,Christine Walker,2024-03-09,2024-03-25,44447.64,Unitedhealthcare,16,Charge,44447.64,0.0
+592,Evan Logan,2023-10-01,2023-10-16,19748.38,Cigna,15,Charge,19748.38,0.0
+593,Victoria Jackson,2023-09-26,2023-10-23,38244.86,Aetna,27,Charge,38244.86,0.0
+594,Benjamin Herrera,2019-07-12,2019-07-31,22022.02,Blue Cross,19,Charge,22022.02,0.0
+595,Michael Holmes,2019-05-28,2019-06-16,18672.77,Cigna,19,Charge,18672.77,0.0
+596,Stacey Clark,2022-10-19,2022-10-31,40928.1,Cigna,12,Charge,40928.1,0.0
+597,Marc Miller,2020-04-10,2020-04-11,12499.37,Blue Cross,1,Charge,12499.37,0.0
+598,Angela Thompson,2020-01-15,2020-01-26,8843.25,Aetna,11,Charge,8843.25,0.0
+599,Melissa Wilson,2021-09-05,2021-09-14,47263.32,Medicare,9,Charge,47263.32,0.0
+600,Julie Richardson,2023-01-30,2023-02-21,21705.28,Blue Cross,22,Charge,21705.28,0.0
+601,Jennifer Griffin,2023-02-08,2023-02-26,27779.5,Unitedhealthcare,18,Charge,27779.5,0.0
+602,James Wilkinson,2021-01-22,2021-02-17,21208.02,Medicare,26,Charge,21208.02,0.0
+603,Sandra Oneal,2020-02-07,2020-02-09,44455.98,Cigna,2,Charge,44455.98,0.0
+604,Erica Malone,2023-05-02,2023-05-29,34994.3,Blue Cross,27,Charge,34994.3,0.0
+605,Laura Strickland,2022-03-08,2022-03-23,47716.94,Unitedhealthcare,15,Charge,47716.94,0.0
+606,Jennifer Collins,2023-10-28,2023-11-17,5005.78,Blue Cross,20,Charge,5005.78,0.0
+607,Yvette Barnett,2021-02-04,2021-02-09,33117.97,Unitedhealthcare,5,Charge,33117.97,0.0
+608,Anthony Lopez,2022-05-05,2022-05-06,27715.29,Aetna,1,Charge,27715.29,0.0
+609,Alexis Mcdowell,2023-08-31,2023-09-26,13810.84,Blue Cross,26,Charge,13810.84,0.0
+610,Steven Guzman,2021-02-21,2021-03-13,13106.72,Unitedhealthcare,20,Charge,13106.72,0.0
+611,Anthony Carrillo,2021-05-25,2021-06-23,26435.26,Blue Cross,29,Charge,26435.26,0.0
+612,Ashley Haney,2019-09-30,2019-10-09,9161.43,Unitedhealthcare,9,Charge,9161.43,0.0
+613,Brenda Guerrero,2020-04-21,2020-04-22,28210.99,Unitedhealthcare,1,Charge,28210.99,0.0
+614,Justin Rhodes,2022-06-23,2022-07-08,27292.28,Unitedhealthcare,15,Charge,27292.28,0.0
+615,Katrina Blankenship,2021-11-13,2021-11-21,35101.36,Aetna,8,Charge,35101.36,0.0
+616,Johnny Carlson,2024-03-14,2024-04-11,8690.27,Aetna,28,Charge,8690.27,0.0
+617,Kelly Brown,2020-09-16,2020-09-27,17625.27,Unitedhealthcare,11,Charge,17625.27,0.0
+618,Nancy Lopez,2023-10-22,2023-11-13,7161.52,Aetna,22,Charge,7161.52,0.0
+619,Steven Rodriguez,2019-10-25,2019-10-26,29614.06,Blue Cross,1,Charge,29614.06,0.0
+620,Jennifer Knight,2019-05-10,2019-05-11,45466.56,Blue Cross,1,Charge,45466.56,0.0
+621,Sherry James,2021-09-20,2021-10-11,30108.94,Blue Cross,21,Charge,30108.94,0.0
+622,Joel Morgan,2022-03-19,2022-04-06,263.3,Medicare,18,Charge,263.3,0.0
+623,Janice Roy,2023-07-12,2023-07-28,37910.88,Medicare,16,Charge,37910.88,0.0
+624,Dennis Clark,2021-05-19,2021-06-05,48811.13,Medicare,17,Charge,48811.13,0.0
+625,Vanessa Le,2022-12-16,2022-12-26,31287.04,Blue Cross,10,Charge,31287.04,0.0
+626,Sandra Daniels,2019-06-17,2019-07-10,34217.65,Cigna,23,Charge,34217.65,0.0
+627,Katrina Miller,2021-01-13,2021-01-20,27968.37,Blue Cross,7,Charge,27968.37,0.0
+628,Tonya Oneal,2023-04-25,2023-05-22,9540.68,Aetna,27,Charge,9540.68,0.0
+629,Brenda Roberson,2019-11-24,2019-12-18,40130.26,Medicare,24,Charge,40130.26,0.0
+630,Emma Cortez,2022-09-07,2022-10-04,30107.94,Blue Cross,27,Charge,30107.94,0.0
+631,Samantha Wheeler,2021-06-03,2021-07-03,3464.4,Cigna,30,Charge,3464.4,0.0
+632,Stacey Rodriguez,2024-03-02,2024-03-19,9434.76,Aetna,17,Charge,9434.76,0.0
+633,Thomas Osborn,2021-03-27,2021-04-02,9177.02,Unitedhealthcare,6,Charge,9177.02,0.0
+634,Kevin Rose,2021-04-12,2021-04-22,36198.32,Medicare,10,Charge,36198.32,0.0
+635,Andrea Collins,2021-05-09,2021-06-06,15433.39,Cigna,28,Charge,15433.39,0.0
+636,Heather Parsons,2021-04-02,2021-04-07,6829.55,Unitedhealthcare,5,Charge,6829.55,0.0
+637,Donald Mcintyre,2021-01-19,2021-02-17,48820.48,Cigna,29,Charge,48820.48,0.0
+638,David Martinez,2020-12-29,2021-01-17,47560.09,Aetna,19,Charge,47560.09,0.0
+639,Kevin Brown,2021-05-14,2021-05-19,42141.56,Aetna,5,Charge,42141.56,0.0
+640,Ashlee Daniel Md,2020-11-17,2020-12-06,46067.27,Cigna,19,Charge,46067.27,0.0
+641,Samantha Smith,2022-04-11,2022-05-05,22442.44,Medicare,24,Charge,22442.44,0.0
+642,Diane Morrison,2022-12-23,2023-01-10,32679.28,Unitedhealthcare,18,Charge,32679.28,0.0
+643,Victor Benjamin,2022-07-02,2022-07-06,9432.99,Aetna,4,Charge,9432.99,0.0
+644,Denise Thomas,2020-09-12,2020-09-19,23392.21,Blue Cross,7,Charge,23392.21,0.0
+645,Jordan Clark,2022-08-31,2022-09-12,40703.58,Unitedhealthcare,12,Charge,40703.58,0.0
+646,Makayla Archer,2020-11-28,2020-12-06,38630.96,Cigna,8,Charge,38630.96,0.0
+647,Thomas Sampson,2021-08-26,2021-09-21,27094.32,Blue Cross,26,Charge,27094.32,0.0
+648,Christopher Mason,2021-04-07,2021-04-20,19336.59,Aetna,13,Charge,19336.59,0.0
+649,Fernando Perez,2024-02-04,2024-02-22,23079.89,Blue Cross,18,Charge,23079.89,0.0
+650,Brent Mclean,2019-12-28,2020-01-08,33146.92,Cigna,11,Charge,33146.92,0.0
+651,Craig Mullins,2020-07-21,2020-07-29,1631.55,Aetna,8,Charge,1631.55,0.0
+652,Michael Hernandez,2022-03-25,2022-04-15,8052.83,Cigna,21,Charge,8052.83,0.0
+653,Dustin Perry,2020-12-12,2021-01-04,40396.59,Medicare,23,Charge,40396.59,0.0
+654,Kevin Wilson,2022-05-18,2022-06-08,42769.33,Aetna,21,Charge,42769.33,0.0
+655,Mckenzie Perry,2020-09-24,2020-10-19,13556.96,Blue Cross,25,Charge,13556.96,0.0
+656,John Castro,2019-07-29,2019-08-19,9938.82,Aetna,21,Charge,9938.82,0.0
+657,Ashley Zimmerman,2022-12-31,2023-01-28,14120.18,Cigna,28,Charge,14120.18,0.0
+658,Michelle Brown,2023-04-06,2023-05-02,29993.49,Blue Cross,26,Charge,29993.49,0.0
+659,Steven Turner,2023-11-23,2023-12-17,9270.67,Blue Cross,24,Charge,9270.67,0.0
+660,Cheryl Clark,2023-02-12,2023-02-25,37874.62,Blue Cross,13,Charge,37874.62,0.0
+661,Alyssa Harper,2022-07-26,2022-07-28,40606.79,Aetna,2,Charge,40606.79,0.0
+662,Carmen Greene,2020-10-08,2020-10-27,17933.84,Blue Cross,19,Charge,17933.84,0.0
+663,Doris Miller,2022-12-16,2022-12-26,48574.84,Medicare,10,Charge,48574.84,0.0
+664,Karen Dixon,2019-10-11,2019-10-15,34220.97,Blue Cross,4,Charge,34220.97,0.0
+665,Robert Dawson,2023-02-06,2023-02-27,40234.98,Unitedhealthcare,21,Charge,40234.98,0.0
+666,Jamie Chandler,2020-02-09,2020-02-16,13445.56,Medicare,7,Charge,13445.56,0.0
+667,Sheila Jordan,2020-10-12,2020-11-03,7556.51,Medicare,22,Charge,7556.51,0.0
+668,Matthew Rodriguez,2019-06-13,2019-07-05,30150.04,Blue Cross,22,Charge,30150.04,0.0
+669,Dustin Gutierrez,2019-11-27,2019-12-05,42476.53,Blue Cross,8,Charge,42476.53,0.0
+670,Garrett Maxwell,2022-10-11,2022-10-28,34403.72,Aetna,17,Charge,34403.72,0.0
+671,Brad Brown,2019-08-10,2019-08-18,21189.44,Blue Cross,8,Charge,21189.44,0.0
+672,Alison Rose,2020-06-22,2020-06-28,20225.62,Aetna,6,Charge,20225.62,0.0
+673,Catherine Peterson,2022-06-24,2022-07-07,41829.49,Unitedhealthcare,13,Charge,41829.49,0.0
+674,Kathleen Chen,2019-08-31,2019-09-17,12780.26,Cigna,17,Charge,12780.26,0.0
+675,Christopher Keller,2019-07-10,2019-07-31,50496.83,Cigna,21,Charge,50496.83,0.0
+676,Latoya Jensen,2022-01-02,2022-01-10,14522.55,Cigna,8,Charge,14522.55,0.0
+677,Erin Blair,2022-04-07,2022-04-16,33999.27,Unitedhealthcare,9,Charge,33999.27,0.0
+678,Stacy Gilbert,2023-07-22,2023-08-07,33006.16,Blue Cross,16,Charge,33006.16,0.0
+679,Brian Miller,2022-05-11,2022-05-26,3953.43,Medicare,15,Charge,3953.43,0.0
+680,Jennifer Glass,2023-05-14,2023-05-31,41577.52,Blue Cross,17,Charge,41577.52,0.0
+681,Beth Martin,2021-03-22,2021-04-18,26084.51,Unitedhealthcare,27,Charge,26084.51,0.0
+682,Alejandro Lopez,2019-09-12,2019-10-10,36980.88,Cigna,28,Charge,36980.88,0.0
+683,Mrs. Hannah White,2021-03-28,2021-04-11,21854.13,Aetna,14,Charge,21854.13,0.0
+684,Denise Johnson,2023-06-12,2023-06-13,9837.44,Blue Cross,1,Charge,9837.44,0.0
+685,Debra Perry,2022-04-06,2022-05-03,5809.53,Cigna,27,Charge,5809.53,0.0
+686,Andrea Miller,2024-05-03,2024-05-25,15571.17,Cigna,22,Charge,15571.17,0.0
+687,Samantha Murphy,2021-10-11,2021-10-15,31585.61,Blue Cross,4,Charge,31585.61,0.0
+688,Kristen Johnson,2020-04-01,2020-04-14,50017.37,Aetna,13,Charge,50017.37,0.0
+689,Robert Hall Phd,2021-08-06,2021-08-24,27711.78,Blue Cross,18,Charge,27711.78,0.0
+690,Alexandra Zimmerman,2019-05-20,2019-05-21,24657.34,Cigna,1,Charge,24657.34,0.0
+691,Michelle Johnson,2021-09-30,2021-10-21,32312.02,Aetna,21,Charge,32312.02,0.0
+692,Nicholas Manning,2021-08-02,2021-08-10,40929.69,Medicare,8,Charge,40929.69,0.0
+693,Shirley Smith,2019-09-12,2019-10-05,35913.87,Aetna,23,Charge,35913.87,0.0
+694,Robert Adams,2022-06-30,2022-07-22,44396.42,Medicare,22,Charge,44396.42,0.0
+695,Lauren Hill,2023-08-08,2023-08-09,32607.3,Cigna,1,Charge,32607.3,0.0
+696,Scott Vazquez,2023-04-12,2023-05-03,-135.99,Medicare,21,Credit / Adjustment,0.0,135.99
+697,Sarah Bryant,2022-12-06,2022-12-08,48558.88,Cigna,2,Charge,48558.88,0.0
+698,Anthony Holmes,2022-05-12,2022-06-11,45905.66,Aetna,30,Charge,45905.66,0.0
+699,Shelby Dickerson Dvm,2021-01-29,2021-02-10,33875.66,Blue Cross,12,Charge,33875.66,0.0
+700,Catherine Joseph,2019-06-04,2019-06-11,39261.38,Cigna,7,Charge,39261.38,0.0
+701,Charles Reed,2019-06-26,2019-07-16,42862.28,Cigna,20,Charge,42862.28,0.0
+702,Brenda Miller,2019-09-11,2019-09-12,38354.78,Blue Cross,1,Charge,38354.78,0.0
+703,Thomas Blankenship,2023-01-14,2023-01-25,24503.27,Blue Cross,11,Charge,24503.27,0.0
+704,Christian Meyer,2021-04-06,2021-04-19,25665.34,Cigna,13,Charge,25665.34,0.0
+705,Paul Myers,2021-09-07,2021-10-01,30134.5,Cigna,24,Charge,30134.5,0.0
+706,Wesley Levy,2020-11-14,2020-11-21,2530.24,Unitedhealthcare,7,Charge,2530.24,0.0
+707,Dylan Acosta,2024-02-16,2024-02-21,33025.4,Aetna,5,Charge,33025.4,0.0
+708,Cory Santos,2023-02-22,2023-03-24,1038.34,Blue Cross,30,Charge,1038.34,0.0
+709,Dwayne Lowe,2024-02-12,2024-03-04,7249.42,Aetna,21,Charge,7249.42,0.0
+710,Katie Turner,2019-05-22,2019-06-10,21761.03,Aetna,19,Charge,21761.03,0.0
+711,Ashley Williams,2023-03-18,2023-04-03,48297.09,Cigna,16,Charge,48297.09,0.0
+712,Jillian Stewart,2024-01-16,2024-01-28,40104.84,Unitedhealthcare,12,Charge,40104.84,0.0
+713,Dean Lambert,2023-08-11,2023-09-01,45076.44,Unitedhealthcare,21,Charge,45076.44,0.0
+714,Megan Mathews,2023-01-30,2023-02-16,29618.89,Unitedhealthcare,17,Charge,29618.89,0.0
+715,Nicole Novak,2020-06-17,2020-07-13,33365.22,Blue Cross,26,Charge,33365.22,0.0
+716,Kelly Davidson,2020-03-05,2020-03-21,3626.06,Blue Cross,16,Charge,3626.06,0.0
+717,Briana Williams,2020-09-23,2020-10-08,6737.38,Blue Cross,15,Charge,6737.38,0.0
+718,Nicole Ruiz,2024-04-29,2024-05-21,41733.73,Blue Cross,22,Charge,41733.73,0.0
+719,Michael Bowman,2023-05-31,2023-06-21,48577.09,Medicare,21,Charge,48577.09,0.0
+720,Tina Griffin,2023-06-07,2023-06-14,44117.42,Cigna,7,Charge,44117.42,0.0
+721,Thomas Perez,2019-08-03,2019-08-18,32329.44,Blue Cross,15,Charge,32329.44,0.0
+722,Alisha Cantrell,2023-01-11,2023-02-03,44470.46,Cigna,23,Charge,44470.46,0.0
+723,Edgar Bailey,2022-06-19,2022-06-29,22281.77,Blue Cross,10,Charge,22281.77,0.0
+724,Nicolas Ramirez,2019-11-16,2019-11-26,33442.02,Medicare,10,Charge,33442.02,0.0
+725,Jeffrey Brown,2019-10-24,2019-11-14,30363.64,Unitedhealthcare,21,Charge,30363.64,0.0
+726,Scott Walsh,2023-09-14,2023-10-09,14194.19,Aetna,25,Charge,14194.19,0.0
+727,Sean Stewart,2022-12-23,2023-01-01,37188.61,Medicare,9,Charge,37188.61,0.0
+728,Kenneth Hart,2020-01-05,2020-01-14,6571.05,Cigna,9,Charge,6571.05,0.0
+729,Yvette Mann,2021-10-24,2021-10-29,23109.87,Unitedhealthcare,5,Charge,23109.87,0.0
+730,Dr. Michael Erickson,2021-10-10,2021-10-22,5430.03,Aetna,12,Charge,5430.03,0.0
+731,Kristina Barton,2019-10-09,2019-10-23,12825.91,Medicare,14,Charge,12825.91,0.0
+732,John Lopez,2023-02-12,2023-02-15,44089.55,Medicare,3,Charge,44089.55,0.0
+733,Megan Jones,2024-03-12,2024-04-08,4814.92,Aetna,27,Charge,4814.92,0.0
+734,Dominique Bennett,2020-09-06,2020-09-18,9729.33,Blue Cross,12,Charge,9729.33,0.0
+735,Christopher Barton,2024-01-29,2024-02-24,29356.89,Medicare,26,Charge,29356.89,0.0
+736,Jesse Ford,2021-04-02,2021-04-13,3244.19,Blue Cross,11,Charge,3244.19,0.0
+737,Anna Coleman,2022-07-12,2022-08-06,47750.02,Blue Cross,25,Charge,47750.02,0.0
+738,Zachary Mccarty,2022-03-03,2022-03-16,14023.1,Unitedhealthcare,13,Charge,14023.1,0.0
+739,Wendy Pennington,2021-04-05,2021-04-07,14735.41,Medicare,2,Charge,14735.41,0.0
+740,Ellen Casey,2023-07-13,2023-08-10,3960.75,Aetna,28,Charge,3960.75,0.0
+741,William Gonzales,2021-08-22,2021-09-11,4520.48,Cigna,20,Charge,4520.48,0.0
+742,Angelica Hall,2022-09-14,2022-09-30,47279.47,Medicare,16,Charge,47279.47,0.0
+743,Kaitlyn Cruz,2022-07-24,2022-08-08,34840.94,Cigna,15,Charge,34840.94,0.0
+744,Paula Flores,2020-02-02,2020-02-12,7693.31,Blue Cross,10,Charge,7693.31,0.0
+745,Michael Mccoy,2021-11-12,2021-12-05,21810.83,Medicare,23,Charge,21810.83,0.0
+746,Anthony Smith,2022-02-04,2022-02-05,33289.82,Aetna,1,Charge,33289.82,0.0
+747,David Matthews,2020-11-25,2020-12-14,9629.72,Blue Cross,19,Charge,9629.72,0.0
+748,Laura Murphy,2020-01-20,2020-01-31,23337.39,Medicare,11,Charge,23337.39,0.0
+749,Courtney Peters,2021-07-31,2021-08-11,28834.07,Aetna,11,Charge,28834.07,0.0
+750,Meghan Adams,2019-05-15,2019-06-14,18832.77,Medicare,30,Charge,18832.77,0.0
+751,Mitchell Ortega,2023-12-12,2023-12-16,34215.37,Aetna,4,Charge,34215.37,0.0
+752,Rebecca West,2021-01-15,2021-02-01,33587.37,Medicare,17,Charge,33587.37,0.0
+753,Christopher Leonard,2022-10-20,2022-10-27,49693.37,Aetna,7,Charge,49693.37,0.0
+754,Todd Neal,2023-04-12,2023-04-21,3594.22,Aetna,9,Charge,3594.22,0.0
+755,Timothy Garcia,2021-03-26,2021-04-06,8603.23,Unitedhealthcare,11,Charge,8603.23,0.0
+756,Vanessa Fields,2023-09-08,2023-09-30,42819.65,Blue Cross,22,Charge,42819.65,0.0
+757,Robert Smith,2022-01-27,2022-02-24,6302.46,Aetna,28,Charge,6302.46,0.0
+758,Kaitlin Adams,2022-03-08,2022-03-15,24122.02,Blue Cross,7,Charge,24122.02,0.0
+759,Zachary Jefferson,2019-08-19,2019-09-05,9169.67,Unitedhealthcare,17,Charge,9169.67,0.0
+760,Jacob Price,2022-06-29,2022-07-01,15782.14,Medicare,2,Charge,15782.14,0.0
+761,Ross Baker,2024-04-18,2024-05-10,27382.51,Unitedhealthcare,22,Charge,27382.51,0.0
+762,Scott Boyle,2023-08-17,2023-09-16,47806.0,Cigna,30,Charge,47806.0,0.0
+763,Destiny Taylor,2023-06-05,2023-06-21,3813.73,Aetna,16,Charge,3813.73,0.0
+764,Sandra Washington,2019-06-09,2019-07-01,4669.14,Blue Cross,22,Charge,4669.14,0.0
+765,Robert Simon,2022-05-03,2022-05-16,12499.52,Aetna,13,Charge,12499.52,0.0
+766,Susan Nichols,2021-09-27,2021-09-28,34615.88,Medicare,1,Charge,34615.88,0.0
+767,Chelsey Wilson,2020-07-19,2020-07-21,15383.27,Blue Cross,2,Charge,15383.27,0.0
+768,Jason Andrews,2020-09-22,2020-10-19,25995.23,Cigna,27,Charge,25995.23,0.0
+769,Marissa Miller,2022-10-26,2022-11-15,44688.53,Cigna,20,Charge,44688.53,0.0
+770,Victoria Butler,2023-01-19,2023-02-17,17095.43,Cigna,29,Charge,17095.43,0.0
+771,Danielle Garcia,2020-11-14,2020-12-12,36613.26,Cigna,28,Charge,36613.26,0.0
+772,Henry Freeman,2020-12-09,2021-01-02,38979.38,Blue Cross,24,Charge,38979.38,0.0
+773,Beverly Gomez,2023-05-21,2023-06-11,8196.57,Aetna,21,Charge,8196.57,0.0
+774,Paul Collins,2020-12-29,2021-01-14,19603.54,Blue Cross,16,Charge,19603.54,0.0
+775,Jamie York,2020-03-03,2020-03-22,11489.97,Medicare,19,Charge,11489.97,0.0
+776,Courtney Austin,2019-12-26,2020-01-15,16923.74,Blue Cross,20,Charge,16923.74,0.0
+777,Mary Smith,2022-10-18,2022-11-09,9579.86,Unitedhealthcare,22,Charge,9579.86,0.0
+778,Matthew Weaver,2021-12-18,2021-12-31,32617.35,Unitedhealthcare,13,Charge,32617.35,0.0
+779,Jason Patterson,2022-05-11,2022-05-16,26395.44,Cigna,5,Charge,26395.44,0.0
+780,Bailey Roman,2020-07-02,2020-07-06,26789.87,Cigna,4,Charge,26789.87,0.0
+781,Bryan Boyd,2024-05-07,2024-05-12,14755.33,Aetna,5,Charge,14755.33,0.0
+782,Timothy Herman,2019-11-16,2019-12-16,22284.06,Medicare,30,Charge,22284.06,0.0
+783,Nicole Brown,2024-03-15,2024-03-21,40356.95,Medicare,6,Charge,40356.95,0.0
+784,Rebecca Brown,2023-04-02,2023-04-13,15663.99,Blue Cross,11,Charge,15663.99,0.0
+785,David Barrett,2019-08-06,2019-08-28,21265.31,Unitedhealthcare,22,Charge,21265.31,0.0
+786,Daniel Torres,2020-09-29,2020-10-11,47581.42,Medicare,12,Charge,47581.42,0.0
+787,Johnny Evans,2020-08-01,2020-08-28,8937.52,Aetna,27,Charge,8937.52,0.0
+788,Kimberly Moreno,2023-03-20,2023-03-28,38807.96,Aetna,8,Charge,38807.96,0.0
+789,Robert Shaw,2019-06-13,2019-07-13,15722.52,Unitedhealthcare,30,Charge,15722.52,0.0
+790,Eric Jimenez,2023-04-18,2023-05-09,34257.89,Aetna,21,Charge,34257.89,0.0
+791,Taylor English,2024-02-15,2024-02-23,42744.31,Medicare,8,Charge,42744.31,0.0
+792,Thomas Ferguson,2021-12-25,2022-01-12,48253.73,Aetna,18,Charge,48253.73,0.0
+793,Catherine Fowler,2023-06-23,2023-07-18,42250.29,Aetna,25,Charge,42250.29,0.0
+794,Rodney Williams,2020-11-10,2020-12-02,37089.58,Aetna,22,Charge,37089.58,0.0
+795,Brandon Lewis,2020-12-26,2021-01-14,17734.26,Aetna,19,Charge,17734.26,0.0
+796,Michael Griffin,2022-06-22,2022-07-10,36387.3,Unitedhealthcare,18,Charge,36387.3,0.0
+797,Kathryn Herman,2020-06-01,2020-06-22,25145.58,Cigna,21,Charge,25145.58,0.0
+798,Jacqueline Sanchez,2021-12-16,2021-12-21,10366.32,Unitedhealthcare,5,Charge,10366.32,0.0
+799,Deborah Wright,2022-02-07,2022-02-22,5074.59,Blue Cross,15,Charge,5074.59,0.0
+800,Patrick Myers,2021-04-03,2021-04-04,16037.02,Cigna,1,Charge,16037.02,0.0
+801,Bradley Baker,2021-02-02,2021-02-22,45483.11,Aetna,20,Charge,45483.11,0.0
+802,Sandra Moody,2022-09-28,2022-10-04,41477.92,Cigna,6,Charge,41477.92,0.0
+803,Robin Velasquez,2023-12-12,2023-12-13,49727.67,Blue Cross,1,Charge,49727.67,0.0
+804,Monica Fields,2024-03-27,2024-04-26,25341.35,Cigna,30,Charge,25341.35,0.0
+805,Sean Benjamin,2019-07-15,2019-08-07,9613.69,Medicare,23,Charge,9613.69,0.0
+806,Sarah Short,2021-02-26,2021-03-24,19953.04,Cigna,26,Charge,19953.04,0.0
+807,Jennifer Huff,2022-05-27,2022-06-11,25706.75,Medicare,15,Charge,25706.75,0.0
+808,Amanda Chapman,2023-10-18,2023-11-01,39341.56,Cigna,14,Charge,39341.56,0.0
+809,Patricia Alexander,2022-02-01,2022-02-17,7731.51,Cigna,16,Charge,7731.51,0.0
+810,Alicia Russell,2020-09-07,2020-09-25,34364.05,Unitedhealthcare,18,Charge,34364.05,0.0
+811,Allison Bowers,2024-03-29,2024-04-12,13351.43,Blue Cross,14,Charge,13351.43,0.0
+812,Rhonda Miller,2022-01-26,2022-02-17,50218.09,Medicare,22,Charge,50218.09,0.0
+813,Lisa Suarez,2023-02-11,2023-02-12,49339.88,Unitedhealthcare,1,Charge,49339.88,0.0
+814,Ryan Larsen,2022-05-24,2022-06-16,29135.49,Aetna,23,Charge,29135.49,0.0
+815,Renee Riley,2023-08-30,2023-09-20,46049.17,Unitedhealthcare,21,Charge,46049.17,0.0
+816,Matthew Valdez,2021-10-10,2021-11-01,1579.92,Medicare,22,Charge,1579.92,0.0
+817,John Sanchez,2019-06-21,2019-07-04,4933.22,Unitedhealthcare,13,Charge,4933.22,0.0
+818,Audrey Ayala,2022-02-09,2022-02-11,28478.45,Unitedhealthcare,2,Charge,28478.45,0.0
+819,Robert Bailey,2024-04-21,2024-05-10,27000.18,Medicare,19,Charge,27000.18,0.0
+820,Natasha Bailey,2020-04-07,2020-04-21,8655.5,Unitedhealthcare,14,Charge,8655.5,0.0
+821,Mario Jones,2022-06-03,2022-06-12,3099.4,Cigna,9,Charge,3099.4,0.0
+822,Anthony Nguyen,2019-10-24,2019-10-25,4577.47,Cigna,1,Charge,4577.47,0.0
+823,Carolyn Smith,2023-08-12,2023-08-23,26691.17,Cigna,11,Charge,26691.17,0.0
+824,Amanda Mcclain,2021-08-14,2021-08-19,8804.35,Cigna,5,Charge,8804.35,0.0
+825,Kelly Marshall,2021-05-24,2021-05-31,23088.43,Medicare,7,Charge,23088.43,0.0
+826,Cameron Valenzuela,2023-05-24,2023-06-09,22251.99,Blue Cross,16,Charge,22251.99,0.0
+827,Matthew Welch,2020-02-08,2020-02-21,33945.91,Unitedhealthcare,13,Charge,33945.91,0.0
+828,John Stephens,2023-05-09,2023-06-04,32161.66,Medicare,26,Charge,32161.66,0.0
+829,Ryan Christian,2021-11-18,2021-12-16,38568.64,Blue Cross,28,Charge,38568.64,0.0
+830,Robin Jones,2021-09-27,2021-10-18,10768.5,Blue Cross,21,Charge,10768.5,0.0
+831,Brandon Soto,2024-04-08,2024-04-09,7840.16,Blue Cross,1,Charge,7840.16,0.0
+832,Christian Gonzales,2020-08-03,2020-08-15,44050.5,Aetna,12,Charge,44050.5,0.0
+833,Mercedes Franco,2021-10-04,2021-10-17,15181.07,Unitedhealthcare,13,Charge,15181.07,0.0
+834,Jill Munoz,2020-07-01,2020-07-22,7953.36,Aetna,21,Charge,7953.36,0.0
+835,Jeanette Martin,2021-04-01,2021-04-27,20530.59,Cigna,26,Charge,20530.59,0.0
+836,Nicholas Mendoza,2023-09-01,2023-09-03,42799.78,Blue Cross,2,Charge,42799.78,0.0
+837,Eric Rodriguez,2019-06-12,2019-06-29,43448.42,Medicare,17,Charge,43448.42,0.0
+838,Kimberly Lamb,2020-02-27,2020-03-05,19316.26,Cigna,7,Charge,19316.26,0.0
+839,Lisa Goodman,2021-09-10,2021-09-19,9258.73,Cigna,9,Charge,9258.73,0.0
+840,Kevin Vazquez,2021-01-20,2021-02-15,24098.16,Aetna,26,Charge,24098.16,0.0
+841,Lori Hunter,2022-06-08,2022-06-12,4189.3,Aetna,4,Charge,4189.3,0.0
+842,Desiree Stevenson,2019-12-02,2019-12-26,24312.49,Aetna,24,Charge,24312.49,0.0
+843,Wanda Payne,2021-04-08,2021-05-04,29628.36,Aetna,26,Charge,29628.36,0.0
+844,Heidi Higgins,2021-06-12,2021-07-09,3647.99,Aetna,27,Charge,3647.99,0.0
+845,Luis Thomas,2019-10-06,2019-10-29,32440.29,Blue Cross,23,Charge,32440.29,0.0
+846,Gregory Brown Ii,2020-05-19,2020-06-12,15941.35,Blue Cross,24,Charge,15941.35,0.0
+847,Jacqueline Hawkins,2023-07-18,2023-08-14,15631.65,Aetna,27,Charge,15631.65,0.0
+848,Mark French,2020-12-08,2020-12-28,39166.46,Blue Cross,20,Charge,39166.46,0.0
+849,Shaun Jenkins,2022-01-19,2022-01-25,3739.18,Unitedhealthcare,6,Charge,3739.18,0.0
+850,Gary Allen,2020-08-08,2020-09-07,46774.83,Medicare,30,Charge,46774.83,0.0
+851,Kristen Hall,2023-02-20,2023-03-07,43779.92,Cigna,15,Charge,43779.92,0.0
+852,Kelly Lozano,2022-11-24,2022-11-28,49002.65,Unitedhealthcare,4,Charge,49002.65,0.0
+853,John Wood,2022-09-13,2022-10-04,20269.82,Unitedhealthcare,21,Charge,20269.82,0.0
+854,Andrew Burnett,2023-02-01,2023-02-06,24654.96,Aetna,5,Charge,24654.96,0.0
+855,Carol Anderson,2020-04-03,2020-04-10,-370.98,Blue Cross,7,Credit / Adjustment,0.0,370.98
+856,Marc Haynes,2021-03-24,2021-03-26,45461.63,Blue Cross,2,Charge,45461.63,0.0
+857,Janet Wise,2020-05-15,2020-05-30,29086.83,Aetna,15,Charge,29086.83,0.0
+858,Johnathan Shelton,2020-11-04,2020-11-10,9178.4,Unitedhealthcare,6,Charge,9178.4,0.0
+859,Amanda Ball Md,2020-06-04,2020-06-26,24578.94,Unitedhealthcare,22,Charge,24578.94,0.0
+860,Natasha Cook,2020-06-08,2020-06-20,31326.19,Aetna,12,Charge,31326.19,0.0
+861,Jason Garcia,2021-03-28,2021-04-06,47603.84,Medicare,9,Charge,47603.84,0.0
+862,Jose Simon,2020-10-31,2020-11-07,6363.75,Cigna,7,Charge,6363.75,0.0
+863,Jennifer Fisher,2021-04-19,2021-05-13,47798.15,Blue Cross,24,Charge,47798.15,0.0
+864,Dakota Phillips,2024-01-23,2024-01-30,44753.73,Cigna,7,Charge,44753.73,0.0
+865,Anna Bowen,2021-01-11,2021-02-05,46120.82,Medicare,25,Charge,46120.82,0.0
+866,Deborah Allen,2022-12-31,2023-01-27,48125.81,Unitedhealthcare,27,Charge,48125.81,0.0
+867,Laura Davis,2023-05-26,2023-06-01,26176.09,Aetna,6,Charge,26176.09,0.0
+868,Beth Bailey,2020-08-09,2020-09-08,3216.42,Blue Cross,30,Charge,3216.42,0.0
+869,Rick Berry,2019-12-10,2020-01-06,19179.28,Blue Cross,27,Charge,19179.28,0.0
+870,Robin Manning,2023-05-31,2023-06-02,1583.38,Unitedhealthcare,2,Charge,1583.38,0.0
+871,Jennifer Wood,2024-02-05,2024-02-21,35819.24,Unitedhealthcare,16,Charge,35819.24,0.0
+872,Belinda King,2023-06-23,2023-06-30,31360.07,Blue Cross,7,Charge,31360.07,0.0
+873,Jennifer Jones,2022-01-15,2022-01-22,18299.33,Medicare,7,Charge,18299.33,0.0
+874,Teresa Gomez,2020-05-08,2020-05-18,35103.89,Medicare,10,Charge,35103.89,0.0
+875,Laurie Brown,2023-09-18,2023-09-24,16436.79,Cigna,6,Charge,16436.79,0.0
+876,Amanda Stevens,2019-06-11,2019-06-22,45597.48,Cigna,11,Charge,45597.48,0.0
+877,Evan Grant,2023-05-25,2023-06-12,5743.6,Unitedhealthcare,18,Charge,5743.6,0.0
+878,Michael Weaver,2023-02-12,2023-02-22,6787.94,Blue Cross,10,Charge,6787.94,0.0
+879,Alicia Adams,2022-11-17,2022-11-23,7196.75,Aetna,6,Charge,7196.75,0.0
+880,Roberta Bass,2022-06-24,2022-07-02,23307.27,Blue Cross,8,Charge,23307.27,0.0
+881,Eric Wolfe,2023-11-12,2023-11-16,40447.11,Unitedhealthcare,4,Charge,40447.11,0.0
+882,Jeffrey Hernandez,2022-03-25,2022-04-02,45291.42,Unitedhealthcare,8,Charge,45291.42,0.0
+883,Carolyn Lewis,2019-10-22,2019-11-16,12065.44,Cigna,25,Charge,12065.44,0.0
+884,James Thomas,2024-02-07,2024-02-20,42777.21,Aetna,13,Charge,42777.21,0.0
+885,Renee Gray,2022-07-10,2022-07-30,4557.24,Blue Cross,20,Charge,4557.24,0.0
+886,Ann Mathis,2022-05-29,2022-05-30,22091.59,Medicare,1,Charge,22091.59,0.0
+887,Kimberly Johnson,2020-08-29,2020-09-23,33713.1,Blue Cross,25,Charge,33713.1,0.0
+888,Johnny Townsend,2019-10-29,2019-11-26,22266.81,Unitedhealthcare,28,Charge,22266.81,0.0
+889,Regina Smith,2023-10-28,2023-11-26,44765.12,Unitedhealthcare,29,Charge,44765.12,0.0
+890,Jasmine Brown,2023-02-13,2023-02-23,23900.3,Unitedhealthcare,10,Charge,23900.3,0.0
+891,Marie Garrett,2022-08-29,2022-09-28,13489.46,Medicare,30,Charge,13489.46,0.0
+892,Cynthia Scott,2023-09-08,2023-09-20,10505.42,Unitedhealthcare,12,Charge,10505.42,0.0
+893,Bryan Arellano,2023-12-04,2023-12-28,48833.26,Blue Cross,24,Charge,48833.26,0.0
+894,Cody Blackwell,2023-10-03,2023-10-24,21101.78,Unitedhealthcare,21,Charge,21101.78,0.0
+895,Scott Wilson,2023-10-01,2023-10-08,40913.01,Medicare,7,Charge,40913.01,0.0
+896,Stacey Acevedo,2022-03-05,2022-03-14,19656.0,Cigna,9,Charge,19656.0,0.0
+897,Susan Clark,2022-01-25,2022-02-22,16473.89,Blue Cross,28,Charge,16473.89,0.0
+898,Edgar Wilson,2022-05-25,2022-06-04,37931.66,Medicare,10,Charge,37931.66,0.0
+899,Debra Brown,2019-08-28,2019-09-05,47647.5,Unitedhealthcare,8,Charge,47647.5,0.0
+900,Andrew Reyes,2023-02-21,2023-03-02,31804.49,Unitedhealthcare,9,Charge,31804.49,0.0
+901,Kimberly Larsen,2021-01-17,2021-01-24,1496.24,Blue Cross,7,Charge,1496.24,0.0
+902,Jacob Schwartz,2022-04-03,2022-04-12,30050.32,Unitedhealthcare,9,Charge,30050.32,0.0
+903,Jose Chan,2022-03-27,2022-04-20,11402.0,Unitedhealthcare,24,Charge,11402.0,0.0
+904,Jason Henson,2020-05-21,2020-05-24,13030.31,Unitedhealthcare,3,Charge,13030.31,0.0
+905,Isaac Clements,2021-03-12,2021-03-21,1687.36,Cigna,9,Charge,1687.36,0.0
+906,John Peters,2021-08-02,2021-08-19,2081.67,Medicare,17,Charge,2081.67,0.0
+907,Joel Monroe,2021-05-31,2021-06-20,29330.12,Cigna,20,Charge,29330.12,0.0
+908,Bryan Owens,2020-08-21,2020-09-11,29926.76,Cigna,21,Charge,29926.76,0.0
+909,Megan Crane,2019-11-22,2019-11-29,47293.53,Medicare,7,Charge,47293.53,0.0
+910,Robin Richardson,2019-06-23,2019-06-24,7733.79,Cigna,1,Charge,7733.79,0.0
+911,Timothy Barber,2020-01-15,2020-01-23,30546.4,Aetna,8,Charge,30546.4,0.0
+912,Patricia Watkins,2019-10-05,2019-11-04,9973.32,Medicare,30,Charge,9973.32,0.0
+913,Dr. Jennifer Garza,2019-07-10,2019-08-07,43776.49,Aetna,28,Charge,43776.49,0.0
+914,Paul Wood,2020-12-23,2021-01-02,22428.62,Medicare,10,Charge,22428.62,0.0
+915,Zachary Cook,2022-11-21,2022-12-21,48436.28,Blue Cross,30,Charge,48436.28,0.0
+916,Jill Ewing,2021-01-27,2021-02-19,32625.86,Medicare,23,Charge,32625.86,0.0
+917,Michael Fernandez,2022-03-16,2022-04-01,18994.19,Blue Cross,16,Charge,18994.19,0.0
+918,Mrs. Rachel Collins,2021-12-22,2022-01-14,43508.34,Aetna,23,Charge,43508.34,0.0
+919,Shirley Ward,2023-07-08,2023-07-17,20521.54,Aetna,9,Charge,20521.54,0.0
+920,William Davis,2020-03-06,2020-03-25,26255.92,Blue Cross,19,Charge,26255.92,0.0
+921,Hannah Anderson,2020-12-25,2021-01-23,40370.95,Aetna,29,Charge,40370.95,0.0
+922,Jonathan Williams,2023-10-27,2023-10-29,44653.29,Aetna,2,Charge,44653.29,0.0
+923,Amber Ochoa,2023-05-18,2023-06-16,48728.53,Unitedhealthcare,29,Charge,48728.53,0.0
+924,Tyler Sheppard,2020-08-20,2020-09-04,47270.93,Aetna,15,Charge,47270.93,0.0
+925,Mr. Philip Jackson V,2023-01-06,2023-01-16,9019.84,Unitedhealthcare,10,Charge,9019.84,0.0
+926,Calvin Peterson,2021-06-26,2021-07-02,40371.16,Blue Cross,6,Charge,40371.16,0.0
+927,Kathryn Williams,2021-01-07,2021-02-04,32678.49,Cigna,28,Charge,32678.49,0.0
+928,Keith Simmons,2019-10-24,2019-10-27,20264.21,Aetna,3,Charge,20264.21,0.0
+929,Sarah Bryant,2023-10-06,2023-10-24,40074.43,Medicare,18,Charge,40074.43,0.0
+930,George Sanchez,2023-06-18,2023-06-27,46633.78,Unitedhealthcare,9,Charge,46633.78,0.0
+931,Misty Camacho,2022-02-27,2022-03-01,41906.24,Blue Cross,2,Charge,41906.24,0.0
+932,Thomas Bentley,2023-01-25,2023-02-24,46191.94,Blue Cross,30,Charge,46191.94,0.0
+933,Mrs. Deborah Allen,2022-09-19,2022-10-09,23379.15,Unitedhealthcare,20,Charge,23379.15,0.0
+934,Brian Mcdonald,2022-01-02,2022-01-23,2962.92,Unitedhealthcare,21,Charge,2962.92,0.0
+935,Tammy Hall,2023-11-30,2023-12-22,15107.33,Aetna,22,Charge,15107.33,0.0
+936,Scott Wells,2023-06-10,2023-06-28,26527.68,Unitedhealthcare,18,Charge,26527.68,0.0
+937,James Mcmahon,2021-09-14,2021-09-20,15311.27,Unitedhealthcare,6,Charge,15311.27,0.0
+938,Kevin Young,2023-02-04,2023-02-06,19493.42,Blue Cross,2,Charge,19493.42,0.0
+939,Marcia Cardenas,2020-05-30,2020-06-14,28551.83,Unitedhealthcare,15,Charge,28551.83,0.0
+940,Erin Lee,2022-12-01,2022-12-21,6704.75,Aetna,20,Charge,6704.75,0.0
+941,Katherine Bennett,2020-04-10,2020-05-05,48190.69,Blue Cross,25,Charge,48190.69,0.0
+942,Elizabeth Curtis,2024-04-08,2024-04-21,11215.87,Unitedhealthcare,13,Charge,11215.87,0.0
+943,Donald Chase,2020-06-28,2020-07-26,29306.75,Aetna,28,Charge,29306.75,0.0
+944,Melanie Gonzalez,2020-09-11,2020-09-28,14517.13,Medicare,17,Charge,14517.13,0.0
+945,Tammy George,2020-01-10,2020-01-13,37524.96,Aetna,3,Charge,37524.96,0.0
+946,Rachel Roberts,2024-04-08,2024-05-07,7447.05,Unitedhealthcare,29,Charge,7447.05,0.0
+947,Thomas Cobb,2023-04-02,2023-04-12,45133.72,Medicare,10,Charge,45133.72,0.0
+948,William Barker,2020-10-17,2020-11-06,19233.46,Cigna,20,Charge,19233.46,0.0
+949,Alexander Rodriguez,2023-04-18,2023-04-23,11641.01,Unitedhealthcare,5,Charge,11641.01,0.0
+950,Benjamin Johnson,2023-07-29,2023-08-04,9965.96,Cigna,6,Charge,9965.96,0.0
+951,Kathleen Hull,2022-07-14,2022-07-20,25462.71,Aetna,6,Charge,25462.71,0.0
+952,Ashley Hartman,2023-07-10,2023-07-18,15337.93,Blue Cross,8,Charge,15337.93,0.0
+953,Bradley Morgan,2021-10-08,2021-10-31,11800.84,Blue Cross,23,Charge,11800.84,0.0
+954,Kristen Conway,2020-05-12,2020-05-20,28361.16,Medicare,8,Charge,28361.16,0.0
+955,Dana Davis,2022-09-20,2022-10-07,15477.45,Unitedhealthcare,17,Charge,15477.45,0.0
+956,Krista Mitchell,2024-02-11,2024-02-16,8201.64,Unitedhealthcare,5,Charge,8201.64,0.0
+957,Brendan Lewis,2022-04-22,2022-04-25,19346.29,Medicare,3,Charge,19346.29,0.0
+958,Eric Deleon,2021-04-01,2021-04-13,24369.17,Cigna,12,Charge,24369.17,0.0
+959,Stephen Yang,2019-09-29,2019-10-07,1993.7,Blue Cross,8,Charge,1993.7,0.0
+960,Scott Hancock,2023-12-20,2024-01-04,8602.9,Medicare,15,Charge,8602.9,0.0
+961,Paige Newman,2021-02-01,2021-02-21,27519.86,Blue Cross,20,Charge,27519.86,0.0
+962,John Gonzalez,2022-01-16,2022-01-31,30897.43,Aetna,15,Charge,30897.43,0.0
+963,Jennifer Davenport,2024-02-06,2024-02-28,37842.68,Blue Cross,22,Charge,37842.68,0.0
+964,Steven Ali,2020-07-15,2020-08-13,10993.96,Aetna,29,Charge,10993.96,0.0
+965,Kimberly Jones,2020-04-28,2020-05-20,27856.76,Medicare,22,Charge,27856.76,0.0
+966,Scott Mahoney,2020-01-21,2020-02-01,13461.81,Blue Cross,11,Charge,13461.81,0.0
+967,Sandra Smith,2024-03-09,2024-03-10,18704.23,Aetna,1,Charge,18704.23,0.0
+968,Andrew Reese,2023-01-04,2023-01-19,40557.83,Unitedhealthcare,15,Charge,40557.83,0.0
+969,Samantha Sharp,2021-01-18,2021-02-06,27038.2,Cigna,19,Charge,27038.2,0.0
+970,Dr. Timothy Benitez,2022-10-29,2022-11-23,35847.44,Medicare,25,Charge,35847.44,0.0
+971,Chad Hart,2021-10-20,2021-11-18,41091.01,Unitedhealthcare,29,Charge,41091.01,0.0
+972,Robert Powell,2021-08-09,2021-08-22,38856.18,Medicare,13,Charge,38856.18,0.0
+973,Janet Torres,2022-04-27,2022-05-15,37759.77,Unitedhealthcare,18,Charge,37759.77,0.0
+974,Paul Johnson,2023-10-27,2023-11-07,17631.81,Unitedhealthcare,11,Charge,17631.81,0.0
+975,Cassandra Gonzales,2023-03-03,2023-03-24,171.9,Blue Cross,21,Charge,171.9,0.0
+976,Patricia Griffin,2021-08-11,2021-09-05,6328.08,Medicare,25,Charge,6328.08,0.0
+977,Stacey Rivera,2023-06-08,2023-06-26,28388.79,Aetna,18,Charge,28388.79,0.0
+978,Aaron Wong,2024-02-11,2024-02-15,19214.95,Medicare,4,Charge,19214.95,0.0
+979,David Stafford,2020-05-02,2020-05-30,29319.34,Unitedhealthcare,28,Charge,29319.34,0.0
+980,Kara Martin,2023-11-05,2023-11-06,28320.84,Blue Cross,1,Charge,28320.84,0.0
+981,Michael Garcia,2020-09-26,2020-10-19,3102.08,Blue Cross,23,Charge,3102.08,0.0
+982,Samantha Williams,2022-11-20,2022-11-21,7667.19,Cigna,1,Charge,7667.19,0.0
+983,Michael Williams,2020-05-11,2020-06-07,2953.36,Cigna,27,Charge,2953.36,0.0
+984,Robert Vargas,2022-10-01,2022-10-16,13972.9,Blue Cross,15,Charge,13972.9,0.0
+985,Leslie Ward,2019-06-22,2019-07-11,1793.24,Blue Cross,19,Charge,1793.24,0.0
+986,Kimberly Garcia,2021-03-17,2021-03-27,22382.61,Blue Cross,10,Charge,22382.61,0.0
+987,Amanda Ortiz,2020-04-16,2020-05-14,46310.22,Blue Cross,28,Charge,46310.22,0.0
+988,Tracy Davis,2020-04-25,2020-04-29,24177.0,Aetna,4,Charge,24177.0,0.0
+989,Javier Alvarez,2019-10-13,2019-10-23,9614.25,Cigna,10,Charge,9614.25,0.0
+990,Angela Herring,2023-11-07,2023-11-08,4407.77,Cigna,1,Charge,4407.77,0.0
+991,Beverly Mccoy,2023-03-11,2023-03-22,19523.0,Unitedhealthcare,11,Charge,19523.0,0.0
+992,Heather Ray,2021-03-08,2021-03-31,30546.25,Aetna,23,Charge,30546.25,0.0
+993,Melissa Gonzales,2024-03-14,2024-03-24,33603.07,Cigna,10,Charge,33603.07,0.0
+994,Timothy Compton,2020-01-26,2020-02-10,41500.42,Unitedhealthcare,15,Charge,41500.42,0.0
+995,Janet Cervantes,2019-08-26,2019-09-12,19100.41,Unitedhealthcare,17,Charge,19100.41,0.0
+996,Daniel Tran,2023-03-21,2023-04-14,7633.14,Cigna,24,Charge,7633.14,0.0
+997,Michael Lewis,2021-10-06,2021-11-05,12766.19,Unitedhealthcare,30,Charge,12766.19,0.0
+998,David Morgan,2023-06-24,2023-07-24,14017.62,Cigna,30,Charge,14017.62,0.0
+999,Mark Mcpherson,2023-03-13,2023-04-10,22957.0,Cigna,28,Charge,22957.0,0.0
+1000,Kim Coleman,2021-03-13,2021-03-19,15220.72,Cigna,6,Charge,15220.72,0.0
+1001,Angela May,2021-07-05,2021-07-17,29220.49,Blue Cross,12,Charge,29220.49,0.0
+1002,Karen Hicks,2022-07-30,2022-08-25,3072.13,Unitedhealthcare,26,Charge,3072.13,0.0
+1003,Morgan Haynes,2019-10-06,2019-10-09,33151.58,Medicare,3,Charge,33151.58,0.0
+1004,Michael Adams,2021-08-15,2021-08-23,35404.57,Blue Cross,8,Charge,35404.57,0.0
+1005,Ian Miller,2022-01-23,2022-01-29,35028.94,Aetna,6,Charge,35028.94,0.0
+1006,Robert Stokes,2023-03-21,2023-04-14,28518.6,Cigna,24,Charge,28518.6,0.0
+1007,Joseph Hughes,2022-10-31,2022-11-12,34665.81,Blue Cross,12,Charge,34665.81,0.0
+1008,Shannon Smith Md,2020-12-28,2021-01-21,22518.9,Aetna,24,Charge,22518.9,0.0
+1009,Carol Brown,2023-08-29,2023-09-20,14153.75,Aetna,22,Charge,14153.75,0.0
+1010,Lisa Morales,2021-11-04,2021-11-13,7309.74,Aetna,9,Charge,7309.74,0.0
+1011,Robert Osborne,2022-07-04,2022-07-18,2999.15,Blue Cross,14,Charge,2999.15,0.0
+1012,David Thomas,2020-07-04,2020-07-18,10207.05,Cigna,14,Charge,10207.05,0.0
+1013,Amanda Gray,2019-09-26,2019-10-20,23701.14,Medicare,24,Charge,23701.14,0.0
+1014,Martha Pitts,2021-12-11,2021-12-29,35127.93,Unitedhealthcare,18,Charge,35127.93,0.0
+1015,Vanessa Evans,2020-06-28,2020-07-05,39701.18,Blue Cross,7,Charge,39701.18,0.0
+1016,Stacey Ortega,2022-03-17,2022-04-09,33506.66,Cigna,23,Charge,33506.66,0.0
+1017,Kristy Meyer,2020-06-06,2020-06-25,34953.48,Unitedhealthcare,19,Charge,34953.48,0.0
+1018,Teresa Allen,2020-02-27,2020-03-12,17519.0,Aetna,14,Charge,17519.0,0.0
+1019,Christopher Moore,2023-12-26,2024-01-02,14637.83,Blue Cross,7,Charge,14637.83,0.0
+1020,Cheryl Scott,2021-04-16,2021-05-13,17199.6,Cigna,27,Charge,17199.6,0.0
+1021,Michael Franklin,2020-06-03,2020-06-25,44125.33,Blue Cross,22,Charge,44125.33,0.0
+1022,Erica Wagner,2019-11-08,2019-11-23,12288.79,Unitedhealthcare,15,Charge,12288.79,0.0
+1023,Susan Watts,2020-06-27,2020-07-19,40290.98,Cigna,22,Charge,40290.98,0.0
+1024,Robert Smith,2019-10-19,2019-10-30,47819.49,Blue Cross,11,Charge,47819.49,0.0
+1025,Justin Moyer,2021-07-28,2021-08-15,47578.62,Cigna,18,Charge,47578.62,0.0
+1026,Norman Cross,2022-07-11,2022-07-15,44137.81,Aetna,4,Charge,44137.81,0.0
+1027,Robin Horton,2021-01-01,2021-01-10,43767.82,Cigna,9,Charge,43767.82,0.0
+1028,Robert Fisher,2022-04-25,2022-05-02,25711.7,Cigna,7,Charge,25711.7,0.0
+1029,Mrs. Lauren Ruiz Md,2020-06-01,2020-06-30,42322.58,Medicare,29,Charge,42322.58,0.0
+1030,Victoria Roberts,2023-02-26,2023-03-09,36998.19,Cigna,11,Charge,36998.19,0.0
+1031,Brian Dickerson,2022-06-19,2022-06-23,37856.49,Aetna,4,Charge,37856.49,0.0
+1032,Catherine Barron,2024-04-10,2024-05-10,8910.11,Aetna,30,Charge,8910.11,0.0
+1033,Jeffrey Robinson,2022-01-20,2022-01-31,43878.19,Aetna,11,Charge,43878.19,0.0
+1034,Brendan Kennedy,2021-02-22,2021-03-18,20329.95,Aetna,24,Charge,20329.95,0.0
+1035,Kathryn Stewart,2020-04-20,2020-04-30,36611.23,Cigna,10,Charge,36611.23,0.0
+1036,Jamie Huynh,2022-04-26,2022-05-16,30267.47,Aetna,20,Charge,30267.47,0.0
+1037,Todd Ross,2020-12-01,2020-12-09,20969.93,Unitedhealthcare,8,Charge,20969.93,0.0
+1038,Allison Stein,2022-06-24,2022-06-28,43943.41,Aetna,4,Charge,43943.41,0.0
+1039,Daniel Ball,2019-12-18,2020-01-09,33728.29,Aetna,22,Charge,33728.29,0.0
+1040,Aaron Archer,2021-01-10,2021-01-17,10602.08,Medicare,7,Charge,10602.08,0.0
+1041,Crystal Soto,2020-11-04,2020-11-22,17044.15,Cigna,18,Charge,17044.15,0.0
+1042,Brian Camacho,2023-06-14,2023-06-26,20678.48,Cigna,12,Charge,20678.48,0.0
+1043,Matthew Walker,2022-05-02,2022-05-26,30239.4,Cigna,24,Charge,30239.4,0.0
+1044,Jerry Martin,2020-01-02,2020-01-20,3523.6,Medicare,18,Charge,3523.6,0.0
+1045,Lauren Patterson,2023-07-10,2023-07-30,11741.04,Cigna,20,Charge,11741.04,0.0
+1046,Kevin Owen,2020-11-09,2020-12-04,37116.36,Medicare,25,Charge,37116.36,0.0
+1047,David Lucas,2022-05-16,2022-05-27,14292.52,Blue Cross,11,Charge,14292.52,0.0
+1048,Dale Peters,2022-09-22,2022-09-30,12631.49,Blue Cross,8,Charge,12631.49,0.0
+1049,Patrick Bowen,2023-05-31,2023-06-17,8816.87,Cigna,17,Charge,8816.87,0.0
+1050,Zachary White,2022-08-07,2022-08-28,26706.75,Blue Cross,21,Charge,26706.75,0.0
+1051,Caroline Peterson,2023-01-17,2023-02-12,28181.8,Unitedhealthcare,26,Charge,28181.8,0.0
+1052,Stephen Davis,2023-11-07,2023-11-26,47280.59,Medicare,19,Charge,47280.59,0.0
+1053,Eric Garner,2020-07-22,2020-08-02,38465.57,Blue Cross,11,Charge,38465.57,0.0
+1054,Jessica Howell,2019-12-28,2020-01-02,33130.55,Medicare,5,Charge,33130.55,0.0
+1055,Laura Williams,2019-05-16,2019-06-15,6094.12,Unitedhealthcare,30,Charge,6094.12,0.0
+1056,Jesus Lopez,2020-05-22,2020-05-30,17248.23,Unitedhealthcare,8,Charge,17248.23,0.0
+1057,Raymond Roberts,2023-11-12,2023-12-10,22521.03,Aetna,28,Charge,22521.03,0.0
+1058,Brandon White,2020-01-28,2020-02-23,48882.9,Cigna,26,Charge,48882.9,0.0
+1059,Briana Berry,2021-10-29,2021-10-31,42445.93,Cigna,2,Charge,42445.93,0.0
+1060,Sarah Mcdonald,2023-11-24,2023-11-27,44320.56,Cigna,3,Charge,44320.56,0.0
+1061,Matthew Wallace,2020-06-09,2020-06-28,17160.04,Unitedhealthcare,19,Charge,17160.04,0.0
+1062,Stephen Shepard,2019-10-13,2019-11-10,22462.8,Medicare,28,Charge,22462.8,0.0
+1063,Frederick Mendez,2024-01-09,2024-02-06,9731.23,Aetna,28,Charge,9731.23,0.0
+1064,Alexandria Bradley,2023-07-09,2023-07-27,43728.18,Medicare,18,Charge,43728.18,0.0
+1065,Sherry Ferguson,2022-03-09,2022-03-10,46441.58,Blue Cross,1,Charge,46441.58,0.0
+1066,Sharon Taylor,2022-05-13,2022-05-27,48188.34,Medicare,14,Charge,48188.34,0.0
+1067,Anna Rodriguez,2023-11-27,2023-12-25,23529.17,Cigna,28,Charge,23529.17,0.0
+1068,Nicholas Waters,2022-04-05,2022-04-17,20355.64,Blue Cross,12,Charge,20355.64,0.0
+1069,Mary Mahoney,2023-10-17,2023-10-22,31190.19,Aetna,5,Charge,31190.19,0.0
+1070,Devin Acevedo,2021-02-16,2021-02-28,28523.3,Blue Cross,12,Charge,28523.3,0.0
+1071,Elizabeth Vargas,2023-09-30,2023-10-19,46307.85,Cigna,19,Charge,46307.85,0.0
+1072,Philip Smith,2022-08-25,2022-09-07,22713.77,Unitedhealthcare,13,Charge,22713.77,0.0
+1073,Lindsay Sanders,2022-01-07,2022-01-19,41555.95,Cigna,12,Charge,41555.95,0.0
+1074,Amber Moss,2021-11-07,2021-11-21,27976.67,Blue Cross,14,Charge,27976.67,0.0
+1075,Nicole Lee,2023-07-24,2023-07-30,17896.52,Blue Cross,6,Charge,17896.52,0.0
+1076,Dawn Barrett,2023-09-27,2023-10-19,39041.34,Cigna,22,Charge,39041.34,0.0
+1077,Michael Porter,2023-03-21,2023-04-09,31750.13,Cigna,19,Charge,31750.13,0.0
+1078,Maurice Cox,2021-04-18,2021-05-16,3879.22,Medicare,28,Charge,3879.22,0.0
+1079,Dennis Bradley,2022-08-10,2022-08-21,19716.35,Medicare,11,Charge,19716.35,0.0
+1080,Christopher Clark,2021-07-13,2021-07-17,11118.02,Medicare,4,Charge,11118.02,0.0
+1081,David Flynn,2024-03-01,2024-03-19,31813.98,Aetna,18,Charge,31813.98,0.0
+1082,Adam Martin,2023-11-21,2023-12-07,21241.56,Aetna,16,Charge,21241.56,0.0
+1083,Emily Sparks,2021-08-18,2021-08-29,22218.78,Cigna,11,Charge,22218.78,0.0
+1084,Sara Russo,2019-10-06,2019-10-27,19875.95,Blue Cross,21,Charge,19875.95,0.0
+1085,Dylan Hardy,2023-05-03,2023-05-11,4423.77,Medicare,8,Charge,4423.77,0.0
+1086,Sandra Camacho,2022-03-10,2022-03-27,23614.67,Blue Cross,17,Charge,23614.67,0.0
+1087,Shannon Ayala,2020-07-21,2020-08-15,21717.02,Blue Cross,25,Charge,21717.02,0.0
+1088,Randy Little,2020-01-06,2020-01-20,24037.87,Unitedhealthcare,14,Charge,24037.87,0.0
+1089,Barbara Reyes,2020-01-13,2020-01-17,49082.47,Aetna,4,Charge,49082.47,0.0
+1090,Laura Hogan,2022-06-12,2022-07-12,25486.68,Blue Cross,30,Charge,25486.68,0.0
+1091,Tiffany Jackson,2022-02-24,2022-03-05,41262.61,Medicare,9,Charge,41262.61,0.0
+1092,Zachary Davis,2021-08-18,2021-08-21,50097.32,Medicare,3,Charge,50097.32,0.0
+1093,John Williamson,2023-02-07,2023-03-05,34747.42,Medicare,26,Charge,34747.42,0.0
+1094,Cody Hill,2023-12-11,2023-12-31,19560.52,Medicare,20,Charge,19560.52,0.0
+1095,Daniel Wang,2022-11-19,2022-12-04,21523.06,Medicare,15,Charge,21523.06,0.0
+1096,Andrew Wilson,2023-08-06,2023-08-25,8671.18,Aetna,19,Charge,8671.18,0.0
+1097,Jason Young,2023-05-21,2023-06-11,3122.33,Aetna,21,Charge,3122.33,0.0
+1098,David Wilson,2020-06-15,2020-06-27,2918.35,Aetna,12,Charge,2918.35,0.0
+1099,Timothy Moore,2022-03-08,2022-04-01,21058.15,Unitedhealthcare,24,Charge,21058.15,0.0
+1100,Michelle Vazquez,2024-03-03,2024-03-14,29585.99,Blue Cross,11,Charge,29585.99,0.0
+1101,Julian Robinson,2020-04-28,2020-05-15,7316.34,Unitedhealthcare,17,Charge,7316.34,0.0
+1102,Paula Butler,2020-08-26,2020-09-21,26344.03,Unitedhealthcare,26,Charge,26344.03,0.0
+1103,Laura Harris,2022-10-13,2022-11-03,16826.01,Medicare,21,Charge,16826.01,0.0
+1104,Carmen Reed,2019-08-22,2019-09-07,9009.25,Unitedhealthcare,16,Charge,9009.25,0.0
+1105,David Allen,2023-11-26,2023-12-09,32757.84,Cigna,13,Charge,32757.84,0.0
+1106,Emily Williams,2019-12-11,2020-01-10,50325.56,Aetna,30,Charge,50325.56,0.0
+1107,Thomas Preston,2021-01-31,2021-02-17,39384.15,Cigna,17,Charge,39384.15,0.0
+1108,Samantha Williams,2021-08-08,2021-09-01,38759.83,Unitedhealthcare,24,Charge,38759.83,0.0
+1109,Daniel Johnson,2019-09-14,2019-10-03,32423.72,Blue Cross,19,Charge,32423.72,0.0
+1110,Erik Howard,2023-07-24,2023-08-05,46100.53,Blue Cross,12,Charge,46100.53,0.0
+1111,Allison Anderson,2019-11-16,2019-11-28,43275.23,Medicare,12,Charge,43275.23,0.0
+1112,Jennifer Williams,2020-04-04,2020-04-19,23707.66,Medicare,15,Charge,23707.66,0.0
+1113,Tamara Sullivan,2022-08-31,2022-09-21,30126.97,Unitedhealthcare,21,Charge,30126.97,0.0
+1114,Isaac Williams,2020-08-11,2020-08-24,23247.46,Cigna,13,Charge,23247.46,0.0
+1115,Catherine Knox,2019-06-06,2019-06-25,12664.23,Cigna,19,Charge,12664.23,0.0
+1116,Patricia Fletcher,2021-03-03,2021-03-06,22394.69,Cigna,3,Charge,22394.69,0.0
+1117,Patrick Quinn,2022-05-07,2022-05-14,2701.8,Unitedhealthcare,7,Charge,2701.8,0.0
+1118,Alicia Morris,2019-06-24,2019-07-13,11082.9,Aetna,19,Charge,11082.9,0.0
+1119,Jennifer Cooke,2021-06-07,2021-07-01,46469.86,Aetna,24,Charge,46469.86,0.0
+1120,Matthew Jensen,2020-05-02,2020-05-30,19734.58,Unitedhealthcare,28,Charge,19734.58,0.0
+1121,John Hall,2023-10-18,2023-11-07,36568.08,Aetna,20,Charge,36568.08,0.0
+1122,William Brown,2024-01-18,2024-01-27,9095.58,Aetna,9,Charge,9095.58,0.0
+1123,Aaron Miranda,2022-08-31,2022-09-03,27416.55,Blue Cross,3,Charge,27416.55,0.0
+1124,Jason Welch,2021-07-28,2021-08-18,40622.3,Medicare,21,Charge,40622.3,0.0
+1125,Charles Johnson,2024-01-31,2024-02-10,6566.83,Blue Cross,10,Charge,6566.83,0.0
+1126,Nicole Gay,2023-08-15,2023-08-19,3180.36,Unitedhealthcare,4,Charge,3180.36,0.0
+1127,Bryan Weaver,2022-08-29,2022-09-12,24944.88,Medicare,14,Charge,24944.88,0.0
+1128,Barbara Taylor,2023-05-04,2023-05-14,41130.19,Unitedhealthcare,10,Charge,41130.19,0.0
+1129,Brian Brown,2020-03-14,2020-03-17,38950.29,Blue Cross,3,Charge,38950.29,0.0
+1130,April Young,2021-05-07,2021-05-22,4878.42,Cigna,15,Charge,4878.42,0.0
+1131,Stephen Oneal,2022-06-27,2022-07-09,7649.15,Aetna,12,Charge,7649.15,0.0
+1132,Samuel Foster,2023-05-20,2023-05-26,45727.03,Blue Cross,6,Charge,45727.03,0.0
+1133,Patricia Smith,2022-06-14,2022-06-20,50162.33,Cigna,6,Charge,50162.33,0.0
+1134,Heather Owen,2022-05-25,2022-06-20,834.33,Medicare,26,Charge,834.33,0.0
+1135,Elizabeth Brown,2024-02-28,2024-03-12,14189.17,Unitedhealthcare,13,Charge,14189.17,0.0
+1136,Daniel Casey,2020-02-01,2020-02-06,38273.07,Aetna,5,Charge,38273.07,0.0
+1137,Joseph Noble,2020-10-10,2020-10-18,36349.15,Aetna,8,Charge,36349.15,0.0
+1138,Tonya Sanders,2024-05-05,2024-05-09,14646.72,Cigna,4,Charge,14646.72,0.0
+1139,Tyler Carney,2022-04-23,2022-04-24,49948.99,Aetna,1,Charge,49948.99,0.0
+1140,Maureen Fritz,2021-05-19,2021-05-24,9122.69,Medicare,5,Charge,9122.69,0.0
+1141,Patricia Hernandez,2023-02-23,2023-03-25,6688.32,Cigna,30,Charge,6688.32,0.0
+1142,Christine Gomez,2022-05-04,2022-05-18,44933.19,Medicare,14,Charge,44933.19,0.0
+1143,Deborah Warren Dds,2023-05-12,2023-05-14,26932.6,Medicare,2,Charge,26932.6,0.0
+1144,Whitney Smith,2021-01-16,2021-02-15,45222.59,Cigna,30,Charge,45222.59,0.0
+1145,Erik Mason,2022-05-09,2022-05-18,46039.75,Aetna,9,Charge,46039.75,0.0
+1146,Nicholas Stewart,2023-07-27,2023-08-04,40315.47,Blue Cross,8,Charge,40315.47,0.0
+1147,Sheila Adams,2024-01-17,2024-01-22,35845.83,Medicare,5,Charge,35845.83,0.0
+1148,Amy Byrd,2023-01-27,2023-01-31,43520.2,Cigna,4,Charge,43520.2,0.0
+1149,Aaron Goodman,2020-11-11,2020-11-29,30631.13,Blue Cross,18,Charge,30631.13,0.0
+1150,Christopher Gilbert,2023-06-24,2023-07-10,29611.04,Blue Cross,16,Charge,29611.04,0.0
+1151,Michael Montgomery,2023-11-28,2023-12-15,18179.4,Unitedhealthcare,17,Charge,18179.4,0.0
+1152,Courtney Larson,2023-05-16,2023-05-24,20065.36,Cigna,8,Charge,20065.36,0.0
+1153,Christy Schmidt,2023-11-18,2023-12-16,169.02,Medicare,28,Charge,169.02,0.0
+1154,Michael Macdonald,2022-07-25,2022-07-28,33055.94,Blue Cross,3,Charge,33055.94,0.0
+1155,Bobby Hamilton,2021-06-01,2021-06-29,33863.79,Cigna,28,Charge,33863.79,0.0
+1156,James Quinn Md,2021-04-12,2021-04-21,33468.75,Cigna,9,Charge,33468.75,0.0
+1157,Richard Green,2022-07-10,2022-07-29,5413.99,Unitedhealthcare,19,Charge,5413.99,0.0
+1158,Gail Jones,2019-10-02,2019-10-07,32825.42,Unitedhealthcare,5,Charge,32825.42,0.0
+1159,Karina Adams,2021-08-22,2021-09-19,39744.89,Cigna,28,Charge,39744.89,0.0
+1160,Zachary Wyatt Dds,2024-02-18,2024-03-07,40374.19,Blue Cross,18,Charge,40374.19,0.0
+1161,Brett Gutierrez,2024-04-07,2024-04-27,35560.04,Blue Cross,20,Charge,35560.04,0.0
+1162,Jennifer Bennett,2020-10-20,2020-10-23,2270.51,Cigna,3,Charge,2270.51,0.0
+1163,Sean Barton,2019-06-24,2019-07-15,8760.17,Medicare,21,Charge,8760.17,0.0
+1164,Daniel Smith,2019-10-08,2019-11-02,6768.16,Medicare,25,Charge,6768.16,0.0
+1165,Cheryl Figueroa,2022-03-09,2022-04-06,10410.85,Blue Cross,28,Charge,10410.85,0.0
+1166,Bradley Burke,2023-08-29,2023-09-28,40195.47,Unitedhealthcare,30,Charge,40195.47,0.0
+1167,Michael Davis,2020-04-23,2020-05-07,38693.99,Medicare,14,Charge,38693.99,0.0
+1168,Deborah Chapman,2023-04-10,2023-04-26,43013.51,Unitedhealthcare,16,Charge,43013.51,0.0
+1169,Anna Hancock,2023-11-12,2023-12-03,12890.33,Medicare,21,Charge,12890.33,0.0
+1170,Debra Russell,2019-12-16,2019-12-22,37226.24,Blue Cross,6,Charge,37226.24,0.0
+1171,Seth Harris,2024-04-05,2024-04-28,15295.87,Unitedhealthcare,23,Charge,15295.87,0.0
+1172,Veronica Williams,2019-08-16,2019-09-08,42891.7,Blue Cross,23,Charge,42891.7,0.0
+1173,Andrew Santiago,2021-03-31,2021-04-06,36327.52,Medicare,6,Charge,36327.52,0.0
+1174,Ana Davis,2021-05-13,2021-05-18,35963.34,Aetna,5,Charge,35963.34,0.0
+1175,Christopher Gonzalez Jr.,2022-07-19,2022-08-11,40850.07,Unitedhealthcare,23,Charge,40850.07,0.0
+1176,Jill Monroe,2023-12-23,2024-01-10,2409.13,Aetna,18,Charge,2409.13,0.0
+1177,Julie George,2020-02-15,2020-02-20,22289.61,Unitedhealthcare,5,Charge,22289.61,0.0
+1178,Chase Lee,2021-06-25,2021-06-28,10207.83,Medicare,3,Charge,10207.83,0.0
+1179,Nicole Ray,2023-05-02,2023-05-12,2396.69,Medicare,10,Charge,2396.69,0.0
+1180,Belinda Garcia,2021-04-23,2021-05-11,21011.66,Aetna,18,Charge,21011.66,0.0
+1181,Kathryn Hunter,2022-04-08,2022-05-06,47948.26,Unitedhealthcare,28,Charge,47948.26,0.0
+1182,Jonathan Carpenter,2021-03-23,2021-04-19,20425.71,Cigna,27,Charge,20425.71,0.0
+1183,Brian Raymond,2022-03-25,2022-04-05,15592.46,Unitedhealthcare,11,Charge,15592.46,0.0
+1184,Steven Perez,2021-08-26,2021-09-21,42687.58,Medicare,26,Charge,42687.58,0.0
+1185,Virginia Fisher,2022-10-21,2022-11-20,2425.01,Unitedhealthcare,30,Charge,2425.01,0.0
+1186,Mr. Michael Simon Md,2023-11-02,2023-11-06,30721.13,Blue Cross,4,Charge,30721.13,0.0
+1187,Carl Stewart,2020-07-29,2020-08-16,24629.48,Blue Cross,18,Charge,24629.48,0.0
+1188,Sean Brown,2021-06-16,2021-07-09,51354.58,Cigna,23,Charge,51354.58,0.0
+1189,Bryan Reynolds,2023-08-27,2023-08-28,34821.14,Unitedhealthcare,1,Charge,34821.14,0.0
+1190,Victoria Hernandez,2021-06-28,2021-07-02,6798.9,Blue Cross,4,Charge,6798.9,0.0
+1191,Carl Brown,2019-07-29,2019-08-09,45805.1,Blue Cross,11,Charge,45805.1,0.0
+1192,Perry Brown,2020-12-10,2021-01-08,19579.33,Blue Cross,29,Charge,19579.33,0.0
+1193,Karen Briggs,2022-10-25,2022-11-01,9539.26,Blue Cross,7,Charge,9539.26,0.0
+1194,Andrea Anderson,2020-04-24,2020-04-30,31329.48,Unitedhealthcare,6,Charge,31329.48,0.0
+1195,Kelly Finley,2021-02-04,2021-02-14,5525.07,Medicare,10,Charge,5525.07,0.0
+1196,Mr. Franklin Collins,2023-04-07,2023-05-04,44655.54,Blue Cross,27,Charge,44655.54,0.0
+1197,Gina Quinn,2024-04-27,2024-05-26,23704.82,Aetna,29,Charge,23704.82,0.0
+1198,Sarah Craig,2020-08-25,2020-09-15,22454.11,Unitedhealthcare,21,Charge,22454.11,0.0
+1199,Nicole Perry,2020-02-08,2020-02-20,33497.38,Cigna,12,Charge,33497.38,0.0
+1200,Mr. David Pratt,2022-02-19,2022-03-13,11034.37,Unitedhealthcare,22,Charge,11034.37,0.0
+1201,Arthur Gomez,2023-03-26,2023-03-30,48929.15,Unitedhealthcare,4,Charge,48929.15,0.0
+1202,Dr. Amy Tran,2020-01-03,2020-01-09,15426.33,Aetna,6,Charge,15426.33,0.0
+1203,Ralph Griffin,2024-03-06,2024-04-05,39689.83,Unitedhealthcare,30,Charge,39689.83,0.0
+1204,Johnny Wade,2022-08-30,2022-09-10,13811.93,Unitedhealthcare,11,Charge,13811.93,0.0
+1205,Gregory Christensen,2021-12-31,2022-01-01,17563.41,Unitedhealthcare,1,Charge,17563.41,0.0
+1206,Ashley Nguyen,2023-11-28,2023-12-24,32103.46,Aetna,26,Charge,32103.46,0.0
+1207,Patricia Murphy,2023-05-06,2023-05-09,24049.26,Cigna,3,Charge,24049.26,0.0
+1208,Cody Chase,2023-12-31,2024-01-09,28715.88,Unitedhealthcare,9,Charge,28715.88,0.0
+1209,Joshua Hill,2023-11-08,2023-11-29,32842.75,Medicare,21,Charge,32842.75,0.0
+1210,Cody Bradley,2020-05-14,2020-06-10,22530.85,Blue Cross,27,Charge,22530.85,0.0
+1211,David Camacho,2019-05-12,2019-05-19,21520.77,Unitedhealthcare,7,Charge,21520.77,0.0
+1212,Paul Pugh,2020-02-05,2020-02-16,42444.67,Blue Cross,11,Charge,42444.67,0.0
+1213,Aaron Goodman,2020-06-10,2020-07-06,48566.81,Aetna,26,Charge,48566.81,0.0
+1214,Joshua Burnett,2019-11-11,2019-11-17,34099.59,Aetna,6,Charge,34099.59,0.0
+1215,Mr. William Logan,2024-04-22,2024-05-17,46146.82,Unitedhealthcare,25,Charge,46146.82,0.0
+1216,Taylor Wheeler,2021-06-24,2021-07-20,46188.62,Unitedhealthcare,26,Charge,46188.62,0.0
+1217,Michael Nichols,2023-01-06,2023-01-27,17800.8,Unitedhealthcare,21,Charge,17800.8,0.0
+1218,Ronald Davis,2021-03-05,2021-03-30,6957.78,Unitedhealthcare,25,Charge,6957.78,0.0
+1219,Jack Santos,2023-02-26,2023-03-17,2570.48,Aetna,19,Charge,2570.48,0.0
+1220,Philip Smith,2021-08-29,2021-09-19,39897.37,Aetna,21,Charge,39897.37,0.0
+1221,Benjamin Norris,2021-10-24,2021-11-12,16569.36,Cigna,19,Charge,16569.36,0.0
+1222,Tracy Hahn,2022-01-07,2022-01-09,17529.52,Blue Cross,2,Charge,17529.52,0.0
+1223,Felicia Little,2022-01-30,2022-02-14,34967.12,Cigna,15,Charge,34967.12,0.0
+1224,Kayla Smith,2023-05-10,2023-06-04,28654.26,Medicare,25,Charge,28654.26,0.0
+1225,Walter Jennings,2022-01-07,2022-01-14,31225.73,Unitedhealthcare,7,Charge,31225.73,0.0
+1226,Ariel Williams,2022-06-24,2022-07-13,16375.8,Unitedhealthcare,19,Charge,16375.8,0.0
+1227,Karen Duncan,2019-06-25,2019-07-16,35833.53,Aetna,21,Charge,35833.53,0.0
+1228,Erin Petty,2023-01-30,2023-02-19,28144.72,Blue Cross,20,Charge,28144.72,0.0
+1229,Laura Parrish,2022-05-27,2022-06-12,14160.03,Blue Cross,16,Charge,14160.03,0.0
+1230,Tiffany Gardner,2019-05-26,2019-06-22,37425.12,Medicare,27,Charge,37425.12,0.0
+1231,Crystal Gonzalez,2021-10-05,2021-10-16,29473.65,Medicare,11,Charge,29473.65,0.0
+1232,Natalie Green,2019-09-02,2019-09-30,11265.52,Unitedhealthcare,28,Charge,11265.52,0.0
+1233,Nancy Ramirez,2022-12-17,2022-12-20,14680.38,Aetna,3,Charge,14680.38,0.0
+1234,Alyssa Gonzales,2023-08-28,2023-09-16,31588.53,Unitedhealthcare,19,Charge,31588.53,0.0
+1235,Tina Davis,2021-07-18,2021-07-21,15118.95,Blue Cross,3,Charge,15118.95,0.0
+1236,Christina Turner,2019-08-21,2019-09-15,11077.24,Unitedhealthcare,25,Charge,11077.24,0.0
+1237,Seth Hall,2021-08-19,2021-09-10,34968.71,Cigna,22,Charge,34968.71,0.0
+1238,Samantha Crawford,2021-05-20,2021-05-30,2515.96,Cigna,10,Charge,2515.96,0.0
+1239,Brandon Campbell,2024-01-02,2024-02-01,29874.11,Cigna,30,Charge,29874.11,0.0
+1240,Gail Roberts,2023-09-30,2023-10-21,28894.09,Medicare,21,Charge,28894.09,0.0
+1241,James Hernandez,2019-10-28,2019-11-19,19954.13,Cigna,22,Charge,19954.13,0.0
+1242,Jay Hoover,2024-03-25,2024-04-19,21888.47,Cigna,25,Charge,21888.47,0.0
+1243,Jerome Roy,2021-08-07,2021-08-10,44682.94,Cigna,3,Charge,44682.94,0.0
+1244,Jason Barrett,2024-04-19,2024-05-04,2983.43,Blue Cross,15,Charge,2983.43,0.0
+1245,Jeremy West,2021-09-20,2021-10-06,18813.8,Aetna,16,Charge,18813.8,0.0
+1246,Matthew Lamb,2021-10-31,2021-11-13,39895.72,Blue Cross,13,Charge,39895.72,0.0
+1247,Robert Phillips,2024-04-28,2024-05-12,23365.1,Cigna,14,Charge,23365.1,0.0
+1248,Sarah Hinton,2023-04-07,2023-05-04,36633.81,Medicare,27,Charge,36633.81,0.0
+1249,Brenda Lee,2023-01-05,2023-01-25,32336.54,Blue Cross,20,Charge,32336.54,0.0
+1250,Danielle Allen,2023-06-28,2023-06-30,9338.23,Unitedhealthcare,2,Charge,9338.23,0.0
+1251,Andrew Steele,2023-04-11,2023-04-24,16019.05,Unitedhealthcare,13,Charge,16019.05,0.0
+1252,Michael Mason Md,2022-05-14,2022-06-02,17085.92,Aetna,19,Charge,17085.92,0.0
+1253,Andrew Perry,2022-04-05,2022-04-21,26432.96,Blue Cross,16,Charge,26432.96,0.0
+1254,Robert Boyd,2023-12-08,2024-01-07,11872.83,Medicare,30,Charge,11872.83,0.0
+1255,Tina Crawford,2023-05-13,2023-05-25,20270.53,Blue Cross,12,Charge,20270.53,0.0
+1256,Gary Moore,2021-05-20,2021-05-25,25876.43,Aetna,5,Charge,25876.43,0.0
+1257,Austin Foster,2021-01-12,2021-01-22,44614.03,Cigna,10,Charge,44614.03,0.0
+1258,Austin Smith,2023-10-24,2023-10-31,44667.97,Aetna,7,Charge,44667.97,0.0
+1259,Jennifer Bradley,2023-09-14,2023-10-12,21445.37,Medicare,28,Charge,21445.37,0.0
+1260,Carolyn Keller,2023-03-17,2023-04-01,9715.94,Aetna,15,Charge,9715.94,0.0
+1261,Gary Collins,2022-07-12,2022-07-24,20410.12,Unitedhealthcare,12,Charge,20410.12,0.0
+1262,Sandra Miller,2023-12-03,2023-12-30,3086.86,Unitedhealthcare,27,Charge,3086.86,0.0
+1263,Brianna Williams,2020-03-15,2020-04-13,34676.27,Unitedhealthcare,29,Charge,34676.27,0.0
+1264,Bruce Kim,2021-08-25,2021-09-13,44785.27,Unitedhealthcare,19,Charge,44785.27,0.0
+1265,Donald White,2020-08-19,2020-08-28,14559.33,Blue Cross,9,Charge,14559.33,0.0
+1266,Mark Ryan,2019-10-04,2019-10-14,29129.22,Aetna,10,Charge,29129.22,0.0
+1267,Casey Parker,2023-10-10,2023-10-15,4085.81,Medicare,5,Charge,4085.81,0.0
+1268,Ryan Patterson,2024-01-08,2024-01-16,11858.0,Blue Cross,8,Charge,11858.0,0.0
+1269,Theodore Martin,2023-11-10,2023-11-12,40746.28,Aetna,2,Charge,40746.28,0.0
+1270,Maria Haley,2021-09-12,2021-09-26,51396.76,Aetna,14,Charge,51396.76,0.0
+1271,Jason Sanders,2019-11-01,2019-11-15,6981.47,Blue Cross,14,Charge,6981.47,0.0
+1272,Jorge Singleton,2022-09-30,2022-10-03,41322.63,Unitedhealthcare,3,Charge,41322.63,0.0
+1273,Thomas Kramer,2021-07-20,2021-07-26,16803.22,Aetna,6,Charge,16803.22,0.0
+1274,Elizabeth James,2021-01-13,2021-01-24,40333.78,Unitedhealthcare,11,Charge,40333.78,0.0
+1275,Brett Cobb,2022-11-10,2022-11-29,36078.39,Blue Cross,19,Charge,36078.39,0.0
+1276,Brett Gallegos,2024-04-03,2024-04-09,22715.01,Aetna,6,Charge,22715.01,0.0
+1277,Lisa Dean,2020-07-26,2020-08-08,23061.35,Medicare,13,Charge,23061.35,0.0
+1278,Curtis Diaz,2020-05-30,2020-06-07,3376.18,Cigna,8,Charge,3376.18,0.0
+1279,Alexander Morgan,2019-09-26,2019-10-25,20807.4,Unitedhealthcare,29,Charge,20807.4,0.0
+1280,Stacy Wright,2022-05-01,2022-05-27,11011.07,Medicare,26,Charge,11011.07,0.0
+1281,Brian Mcdaniel,2019-05-09,2019-05-13,25359.41,Medicare,4,Charge,25359.41,0.0
+1282,Samuel Barton,2022-12-10,2022-12-26,47563.51,Blue Cross,16,Charge,47563.51,0.0
+1283,Tommy Farrell,2022-03-06,2022-03-08,20714.35,Blue Cross,2,Charge,20714.35,0.0
+1284,Thomas Hamilton,2021-05-22,2021-05-23,12242.33,Blue Cross,1,Charge,12242.33,0.0
+1285,Joan Glover,2021-10-09,2021-10-31,47122.78,Aetna,22,Charge,47122.78,0.0
+1286,Dr. Julia Watson,2020-02-22,2020-03-07,4208.71,Aetna,14,Charge,4208.71,0.0
+1287,Chelsea Reed,2023-03-24,2023-03-25,20921.65,Medicare,1,Charge,20921.65,0.0
+1288,Jason Romero,2024-05-03,2024-05-06,9472.9,Medicare,3,Charge,9472.9,0.0
+1289,Alexandra Carlson,2023-06-12,2023-06-20,7864.79,Medicare,8,Charge,7864.79,0.0
+1290,Maria Dorsey,2021-11-03,2021-11-27,29688.36,Medicare,24,Charge,29688.36,0.0
+1291,Joy Mack,2020-02-29,2020-03-06,47810.72,Cigna,6,Charge,47810.72,0.0
+1292,Kimberly Haney,2019-10-10,2019-10-28,14170.94,Unitedhealthcare,18,Charge,14170.94,0.0
+1293,Donald Matthews,2023-01-01,2023-01-29,29345.88,Cigna,28,Charge,29345.88,0.0
+1294,Joshua Meyers,2020-08-14,2020-08-17,19217.72,Blue Cross,3,Charge,19217.72,0.0
+1295,Sabrina Miller,2022-11-14,2022-12-03,42816.26,Blue Cross,19,Charge,42816.26,0.0
+1296,Melissa Montgomery,2022-08-02,2022-08-17,18047.55,Medicare,15,Charge,18047.55,0.0
+1297,Reginald Johnson,2023-10-27,2023-11-20,14472.1,Aetna,24,Charge,14472.1,0.0
+1298,Amy Nguyen,2021-01-04,2021-01-30,47202.94,Blue Cross,26,Charge,47202.94,0.0
+1299,Scott Dalton,2022-01-14,2022-01-16,6293.25,Cigna,2,Charge,6293.25,0.0
+1300,Frank Mendez,2019-06-26,2019-07-03,33004.57,Blue Cross,7,Charge,33004.57,0.0
+1301,Dawn Lutz,2023-08-31,2023-09-16,29190.79,Aetna,16,Charge,29190.79,0.0
+1302,James Miller,2019-12-26,2020-01-18,13366.95,Medicare,23,Charge,13366.95,0.0
+1303,Gregory Shannon,2019-07-07,2019-08-04,3503.11,Cigna,28,Charge,3503.11,0.0
+1304,Dale Russell,2020-02-24,2020-03-05,15845.21,Unitedhealthcare,10,Charge,15845.21,0.0
+1305,Albert Walters,2019-05-11,2019-06-09,4699.31,Medicare,29,Charge,4699.31,0.0
+1306,Kimberly Ferrell,2020-11-16,2020-12-02,35841.24,Blue Cross,16,Charge,35841.24,0.0
+1307,Erica Peters,2020-07-03,2020-07-26,4903.13,Medicare,23,Charge,4903.13,0.0
+1308,Barbara Poole,2020-08-20,2020-08-27,1914.65,Unitedhealthcare,7,Charge,1914.65,0.0
+1309,Erin Rose,2021-01-09,2021-01-27,41535.52,Blue Cross,18,Charge,41535.52,0.0
+1310,Erik Walker,2023-10-02,2023-10-25,31443.08,Unitedhealthcare,23,Charge,31443.08,0.0
+1311,Alexandria Williams,2021-04-13,2021-04-23,47504.71,Cigna,10,Charge,47504.71,0.0
+1312,Mary Ramos,2020-03-17,2020-03-29,40558.09,Blue Cross,12,Charge,40558.09,0.0
+1313,John Johnson,2022-08-27,2022-09-18,21377.0,Aetna,22,Charge,21377.0,0.0
+1314,Gregory Frederick,2021-01-25,2021-02-12,16600.48,Unitedhealthcare,18,Charge,16600.48,0.0
+1315,Luis Lopez,2021-01-25,2021-02-03,8807.93,Medicare,9,Charge,8807.93,0.0
+1316,Anita Warren,2023-01-25,2023-02-22,20081.95,Blue Cross,28,Charge,20081.95,0.0
+1317,Tasha Dawson,2019-09-16,2019-10-08,29903.72,Unitedhealthcare,22,Charge,29903.72,0.0
+1318,Michael Douglas,2024-03-10,2024-03-11,8207.19,Unitedhealthcare,1,Charge,8207.19,0.0
+1319,Tammy Merritt,2022-12-04,2022-12-14,8230.66,Blue Cross,10,Charge,8230.66,0.0
+1320,Elizabeth Reed,2022-12-05,2022-12-25,8572.07,Unitedhealthcare,20,Charge,8572.07,0.0
+1321,Mr. Austin Maldonado,2020-01-21,2020-01-27,29229.79,Blue Cross,6,Charge,29229.79,0.0
+1322,Kathleen Green,2019-06-30,2019-07-17,45734.35,Unitedhealthcare,17,Charge,45734.35,0.0
+1323,Jody Shaw,2021-06-14,2021-07-04,4795.25,Cigna,20,Charge,4795.25,0.0
+1324,Jerome Jordan,2020-05-31,2020-06-03,42496.77,Aetna,3,Charge,42496.77,0.0
+1325,Alexandra Collins,2019-09-30,2019-10-15,34614.65,Cigna,15,Charge,34614.65,0.0
+1326,Ryan Tran,2023-12-30,2024-01-23,41503.86,Medicare,24,Charge,41503.86,0.0
+1327,William Allen,2021-10-25,2021-11-11,16231.27,Aetna,17,Charge,16231.27,0.0
+1328,Daniel Dean,2022-12-09,2022-12-16,3038.11,Cigna,7,Charge,3038.11,0.0
+1329,John Espinoza,2023-01-06,2023-01-13,28972.14,Unitedhealthcare,7,Charge,28972.14,0.0
+1330,Denise Coleman,2023-09-28,2023-10-08,24821.52,Aetna,10,Charge,24821.52,0.0
+1331,Tammy Hernandez,2019-11-17,2019-12-08,24010.11,Medicare,21,Charge,24010.11,0.0
+1332,Sean Bradley,2023-07-22,2023-07-25,13905.2,Blue Cross,3,Charge,13905.2,0.0
+1333,Shelby Martinez,2023-09-21,2023-10-18,8361.72,Blue Cross,27,Charge,8361.72,0.0
+1334,Antonio Jenkins,2023-07-16,2023-07-19,17139.19,Unitedhealthcare,3,Charge,17139.19,0.0
+1335,James Curtis,2021-11-18,2021-12-04,10974.88,Blue Cross,16,Charge,10974.88,0.0
+1336,Julie Young,2019-10-08,2019-11-02,16450.85,Cigna,25,Charge,16450.85,0.0
+1337,Raymond Nelson,2021-08-05,2021-08-31,7109.58,Medicare,26,Charge,7109.58,0.0
+1338,Jill Smith,2020-03-04,2020-03-12,43558.33,Cigna,8,Charge,43558.33,0.0
+1339,Adrian Mcbride,2022-05-25,2022-05-31,49224.12,Blue Cross,6,Charge,49224.12,0.0
+1340,Jeffrey Farley,2021-09-07,2021-09-20,8893.81,Cigna,13,Charge,8893.81,0.0
+1341,Breanna Garcia,2023-10-07,2023-10-27,4275.17,Unitedhealthcare,20,Charge,4275.17,0.0
+1342,Amy Dyer,2021-10-10,2021-10-31,1130.06,Unitedhealthcare,21,Charge,1130.06,0.0
+1343,Kristen Garcia,2021-07-28,2021-08-22,33594.82,Cigna,25,Charge,33594.82,0.0
+1344,Mr. Gregory Jordan,2023-12-02,2023-12-18,21859.54,Cigna,16,Charge,21859.54,0.0
+1345,Jennifer Morgan,2022-12-25,2023-01-16,46028.3,Unitedhealthcare,22,Charge,46028.3,0.0
+1346,Alexandria Stephens,2021-02-24,2021-03-13,41526.41,Aetna,17,Charge,41526.41,0.0
+1347,Dr. Jordan Hartman,2021-10-20,2021-10-21,17952.74,Blue Cross,1,Charge,17952.74,0.0
+1348,Elizabeth Mcgee,2021-08-19,2021-08-22,25450.46,Unitedhealthcare,3,Charge,25450.46,0.0
+1349,Andrew Johnson,2022-02-26,2022-03-15,15192.49,Aetna,17,Charge,15192.49,0.0
+1350,Sharon Schmidt,2020-07-15,2020-08-12,38641.81,Cigna,28,Charge,38641.81,0.0
+1351,Michael Phillips,2022-09-17,2022-10-07,11204.04,Blue Cross,20,Charge,11204.04,0.0
+1352,Jennifer Bennett,2023-12-10,2023-12-19,28971.65,Medicare,9,Charge,28971.65,0.0
+1353,Charles Meyers,2022-03-02,2022-03-20,20408.8,Unitedhealthcare,18,Charge,20408.8,0.0
+1354,Jonathan Baker,2020-06-13,2020-06-15,31267.51,Unitedhealthcare,2,Charge,31267.51,0.0
+1355,Lisa Holder,2023-05-11,2023-05-25,4611.51,Medicare,14,Charge,4611.51,0.0
+1356,Nicole Smith,2019-10-13,2019-11-04,30870.6,Medicare,22,Charge,30870.6,0.0
+1357,Kristen Copeland,2023-07-12,2023-07-26,4543.0,Medicare,14,Charge,4543.0,0.0
+1358,Kathy Morales,2022-11-04,2022-11-05,11681.85,Blue Cross,1,Charge,11681.85,0.0
+1359,Randall Fitzgerald,2023-02-15,2023-03-14,33989.54,Aetna,27,Charge,33989.54,0.0
+1360,Monique Alexander,2021-02-27,2021-03-19,29653.02,Medicare,20,Charge,29653.02,0.0
+1361,Heidi Harmon,2020-05-10,2020-06-01,45342.05,Cigna,22,Charge,45342.05,0.0
+1362,Brian Johns,2023-02-07,2023-02-18,3088.71,Blue Cross,11,Charge,3088.71,0.0
+1363,Ryan Wolfe,2022-09-21,2022-09-25,46812.0,Aetna,4,Charge,46812.0,0.0
+1364,Robin Lopez,2020-05-30,2020-06-24,37484.95,Blue Cross,25,Charge,37484.95,0.0
+1365,Debra Downs,2019-06-06,2019-06-08,7921.66,Aetna,2,Charge,7921.66,0.0
+1366,Benjamin Townsend,2020-08-20,2020-09-06,32227.91,Medicare,17,Charge,32227.91,0.0
+1367,Maurice Boone,2023-09-01,2023-09-10,13310.82,Aetna,9,Charge,13310.82,0.0
+1368,Brian Mayer,2021-02-15,2021-02-24,17860.21,Aetna,9,Charge,17860.21,0.0
+1369,Tracy Hammond,2022-05-25,2022-05-28,11343.92,Blue Cross,3,Charge,11343.92,0.0
+1370,Matthew Roberts,2022-08-29,2022-08-30,2231.59,Cigna,1,Charge,2231.59,0.0
+1371,Richard West,2020-02-08,2020-02-28,21432.18,Unitedhealthcare,20,Charge,21432.18,0.0
+1372,Kristine Montoya,2020-04-14,2020-04-15,16165.16,Cigna,1,Charge,16165.16,0.0
+1373,Eric Mack,2023-06-30,2023-07-08,24028.51,Medicare,8,Charge,24028.51,0.0
+1374,Gary Adkins,2021-08-31,2021-09-02,50506.63,Blue Cross,2,Charge,50506.63,0.0
+1375,Christopher Russell,2022-11-08,2022-11-20,41036.37,Cigna,12,Charge,41036.37,0.0
+1376,Nicole Pollard,2024-02-26,2024-03-04,5101.75,Blue Cross,7,Charge,5101.75,0.0
+1377,Amber Rodriguez,2020-04-10,2020-04-22,15404.13,Cigna,12,Charge,15404.13,0.0
+1378,Lisa Thompson,2023-01-05,2023-01-31,47125.14,Medicare,26,Charge,47125.14,0.0
+1379,Daniel Huang,2020-08-19,2020-08-26,34965.19,Unitedhealthcare,7,Charge,34965.19,0.0
+1380,Kelly Simon,2020-11-11,2020-11-26,22466.89,Medicare,15,Charge,22466.89,0.0
+1381,Mr. Michael Lee,2022-08-03,2022-08-14,24186.81,Unitedhealthcare,11,Charge,24186.81,0.0
+1382,John Stewart,2022-01-13,2022-01-27,18863.55,Blue Cross,14,Charge,18863.55,0.0
+1383,Karen Gonzalez,2020-09-14,2020-09-28,24491.19,Medicare,14,Charge,24491.19,0.0
+1384,Curtis Hurst,2024-04-17,2024-05-03,38397.83,Cigna,16,Charge,38397.83,0.0
+1385,Kevin Cobb,2019-08-08,2019-08-26,5020.54,Cigna,18,Charge,5020.54,0.0
+1386,Gregory Henderson,2019-05-30,2019-06-21,49579.49,Cigna,22,Charge,49579.49,0.0
+1387,Samuel Humphrey,2023-07-19,2023-08-04,34698.29,Cigna,16,Charge,34698.29,0.0
+1388,Jessica Medina,2020-05-05,2020-05-16,38753.82,Medicare,11,Charge,38753.82,0.0
+1389,Riley Stanley,2022-10-24,2022-11-17,32656.77,Aetna,24,Charge,32656.77,0.0
+1390,Jennifer Taylor,2019-08-17,2019-08-19,38582.51,Medicare,2,Charge,38582.51,0.0
+1391,Julie Buck,2022-05-04,2022-05-20,20433.96,Medicare,16,Charge,20433.96,0.0
+1392,Amanda Cruz,2022-09-16,2022-10-09,49095.71,Medicare,23,Charge,49095.71,0.0
+1393,Chad Morgan,2021-09-18,2021-09-19,43000.47,Unitedhealthcare,1,Charge,43000.47,0.0
+1394,Richard Tran,2023-12-02,2023-12-31,21496.36,Unitedhealthcare,29,Charge,21496.36,0.0
+1395,Victoria Durham,2020-06-21,2020-06-27,46057.54,Unitedhealthcare,6,Charge,46057.54,0.0
+1396,Jessica Cox,2022-09-24,2022-09-30,44808.09,Unitedhealthcare,6,Charge,44808.09,0.0
+1397,Amy Fowler,2022-04-22,2022-05-04,37516.1,Unitedhealthcare,12,Charge,37516.1,0.0
+1398,Cody Wilson,2020-08-01,2020-08-04,8385.12,Unitedhealthcare,3,Charge,8385.12,0.0
+1399,Patricia Bowman,2023-08-21,2023-08-22,14003.26,Aetna,1,Charge,14003.26,0.0
+1400,Katelyn Case,2022-09-28,2022-10-26,30935.64,Blue Cross,28,Charge,30935.64,0.0
+1401,Stuart Hernandez,2023-05-12,2023-06-11,32270.62,Medicare,30,Charge,32270.62,0.0
+1402,Curtis Hill,2022-08-07,2022-09-06,24282.46,Cigna,30,Charge,24282.46,0.0
+1403,Melvin Cross,2021-08-08,2021-09-03,14098.32,Blue Cross,26,Charge,14098.32,0.0
+1404,Vincent Bass,2022-08-04,2022-08-19,10749.77,Medicare,15,Charge,10749.77,0.0
+1405,Taylor Lang,2020-09-13,2020-10-10,15749.66,Blue Cross,27,Charge,15749.66,0.0
+1406,Kevin Garcia,2022-10-24,2022-11-02,30359.82,Aetna,9,Charge,30359.82,0.0
+1407,Michael Nicholson,2021-03-25,2021-04-23,13284.49,Blue Cross,29,Charge,13284.49,0.0
+1408,Valerie Jones,2019-08-29,2019-09-18,32235.04,Cigna,20,Charge,32235.04,0.0
+1409,Lindsay Nelson,2020-12-19,2020-12-25,33520.74,Blue Cross,6,Charge,33520.74,0.0
+1410,Scott Gilbert,2020-05-22,2020-06-10,32401.7,Medicare,19,Charge,32401.7,0.0
+1411,Christopher Brown,2022-05-08,2022-05-28,19730.64,Cigna,20,Charge,19730.64,0.0
+1412,David Gregory,2020-07-22,2020-08-03,37056.31,Unitedhealthcare,12,Charge,37056.31,0.0
+1413,Christopher Lam,2022-12-15,2022-12-27,50234.24,Medicare,12,Charge,50234.24,0.0
+1414,Eric Carter,2020-11-03,2020-11-22,48431.43,Aetna,19,Charge,48431.43,0.0
+1415,Elizabeth Spence,2020-04-09,2020-04-17,18170.9,Cigna,8,Charge,18170.9,0.0
+1416,Candace Smith,2020-01-19,2020-02-05,35517.27,Unitedhealthcare,17,Charge,35517.27,0.0
+1417,Alexis Lopez,2022-12-04,2022-12-21,21695.89,Aetna,17,Charge,21695.89,0.0
+1418,Richard Ward,2022-11-29,2022-12-22,3745.45,Cigna,23,Charge,3745.45,0.0
+1419,Amber Jones,2024-03-08,2024-04-05,35617.81,Blue Cross,28,Charge,35617.81,0.0
+1420,Mariah Oliver,2019-10-26,2019-11-18,8687.89,Cigna,23,Charge,8687.89,0.0
+1421,Donald Gardner,2023-07-08,2023-07-16,13683.95,Unitedhealthcare,8,Charge,13683.95,0.0
+1422,Joseph Butler,2019-12-03,2019-12-05,39882.58,Unitedhealthcare,2,Charge,39882.58,0.0
+1423,Kevin Ochoa,2020-02-07,2020-02-11,47717.14,Unitedhealthcare,4,Charge,47717.14,0.0
+1424,Kelly Mcdonald,2020-03-06,2020-03-07,44923.19,Cigna,1,Charge,44923.19,0.0
+1425,Aaron Stuart,2023-07-30,2023-08-01,21898.96,Medicare,2,Charge,21898.96,0.0
+1426,Tammy Williams,2024-01-05,2024-01-28,3588.93,Blue Cross,23,Charge,3588.93,0.0
+1427,Catherine Lawrence,2021-03-20,2021-04-05,46059.93,Cigna,16,Charge,46059.93,0.0
+1428,Heidi Gonzales,2020-10-12,2020-11-03,41369.92,Medicare,22,Charge,41369.92,0.0
+1429,Brent Taylor,2021-05-19,2021-05-24,4005.7,Blue Cross,5,Charge,4005.7,0.0
+1430,Theresa White,2022-04-09,2022-04-21,10684.93,Blue Cross,12,Charge,10684.93,0.0
+1431,Daniel Byrd,2019-08-02,2019-08-21,42439.44,Cigna,19,Charge,42439.44,0.0
+1432,Danielle Cruz Dvm,2023-03-24,2023-04-22,27225.25,Medicare,29,Charge,27225.25,0.0
+1433,Heather Petersen,2022-02-09,2022-03-01,9596.09,Blue Cross,20,Charge,9596.09,0.0
+1434,Diana Gross,2024-03-26,2024-04-18,49611.46,Cigna,23,Charge,49611.46,0.0
+1435,Brenda Browning,2023-05-05,2023-05-11,34849.85,Cigna,6,Charge,34849.85,0.0
+1436,Bryan Mendoza,2023-09-09,2023-10-07,1880.91,Aetna,28,Charge,1880.91,0.0
+1437,Jordan Boyd,2022-01-14,2022-02-04,32764.47,Unitedhealthcare,21,Charge,32764.47,0.0
+1438,Amanda Cox,2023-12-20,2023-12-26,10715.51,Unitedhealthcare,6,Charge,10715.51,0.0
+1439,Tiffany Benjamin,2022-01-12,2022-02-08,48094.25,Medicare,27,Charge,48094.25,0.0
+1440,Kathy Olson,2021-03-10,2021-03-23,1248.84,Aetna,13,Charge,1248.84,0.0
+1441,William Matthews,2022-01-27,2022-02-23,18329.66,Cigna,27,Charge,18329.66,0.0
+1442,Matthew Higgins,2023-12-03,2023-12-24,33310.61,Medicare,21,Charge,33310.61,0.0
+1443,Christina Douglas,2019-07-14,2019-08-04,43655.03,Cigna,21,Charge,43655.03,0.0
+1444,Karen Watkins,2019-05-21,2019-05-25,17107.74,Blue Cross,4,Charge,17107.74,0.0
+1445,Melanie Charles Dvm,2020-02-27,2020-03-10,45441.79,Aetna,12,Charge,45441.79,0.0
+1446,Hayley Garcia,2023-09-15,2023-10-03,32521.06,Medicare,18,Charge,32521.06,0.0
+1447,Marissa Jones,2021-01-23,2021-02-03,48015.58,Cigna,11,Charge,48015.58,0.0
+1448,John Edwards,2020-07-10,2020-08-01,17938.89,Cigna,22,Charge,17938.89,0.0
+1449,Mrs. Carla Bonilla,2022-01-09,2022-01-24,39646.02,Aetna,15,Charge,39646.02,0.0
+1450,Charles Briggs,2021-07-25,2021-07-28,36671.4,Unitedhealthcare,3,Charge,36671.4,0.0
+1451,John Luna,2021-02-15,2021-03-01,34777.94,Cigna,14,Charge,34777.94,0.0
+1452,Joseph Cruz,2019-12-01,2019-12-30,19551.83,Aetna,29,Charge,19551.83,0.0
+1453,Derek Smith,2021-07-04,2021-07-25,7241.31,Medicare,21,Charge,7241.31,0.0
+1454,Deborah Schroeder,2023-06-22,2023-07-19,21834.31,Unitedhealthcare,27,Charge,21834.31,0.0
+1455,Matthew White,2020-02-06,2020-02-11,40213.16,Unitedhealthcare,5,Charge,40213.16,0.0
+1456,Adam Marquez,2021-02-19,2021-03-02,35156.94,Cigna,11,Charge,35156.94,0.0
+1457,Steven Stevens,2020-02-21,2020-03-08,46996.4,Blue Cross,16,Charge,46996.4,0.0
+1458,Mrs. Amy Wise,2024-03-26,2024-04-03,5957.19,Unitedhealthcare,8,Charge,5957.19,0.0
+1459,Rebecca Jenkins,2021-09-24,2021-10-18,25092.55,Blue Cross,24,Charge,25092.55,0.0
+1460,Kevin Thomas,2023-12-10,2023-12-25,36334.23,Medicare,15,Charge,36334.23,0.0
+1461,Dustin Guzman,2021-05-21,2021-05-31,5297.67,Unitedhealthcare,10,Charge,5297.67,0.0
+1462,Laura Copeland,2019-08-27,2019-09-07,31006.67,Cigna,11,Charge,31006.67,0.0
+1463,Carolyn Manning,2022-08-06,2022-08-20,13470.03,Cigna,14,Charge,13470.03,0.0
+1464,Scott Nelson,2023-01-21,2023-01-22,13362.76,Cigna,1,Charge,13362.76,0.0
+1465,Kim Morgan,2020-09-14,2020-09-30,40326.86,Blue Cross,16,Charge,40326.86,0.0
+1466,Michael Christian,2019-11-29,2019-12-10,20310.43,Aetna,11,Charge,20310.43,0.0
+1467,Edward Ramirez,2023-02-03,2023-02-25,34260.47,Unitedhealthcare,22,Charge,34260.47,0.0
+1468,Erin Rios,2020-09-18,2020-09-25,37349.15,Medicare,7,Charge,37349.15,0.0
+1469,Megan White,2021-08-01,2021-08-26,25962.98,Medicare,25,Charge,25962.98,0.0
+1470,Shawn Diaz,2021-10-18,2021-10-24,17896.82,Aetna,6,Charge,17896.82,0.0
+1471,Lisa Perry,2022-04-26,2022-05-10,9431.12,Cigna,14,Charge,9431.12,0.0
+1472,Amy Ellis,2021-07-20,2021-08-02,8626.79,Cigna,13,Charge,8626.79,0.0
+1473,Sarah Peterson,2019-11-08,2019-11-18,15558.25,Unitedhealthcare,10,Charge,15558.25,0.0
+1474,Edward Foster,2023-06-10,2023-06-26,31631.46,Blue Cross,16,Charge,31631.46,0.0
+1475,Matthew Young,2023-08-12,2023-09-01,39909.9,Cigna,20,Charge,39909.9,0.0
+1476,Rebecca Garcia,2022-02-28,2022-03-03,41520.59,Medicare,3,Charge,41520.59,0.0
+1477,Alexis Johnson,2022-03-22,2022-04-18,24313.96,Unitedhealthcare,27,Charge,24313.96,0.0
+1478,David Smith,2020-03-30,2020-04-14,5699.87,Aetna,15,Charge,5699.87,0.0
+1479,Tiffany Ward,2023-01-14,2023-02-12,40108.83,Aetna,29,Charge,40108.83,0.0
+1480,Jamie Haynes,2023-06-21,2023-07-09,36156.67,Blue Cross,18,Charge,36156.67,0.0
+1481,Jonathan Soto,2020-04-11,2020-05-07,34723.99,Medicare,26,Charge,34723.99,0.0
+1482,April Ford,2019-08-21,2019-09-14,4468.64,Unitedhealthcare,24,Charge,4468.64,0.0
+1483,David Burton,2021-10-27,2021-11-20,21783.74,Unitedhealthcare,24,Charge,21783.74,0.0
+1484,Kimberly Clark,2019-11-27,2019-12-18,49587.47,Blue Cross,21,Charge,49587.47,0.0
+1485,Brandi Wagner,2022-03-29,2022-04-23,33625.46,Blue Cross,25,Charge,33625.46,0.0
+1486,Mr. Kenneth Williams Dds,2023-03-20,2023-04-09,47237.69,Unitedhealthcare,20,Charge,47237.69,0.0
+1487,Miss Olivia Petty Md,2020-06-27,2020-06-29,31212.57,Aetna,2,Charge,31212.57,0.0
+1488,Christopher Robertson,2023-06-26,2023-06-29,36848.83,Unitedhealthcare,3,Charge,36848.83,0.0
+1489,Michael Brown,2021-07-26,2021-08-02,6575.94,Unitedhealthcare,7,Charge,6575.94,0.0
+1490,James Curry,2022-10-17,2022-11-09,21914.03,Cigna,23,Charge,21914.03,0.0
+1491,Matthew Payne,2022-06-28,2022-07-10,36144.21,Medicare,12,Charge,36144.21,0.0
+1492,Taylor Walker,2023-07-02,2023-07-15,11651.08,Unitedhealthcare,13,Charge,11651.08,0.0
+1493,Julie Steele,2022-08-19,2022-08-22,10272.1,Aetna,3,Charge,10272.1,0.0
+1494,Pamela Baker,2020-02-21,2020-03-16,31411.97,Blue Cross,24,Charge,31411.97,0.0
+1495,Yvette Mcconnell,2019-07-04,2019-08-03,26112.28,Medicare,30,Charge,26112.28,0.0
+1496,Sara Williams,2022-06-13,2022-06-20,50420.52,Blue Cross,7,Charge,50420.52,0.0
+1497,Yolanda Hall,2024-03-15,2024-03-30,5623.41,Unitedhealthcare,15,Charge,5623.41,0.0
+1498,Kelsey James,2022-09-03,2022-09-18,31737.55,Aetna,15,Charge,31737.55,0.0
+1499,Mallory Cordova,2022-09-19,2022-10-01,26063.44,Cigna,12,Charge,26063.44,0.0
+1500,Glenn Cook,2020-12-19,2021-01-10,15453.67,Unitedhealthcare,22,Charge,15453.67,0.0
+1501,Brianna Tate,2022-04-11,2022-04-26,37592.95,Cigna,15,Charge,37592.95,0.0
+1502,Donna Wright,2022-05-04,2022-05-18,41838.22,Medicare,14,Charge,41838.22,0.0
+1503,Dr. Stacy Simpson,2020-03-24,2020-04-06,37613.32,Aetna,13,Charge,37613.32,0.0
+1504,Jerome Jenkins,2020-05-16,2020-05-25,32697.19,Aetna,9,Charge,32697.19,0.0
+1505,Amanda Vasquez,2020-12-03,2020-12-22,44697.1,Medicare,19,Charge,44697.1,0.0
+1506,Mitchell Wells,2019-06-08,2019-06-30,32273.13,Cigna,22,Charge,32273.13,0.0
+1507,Eric Carney,2020-08-26,2020-08-29,9230.72,Unitedhealthcare,3,Charge,9230.72,0.0
+1508,Valerie Marquez,2023-08-09,2023-08-27,24688.31,Unitedhealthcare,18,Charge,24688.31,0.0
+1509,Robin Ortiz,2022-05-01,2022-05-20,13330.27,Cigna,19,Charge,13330.27,0.0
+1510,Angela Campbell,2020-04-06,2020-04-24,30313.16,Aetna,18,Charge,30313.16,0.0
+1511,Michael Lee,2020-08-06,2020-08-24,34142.19,Cigna,18,Charge,34142.19,0.0
+1512,Theresa Waters,2020-07-24,2020-08-12,28625.23,Blue Cross,19,Charge,28625.23,0.0
+1513,Paul Paul,2024-04-01,2024-04-08,40782.44,Unitedhealthcare,7,Charge,40782.44,0.0
+1514,Joshua Turner,2020-12-31,2021-01-02,11439.83,Blue Cross,2,Charge,11439.83,0.0
+1515,Thomas Rowe,2019-07-11,2019-08-06,32503.3,Unitedhealthcare,26,Charge,32503.3,0.0
+1516,Jessica Malone,2019-12-31,2020-01-28,27812.67,Aetna,28,Charge,27812.67,0.0
+1517,Stephanie Petty,2023-04-10,2023-04-16,16142.98,Medicare,6,Charge,16142.98,0.0
+1518,Anthony Moreno,2020-10-18,2020-10-28,16958.23,Unitedhealthcare,10,Charge,16958.23,0.0
+1519,Arthur York,2022-03-01,2022-03-23,3925.84,Blue Cross,22,Charge,3925.84,0.0
+1520,Cassandra Williams,2021-03-09,2021-04-06,40446.09,Cigna,28,Charge,40446.09,0.0
+1521,Nicholas Hernandez,2019-05-10,2019-06-08,34444.12,Cigna,29,Charge,34444.12,0.0
+1522,Jesse Thomas,2020-02-11,2020-02-23,36600.14,Aetna,12,Charge,36600.14,0.0
+1523,Gregory Phillips,2023-07-03,2023-07-12,15229.69,Blue Cross,9,Charge,15229.69,0.0
+1524,Jessica Johnson Phd,2023-06-16,2023-07-14,9367.02,Blue Cross,28,Charge,9367.02,0.0
+1525,Mr. Richard Ferrell,2022-06-29,2022-07-11,40721.46,Cigna,12,Charge,40721.46,0.0
+1526,April Gomez,2022-04-22,2022-04-24,6812.17,Blue Cross,2,Charge,6812.17,0.0
+1527,Anthony Rivera,2019-06-20,2019-07-17,40744.69,Medicare,27,Charge,40744.69,0.0
+1528,Nathan Campbell,2020-07-27,2020-08-26,12582.58,Aetna,30,Charge,12582.58,0.0
+1529,Christopher Bishop,2019-06-03,2019-07-01,48414.66,Aetna,28,Charge,48414.66,0.0
+1530,Joseph Jacobs,2021-10-09,2021-10-23,34340.82,Blue Cross,14,Charge,34340.82,0.0
+1531,Lori Price,2022-07-07,2022-08-04,39109.32,Cigna,28,Charge,39109.32,0.0
+1532,Elijah Hanson,2019-09-09,2019-09-25,2888.5,Unitedhealthcare,16,Charge,2888.5,0.0
+1533,Michelle Wallace,2022-09-11,2022-09-16,45259.85,Blue Cross,5,Charge,45259.85,0.0
+1534,Linda Lopez,2020-02-03,2020-02-21,5036.92,Blue Cross,18,Charge,5036.92,0.0
+1535,Stephen Obrien,2019-09-22,2019-09-29,46052.97,Unitedhealthcare,7,Charge,46052.97,0.0
+1536,Mark Nicholson,2020-10-28,2020-11-16,18808.62,Blue Cross,19,Charge,18808.62,0.0
+1537,Paul Brennan,2022-06-02,2022-06-26,45359.24,Blue Cross,24,Charge,45359.24,0.0
+1538,Erin Patel,2023-04-17,2023-05-11,12506.45,Unitedhealthcare,24,Charge,12506.45,0.0
+1539,Emily Walker,2023-04-04,2023-04-09,46561.99,Blue Cross,5,Charge,46561.99,0.0
+1540,Gabrielle Montoya,2021-02-04,2021-02-16,12987.18,Medicare,12,Charge,12987.18,0.0
+1541,Noah Roberts,2022-02-20,2022-03-01,40052.41,Medicare,9,Charge,40052.41,0.0
+1542,Joseph Christian,2020-12-22,2020-12-27,45739.36,Medicare,5,Charge,45739.36,0.0
+1543,Theresa Mitchell,2021-07-11,2021-08-01,19081.96,Unitedhealthcare,21,Charge,19081.96,0.0
+1544,Samantha Gonzales,2022-04-08,2022-04-24,42062.26,Cigna,16,Charge,42062.26,0.0
+1545,Laura Webb,2023-09-24,2023-10-11,18948.66,Cigna,17,Charge,18948.66,0.0
+1546,Carlos Trevino,2022-11-27,2022-12-18,36000.7,Aetna,21,Charge,36000.7,0.0
+1547,Katrina Martin,2021-01-01,2021-01-27,22673.15,Blue Cross,26,Charge,22673.15,0.0
+1548,Matthew Garcia,2020-02-26,2020-03-16,15688.36,Aetna,19,Charge,15688.36,0.0
+1549,Stephanie Lee,2021-10-18,2021-10-23,19229.52,Cigna,5,Charge,19229.52,0.0
+1550,Jodi Lara,2022-01-12,2022-01-29,30297.64,Aetna,17,Charge,30297.64,0.0
+1551,Alexandra Vega,2020-08-06,2020-09-05,43674.77,Medicare,30,Charge,43674.77,0.0
+1552,Kristen Tucker,2023-10-24,2023-10-27,43312.52,Aetna,3,Charge,43312.52,0.0
+1553,Monica Cole,2020-03-21,2020-04-05,16937.38,Cigna,15,Charge,16937.38,0.0
+1554,Christian Johnson,2023-12-24,2024-01-19,5597.82,Cigna,26,Charge,5597.82,0.0
+1555,Timothy Hamilton,2020-10-30,2020-11-13,14424.24,Aetna,14,Charge,14424.24,0.0
+1556,Julie Wright,2023-12-21,2024-01-04,45136.52,Medicare,14,Charge,45136.52,0.0
+1557,Dustin Bell,2020-08-08,2020-08-11,29162.67,Blue Cross,3,Charge,29162.67,0.0
+1558,Tina Montes,2022-05-17,2022-06-10,8308.03,Unitedhealthcare,24,Charge,8308.03,0.0
+1559,Cheryl Strickland,2020-04-09,2020-04-25,7183.8,Aetna,16,Charge,7183.8,0.0
+1560,Melinda Williams,2022-01-08,2022-01-27,25478.58,Blue Cross,19,Charge,25478.58,0.0
+1561,Jessica Clark,2020-04-30,2020-05-14,18558.86,Medicare,14,Charge,18558.86,0.0
+1562,Mrs. Dawn Mclean,2020-12-07,2020-12-23,41317.64,Medicare,16,Charge,41317.64,0.0
+1563,Christopher Hughes,2024-04-12,2024-05-08,26779.56,Blue Cross,26,Charge,26779.56,0.0
+1564,Tammie Brown,2021-08-04,2021-08-26,23643.83,Blue Cross,22,Charge,23643.83,0.0
+1565,Jordan Russell,2023-04-17,2023-05-11,39451.95,Medicare,24,Charge,39451.95,0.0
+1566,Alejandro Gordon,2023-06-27,2023-07-04,9401.72,Unitedhealthcare,7,Charge,9401.72,0.0
+1567,Christopher Strickland,2020-04-26,2020-05-21,23441.08,Blue Cross,25,Charge,23441.08,0.0
+1568,Jordan Mccarthy,2024-02-26,2024-03-09,41421.66,Medicare,12,Charge,41421.66,0.0
+1569,Charles Jenkins,2020-03-20,2020-03-28,41789.65,Blue Cross,8,Charge,41789.65,0.0
+1570,Jason Davis,2020-09-05,2020-09-12,5684.91,Medicare,7,Charge,5684.91,0.0
+1571,Brian Clay,2023-05-11,2023-05-21,46301.54,Cigna,10,Charge,46301.54,0.0
+1572,Jeremy Costa,2021-03-16,2021-04-08,25661.87,Blue Cross,23,Charge,25661.87,0.0
+1573,Mark Jones,2021-06-15,2021-07-05,13146.89,Aetna,20,Charge,13146.89,0.0
+1574,Sophia Brown,2020-09-29,2020-10-17,37838.48,Unitedhealthcare,18,Charge,37838.48,0.0
+1575,Jesse Wilson,2020-02-10,2020-02-29,31802.73,Cigna,19,Charge,31802.73,0.0
+1576,Kim Young,2020-07-08,2020-07-12,10686.17,Medicare,4,Charge,10686.17,0.0
+1577,Diana Singh Dvm,2019-10-12,2019-11-11,32083.72,Medicare,30,Charge,32083.72,0.0
+1578,Cynthia Henry,2020-03-24,2020-04-22,47819.39,Blue Cross,29,Charge,47819.39,0.0
+1579,Terry Weaver,2020-06-17,2020-07-07,8042.79,Aetna,20,Charge,8042.79,0.0
+1580,Allison Harris,2022-02-28,2022-03-26,46812.79,Blue Cross,26,Charge,46812.79,0.0
+1581,Bridget Frazier,2023-04-23,2023-05-15,37801.94,Unitedhealthcare,22,Charge,37801.94,0.0
+1582,Rita Parker,2022-06-24,2022-06-25,22067.43,Unitedhealthcare,1,Charge,22067.43,0.0
+1583,Jason Schwartz,2024-04-15,2024-04-19,30034.67,Blue Cross,4,Charge,30034.67,0.0
+1584,Aaron Bryant,2021-01-30,2021-02-06,32241.2,Blue Cross,7,Charge,32241.2,0.0
+1585,Ashley Reyes,2022-12-04,2022-12-25,11166.06,Cigna,21,Charge,11166.06,0.0
+1586,Jacob Stewart,2023-08-14,2023-09-09,14440.57,Cigna,26,Charge,14440.57,0.0
+1587,Richard Green,2019-07-25,2019-08-21,41369.79,Cigna,27,Charge,41369.79,0.0
+1588,Travis Oliver,2020-03-19,2020-04-18,24815.51,Medicare,30,Charge,24815.51,0.0
+1589,Daniel Smith,2022-10-11,2022-10-30,39256.89,Blue Cross,19,Charge,39256.89,0.0
+1590,Jeremy Neal,2023-09-07,2023-09-30,13105.08,Aetna,23,Charge,13105.08,0.0
+1591,Allison Hernandez,2021-03-23,2021-04-01,2284.49,Unitedhealthcare,9,Charge,2284.49,0.0
+1592,Robert Lee,2021-08-30,2021-09-16,48786.64,Unitedhealthcare,17,Charge,48786.64,0.0
+1593,Rebecca Nicholson,2023-07-26,2023-08-14,31948.27,Medicare,19,Charge,31948.27,0.0
+1594,Regina Turner,2023-09-24,2023-10-01,10110.92,Blue Cross,7,Charge,10110.92,0.0
+1595,Lucas Schwartz,2022-10-01,2022-10-12,38082.47,Medicare,11,Charge,38082.47,0.0
+1596,Nicole Perez,2020-08-09,2020-08-24,43211.67,Blue Cross,15,Charge,43211.67,0.0
+1597,Ian Atkinson,2022-04-07,2022-04-25,2625.19,Medicare,18,Charge,2625.19,0.0
+1598,Donald Zuniga,2020-01-09,2020-01-18,25707.19,Unitedhealthcare,9,Charge,25707.19,0.0
+1599,Kimberly Warren,2023-11-14,2023-11-18,7040.69,Cigna,4,Charge,7040.69,0.0
+1600,Bradley Castro,2022-04-25,2022-05-11,35465.81,Medicare,16,Charge,35465.81,0.0
+1601,Angela Mullen,2023-12-03,2023-12-11,30796.31,Unitedhealthcare,8,Charge,30796.31,0.0
+1602,Joshua Moreno,2020-06-14,2020-06-24,20557.55,Blue Cross,10,Charge,20557.55,0.0
+1603,Michele Mcmillan,2024-04-23,2024-05-15,39524.11,Aetna,22,Charge,39524.11,0.0
+1604,Deborah Cole,2023-02-24,2023-03-18,49309.41,Cigna,22,Charge,49309.41,0.0
+1605,Dennis Robbins,2022-04-05,2022-04-12,13969.27,Unitedhealthcare,7,Charge,13969.27,0.0
+1606,Charles Morrison,2021-04-14,2021-05-03,10588.04,Blue Cross,19,Charge,10588.04,0.0
+1607,Melissa Rice,2022-08-13,2022-08-27,24830.58,Medicare,14,Charge,24830.58,0.0
+1608,Amanda Manning,2023-02-25,2023-03-25,28875.68,Cigna,28,Charge,28875.68,0.0
+1609,Kyle Rodriguez,2022-09-14,2022-09-16,48620.61,Aetna,2,Charge,48620.61,0.0
+1610,Ronald Brewer,2021-09-21,2021-10-01,11259.08,Blue Cross,10,Charge,11259.08,0.0
+1611,Kelsey Jackson,2020-12-25,2020-12-31,31382.68,Blue Cross,6,Charge,31382.68,0.0
+1612,Carlos Bradley,2019-11-11,2019-12-02,39953.41,Aetna,21,Charge,39953.41,0.0
+1613,Justin English,2020-03-18,2020-04-05,17845.85,Aetna,18,Charge,17845.85,0.0
+1614,Amy Rangel,2021-11-21,2021-12-04,35163.95,Aetna,13,Charge,35163.95,0.0
+1615,Barry Wilkinson,2022-03-15,2022-04-02,17523.59,Cigna,18,Charge,17523.59,0.0
+1616,Kevin Pineda,2021-05-02,2021-05-24,30459.38,Medicare,22,Charge,30459.38,0.0
+1617,Melissa Bennett,2021-11-27,2021-12-27,5194.44,Aetna,30,Charge,5194.44,0.0
+1618,Robert Brown,2022-09-04,2022-09-27,36015.92,Blue Cross,23,Charge,36015.92,0.0
+1619,Tiffany Davenport,2020-05-13,2020-06-01,3163.65,Unitedhealthcare,19,Charge,3163.65,0.0
+1620,Jessica Sanchez,2022-03-29,2022-04-13,46838.8,Cigna,15,Charge,46838.8,0.0
+1621,Paul Rodriguez,2023-04-28,2023-05-15,47603.33,Aetna,17,Charge,47603.33,0.0
+1622,Mr. William Mahoney,2021-08-29,2021-09-05,19828.2,Blue Cross,7,Charge,19828.2,0.0
+1623,John Waters,2020-12-05,2020-12-06,15431.71,Cigna,1,Charge,15431.71,0.0
+1624,Susan Miller,2020-12-24,2021-01-10,15644.58,Aetna,17,Charge,15644.58,0.0
+1625,Ronald Olson,2021-01-18,2021-01-27,15845.31,Unitedhealthcare,9,Charge,15845.31,0.0
+1626,Gina Rosales,2022-03-04,2022-03-09,3340.79,Aetna,5,Charge,3340.79,0.0
+1627,Oscar Lopez,2020-11-28,2020-12-12,22282.59,Aetna,14,Charge,22282.59,0.0
+1628,Erin Stanley,2023-05-31,2023-06-29,45021.08,Blue Cross,29,Charge,45021.08,0.0
+1629,Julie Bullock,2021-06-14,2021-07-04,18980.1,Medicare,20,Charge,18980.1,0.0
+1630,Tyler Church,2022-12-14,2022-12-20,19406.36,Aetna,6,Charge,19406.36,0.0
+1631,Craig Gray,2022-06-15,2022-06-28,4384.88,Cigna,13,Charge,4384.88,0.0
+1632,Brandy Moore,2023-12-08,2024-01-07,45545.14,Medicare,30,Charge,45545.14,0.0
+1633,Daniel Taylor,2024-03-16,2024-04-03,18450.12,Aetna,18,Charge,18450.12,0.0
+1634,Seth Fernandez,2022-08-01,2022-08-09,21354.63,Cigna,8,Charge,21354.63,0.0
+1635,Janet Harris,2021-11-23,2021-12-06,23602.77,Blue Cross,13,Charge,23602.77,0.0
+1636,Jason Kelly,2022-06-13,2022-07-04,42329.42,Medicare,21,Charge,42329.42,0.0
+1637,Erin Carter,2020-01-27,2020-02-13,12207.32,Cigna,17,Charge,12207.32,0.0
+1638,Ann Morrison,2020-06-08,2020-06-28,6934.02,Blue Cross,20,Charge,6934.02,0.0
+1639,Barbara Garcia,2023-01-03,2023-01-30,39348.48,Medicare,27,Charge,39348.48,0.0
+1640,Cynthia Hayes,2023-05-31,2023-06-30,39370.15,Aetna,30,Charge,39370.15,0.0
+1641,John Henderson,2019-12-03,2019-12-27,33210.76,Medicare,24,Charge,33210.76,0.0
+1642,Cody Bass,2020-09-27,2020-10-20,48263.39,Cigna,23,Charge,48263.39,0.0
+1643,Caleb Lyons,2019-07-25,2019-08-13,1456.26,Blue Cross,19,Charge,1456.26,0.0
+1644,Lawrence Watkins,2020-04-29,2020-05-11,9727.29,Medicare,12,Charge,9727.29,0.0
+1645,Sara Roberts,2022-08-19,2022-08-20,34947.94,Blue Cross,1,Charge,34947.94,0.0
+1646,Bradley Gomez,2021-06-01,2021-06-21,33767.08,Blue Cross,20,Charge,33767.08,0.0
+1647,Christine Leon,2024-04-03,2024-04-15,17811.56,Medicare,12,Charge,17811.56,0.0
+1648,Curtis Kaufman,2022-03-10,2022-03-17,40624.15,Cigna,7,Charge,40624.15,0.0
+1649,Jenny Ramirez,2022-10-16,2022-11-12,20484.08,Cigna,27,Charge,20484.08,0.0
+1650,Lisa Evans,2024-01-09,2024-01-20,10864.65,Unitedhealthcare,11,Charge,10864.65,0.0
+1651,Michael Brown,2020-03-06,2020-03-23,17197.14,Unitedhealthcare,17,Charge,17197.14,0.0
+1652,Amber Hubbard,2019-08-11,2019-09-10,17602.66,Medicare,30,Charge,17602.66,0.0
+1653,Sue Lopez,2020-04-20,2020-05-19,33723.79,Aetna,29,Charge,33723.79,0.0
+1654,Robert Schroeder,2021-01-10,2021-01-14,17092.84,Aetna,4,Charge,17092.84,0.0
+1655,Steven Rios,2023-11-12,2023-11-20,26675.43,Blue Cross,8,Charge,26675.43,0.0
+1656,William Sullivan,2022-08-06,2022-08-07,45303.28,Blue Cross,1,Charge,45303.28,0.0
+1657,Trevor Conway,2019-08-14,2019-08-16,32706.65,Cigna,2,Charge,32706.65,0.0
+1658,Kristi Davis,2023-05-02,2023-05-23,9231.61,Medicare,21,Charge,9231.61,0.0
+1659,Sylvia Perez Md,2020-12-17,2021-01-14,6980.38,Blue Cross,28,Charge,6980.38,0.0
+1660,John Torres,2023-07-31,2023-08-04,41083.42,Aetna,4,Charge,41083.42,0.0
+1661,Caitlin Rodriguez,2019-06-26,2019-07-08,10038.55,Cigna,12,Charge,10038.55,0.0
+1662,Charles Contreras,2021-03-29,2021-04-12,3419.17,Cigna,14,Charge,3419.17,0.0
+1663,Angela Vaughn,2022-02-03,2022-02-27,29289.57,Blue Cross,24,Charge,29289.57,0.0
+1664,Patricia Foster,2021-09-16,2021-10-15,51006.51,Unitedhealthcare,29,Charge,51006.51,0.0
+1665,Dale Miller,2019-05-19,2019-05-23,4527.06,Blue Cross,4,Charge,4527.06,0.0
+1666,Thomas Palmer,2020-03-05,2020-03-27,16511.4,Aetna,22,Charge,16511.4,0.0
+1667,James Bonilla,2021-04-21,2021-05-01,40012.8,Medicare,10,Charge,40012.8,0.0
+1668,Mary Taylor,2022-08-31,2022-09-08,34782.36,Blue Cross,8,Charge,34782.36,0.0
+1669,Brooke Burns,2023-05-25,2023-05-28,6380.18,Blue Cross,3,Charge,6380.18,0.0
+1670,Thomas Gray,2023-02-22,2023-02-28,24812.49,Blue Cross,6,Charge,24812.49,0.0
+1671,Jennifer Jackson,2020-04-29,2020-05-17,7679.94,Cigna,18,Charge,7679.94,0.0
+1672,Christopher Moody,2020-06-08,2020-06-25,43624.51,Blue Cross,17,Charge,43624.51,0.0
+1673,Kevin Robinson,2021-03-12,2021-03-26,34146.99,Cigna,14,Charge,34146.99,0.0
+1674,Christopher Cain,2023-08-26,2023-09-15,16255.68,Unitedhealthcare,20,Charge,16255.68,0.0
+1675,Jason Brown,2021-03-27,2021-04-08,4604.45,Blue Cross,12,Charge,4604.45,0.0
+1676,Jody Hancock,2020-12-13,2020-12-18,12132.83,Aetna,5,Charge,12132.83,0.0
+1677,Ryan Garcia,2020-06-24,2020-07-01,20763.58,Medicare,7,Charge,20763.58,0.0
+1678,Peter Petersen,2022-08-02,2022-08-26,17823.12,Unitedhealthcare,24,Charge,17823.12,0.0
+1679,Hector Murphy,2020-01-29,2020-02-11,39598.87,Medicare,13,Charge,39598.87,0.0
+1680,Jessica Brooks,2022-08-24,2022-09-03,33115.82,Unitedhealthcare,10,Charge,33115.82,0.0
+1681,Melissa Ross,2021-06-19,2021-06-23,37993.46,Medicare,4,Charge,37993.46,0.0
+1682,Rachel Martin,2020-03-21,2020-04-19,51082.32,Aetna,29,Charge,51082.32,0.0
+1683,Linda Sparks,2022-06-27,2022-07-16,31764.76,Aetna,19,Charge,31764.76,0.0
+1684,David Stone,2021-02-11,2021-02-18,48255.76,Medicare,7,Charge,48255.76,0.0
+1685,David Stephenson,2021-07-18,2021-07-24,13584.91,Aetna,6,Charge,13584.91,0.0
+1686,Brian Waller,2022-07-15,2022-08-13,2723.32,Cigna,29,Charge,2723.32,0.0
+1687,Mary Rios,2023-08-31,2023-09-04,32971.71,Aetna,4,Charge,32971.71,0.0
+1688,Charles Delgado,2019-11-04,2019-11-12,15819.88,Medicare,8,Charge,15819.88,0.0
+1689,Richard Mayo,2022-08-10,2022-09-06,17218.98,Medicare,27,Charge,17218.98,0.0
+1690,Stanley Hunter,2022-02-13,2022-02-17,4525.7,Medicare,4,Charge,4525.7,0.0
+1691,Dominique Burton,2019-12-05,2019-12-30,16292.75,Cigna,25,Charge,16292.75,0.0
+1692,Matthew Mcfarland,2023-12-31,2024-01-05,21587.31,Medicare,5,Charge,21587.31,0.0
+1693,Mary Wiggins,2020-05-22,2020-06-05,27371.57,Aetna,14,Charge,27371.57,0.0
+1694,Phillip Allen,2020-01-08,2020-02-04,19523.85,Blue Cross,27,Charge,19523.85,0.0
+1695,Francis Wilcox,2019-06-21,2019-07-19,43228.91,Blue Cross,28,Charge,43228.91,0.0
+1696,Michael Hernandez,2023-08-04,2023-08-23,12500.45,Blue Cross,19,Charge,12500.45,0.0
+1697,Jennifer Brennan,2019-10-26,2019-10-27,9880.13,Aetna,1,Charge,9880.13,0.0
+1698,Kristen Warren,2020-05-25,2020-06-08,28506.46,Unitedhealthcare,14,Charge,28506.46,0.0
+1699,Samantha Simon,2022-06-28,2022-07-06,40271.89,Aetna,8,Charge,40271.89,0.0
+1700,Grace Mcneil,2021-10-07,2021-11-06,26489.57,Medicare,30,Charge,26489.57,0.0
+1701,Mrs. Julie Roberts,2023-04-07,2023-04-29,49214.07,Unitedhealthcare,22,Charge,49214.07,0.0
+1702,Christine Molina,2023-08-17,2023-08-25,16481.85,Blue Cross,8,Charge,16481.85,0.0
+1703,Sara Clark,2021-10-29,2021-11-02,20968.19,Blue Cross,4,Charge,20968.19,0.0
+1704,Lauren Baker,2021-02-23,2021-03-23,10714.56,Unitedhealthcare,28,Charge,10714.56,0.0
+1705,Jerry Young,2019-06-30,2019-07-15,10389.02,Aetna,15,Charge,10389.02,0.0
+1706,Brittany Gutierrez,2020-09-05,2020-09-10,8308.15,Unitedhealthcare,5,Charge,8308.15,0.0
+1707,Laura Duke,2019-06-11,2019-07-01,33930.34,Cigna,20,Charge,33930.34,0.0
+1708,Alice Thomas,2020-03-11,2020-03-19,3855.33,Blue Cross,8,Charge,3855.33,0.0
+1709,Linda West,2020-08-07,2020-08-21,6672.59,Aetna,14,Charge,6672.59,0.0
+1710,Brianna Sanchez,2021-08-31,2021-09-05,13957.67,Aetna,5,Charge,13957.67,0.0
+1711,Alexandria Melton,2020-07-06,2020-08-01,43581.57,Aetna,26,Charge,43581.57,0.0
+1712,Roger Merritt,2020-05-22,2020-06-08,9951.63,Unitedhealthcare,17,Charge,9951.63,0.0
+1713,David Moore,2021-10-05,2021-10-06,50833.69,Medicare,1,Charge,50833.69,0.0
+1714,Thomas Alvarez,2023-11-24,2023-12-17,12147.89,Blue Cross,23,Charge,12147.89,0.0
+1715,Kathryn Banks,2022-10-18,2022-10-23,3419.52,Cigna,5,Charge,3419.52,0.0
+1716,Carrie Ruiz,2019-06-15,2019-06-29,12373.75,Cigna,14,Charge,12373.75,0.0
+1717,Julie Gonzalez,2024-03-02,2024-03-27,17380.23,Unitedhealthcare,25,Charge,17380.23,0.0
+1718,Vernon Gilmore,2023-11-21,2023-12-07,16110.46,Cigna,16,Charge,16110.46,0.0
+1719,David Perez,2020-05-22,2020-06-07,5991.12,Unitedhealthcare,16,Charge,5991.12,0.0
+1720,Micheal Miller,2024-02-01,2024-02-13,40986.48,Medicare,12,Charge,40986.48,0.0
+1721,Steven Snyder,2024-01-10,2024-01-13,40819.1,Medicare,3,Charge,40819.1,0.0
+1722,Keith Allen,2023-10-08,2023-11-06,37864.06,Aetna,29,Charge,37864.06,0.0
+1723,Olivia Mitchell,2020-02-17,2020-03-12,37602.31,Cigna,24,Charge,37602.31,0.0
+1724,Alicia Woodard,2020-02-28,2020-03-06,40242.66,Cigna,7,Charge,40242.66,0.0
+1725,Haley Dunn,2023-11-29,2023-12-05,44105.97,Unitedhealthcare,6,Charge,44105.97,0.0
+1726,James Terry,2021-08-02,2021-08-12,3458.65,Medicare,10,Charge,3458.65,0.0
+1727,Michael Barnett Dds,2022-01-19,2022-01-23,21424.86,Blue Cross,4,Charge,21424.86,0.0
+1728,Kylie Johnson,2021-02-18,2021-02-27,43879.06,Aetna,9,Charge,43879.06,0.0
+1729,Ralph Booker,2023-05-07,2023-05-11,2176.12,Aetna,4,Charge,2176.12,0.0
+1730,Austin Jones,2023-10-23,2023-11-05,27238.49,Aetna,13,Charge,27238.49,0.0
+1731,Amy Fisher,2021-04-25,2021-05-09,23188.92,Medicare,14,Charge,23188.92,0.0
+1732,Tristan Smith,2023-08-26,2023-09-20,45636.5,Unitedhealthcare,25,Charge,45636.5,0.0
+1733,Timothy Martinez,2020-05-27,2020-05-29,19826.93,Aetna,2,Charge,19826.93,0.0
+1734,Andrew Simmons,2019-09-12,2019-10-07,42303.32,Medicare,25,Charge,42303.32,0.0
+1735,Mr. James Mitchell,2023-10-08,2023-10-17,19205.65,Aetna,9,Charge,19205.65,0.0
+1736,Gina Flynn,2022-05-08,2022-05-28,35230.32,Cigna,20,Charge,35230.32,0.0
+1737,Melvin Moore,2023-09-23,2023-10-15,33130.92,Medicare,22,Charge,33130.92,0.0
+1738,Jay Parrish,2021-10-28,2021-11-24,42289.0,Cigna,27,Charge,42289.0,0.0
+1739,Sean Armstrong,2023-04-20,2023-05-12,18743.09,Blue Cross,22,Charge,18743.09,0.0
+1740,Kaitlyn Schroeder,2023-02-25,2023-03-25,25102.9,Medicare,28,Charge,25102.9,0.0
+1741,Kristen Dean,2019-09-03,2019-09-22,13919.11,Medicare,19,Charge,13919.11,0.0
+1742,David Morgan,2020-05-21,2020-06-02,15646.43,Aetna,12,Charge,15646.43,0.0
+1743,Johnny Olson,2024-02-27,2024-03-25,28079.03,Blue Cross,27,Charge,28079.03,0.0
+1744,Crystal Cobb,2024-03-25,2024-04-08,45174.27,Unitedhealthcare,14,Charge,45174.27,0.0
+1745,Craig Ruiz,2021-11-11,2021-12-06,27983.63,Unitedhealthcare,25,Charge,27983.63,0.0
+1746,Rachel Davis,2021-04-11,2021-04-14,6202.93,Unitedhealthcare,3,Charge,6202.93,0.0
+1747,Jay Wood,2024-02-13,2024-03-12,12563.68,Medicare,28,Charge,12563.68,0.0
+1748,Amber Mahoney,2021-12-29,2022-01-13,20379.75,Medicare,15,Charge,20379.75,0.0
+1749,Ross Thompson,2023-02-02,2023-02-04,4021.42,Unitedhealthcare,2,Charge,4021.42,0.0
+1750,Mrs. Jane Curry,2022-07-18,2022-07-29,23439.02,Aetna,11,Charge,23439.02,0.0
+1751,Evan Hodge,2019-12-20,2020-01-05,44394.04,Cigna,16,Charge,44394.04,0.0
+1752,James Miller,2020-08-12,2020-08-16,31180.13,Medicare,4,Charge,31180.13,0.0
+1753,Sarah Martinez,2019-07-03,2019-07-18,22490.37,Cigna,15,Charge,22490.37,0.0
+1754,Ellen Neal,2022-06-02,2022-06-05,40307.35,Unitedhealthcare,3,Charge,40307.35,0.0
+1755,Jordan Mcdonald,2023-02-18,2023-02-28,35096.87,Unitedhealthcare,10,Charge,35096.87,0.0
+1756,Jacob Grant Jr.,2023-02-08,2023-03-05,43610.68,Aetna,25,Charge,43610.68,0.0
+1757,Eric Joseph,2023-09-11,2023-09-17,18234.7,Aetna,6,Charge,18234.7,0.0
+1758,Jeffrey James,2019-08-01,2019-08-24,20795.2,Unitedhealthcare,23,Charge,20795.2,0.0
+1759,Rebecca Anderson,2022-01-19,2022-01-31,37428.61,Aetna,12,Charge,37428.61,0.0
+1760,Mrs. Rachel Johnson,2024-04-18,2024-05-08,36598.98,Aetna,20,Charge,36598.98,0.0
+1761,Crystal Lindsey,2020-11-18,2020-12-02,4612.08,Medicare,14,Charge,4612.08,0.0
+1762,William Dominguez,2023-08-14,2023-08-23,40508.26,Aetna,9,Charge,40508.26,0.0
+1763,Denise Bradford,2022-12-30,2023-01-18,43673.03,Blue Cross,19,Charge,43673.03,0.0
+1764,Julia Fisher,2023-11-03,2023-11-29,37863.28,Medicare,26,Charge,37863.28,0.0
+1765,Anthony Smith,2021-06-04,2021-06-28,34806.84,Blue Cross,24,Charge,34806.84,0.0
+1766,Vicki Howard,2019-06-15,2019-06-23,24201.5,Cigna,8,Charge,24201.5,0.0
+1767,William Turner,2021-04-23,2021-05-11,35335.18,Unitedhealthcare,18,Charge,35335.18,0.0
+1768,Marcia Morris,2022-10-24,2022-11-03,37194.55,Unitedhealthcare,10,Charge,37194.55,0.0
+1769,Charles Peterson,2022-02-10,2022-02-25,16928.97,Cigna,15,Charge,16928.97,0.0
+1770,Jennifer Glover,2020-01-04,2020-01-18,12485.06,Blue Cross,14,Charge,12485.06,0.0
+1771,William Wood,2021-03-30,2021-04-04,33422.96,Cigna,5,Charge,33422.96,0.0
+1772,Mr. Christopher Alvarado,2022-06-03,2022-06-13,-1310.27,Blue Cross,10,Credit / Adjustment,0.0,1310.27
+1773,Miguel Walton,2019-07-23,2019-07-29,17678.36,Cigna,6,Charge,17678.36,0.0
+1774,Jeffery Harrison,2019-11-11,2019-12-04,30826.19,Aetna,23,Charge,30826.19,0.0
+1775,Patricia Morris,2021-06-03,2021-06-21,11702.11,Medicare,18,Charge,11702.11,0.0
+1776,Jim Hendrix,2020-09-05,2020-09-24,34113.08,Cigna,19,Charge,34113.08,0.0
+1777,Andrew Green,2023-12-28,2024-01-15,32266.97,Blue Cross,18,Charge,32266.97,0.0
+1778,Victoria Sullivan,2024-03-24,2024-04-01,10231.16,Unitedhealthcare,8,Charge,10231.16,0.0
+1779,Scott Hunt,2023-09-04,2023-09-08,1262.95,Unitedhealthcare,4,Charge,1262.95,0.0
+1780,Jason Lewis,2020-12-11,2020-12-24,2015.56,Medicare,13,Charge,2015.56,0.0
+1781,Sarah Hubbard,2023-06-17,2023-07-11,12851.72,Cigna,24,Charge,12851.72,0.0
+1782,Larry Wilson,2023-09-25,2023-09-26,35592.96,Cigna,1,Charge,35592.96,0.0
+1783,Sharon Wilkins,2023-11-18,2023-12-09,19218.11,Medicare,21,Charge,19218.11,0.0
+1784,Albert Vasquez,2020-03-23,2020-03-24,17983.82,Cigna,1,Charge,17983.82,0.0
+1785,Kelly Guzman,2022-05-03,2022-05-09,29576.61,Unitedhealthcare,6,Charge,29576.61,0.0
+1786,Phillip Clark,2021-12-26,2022-01-14,37145.73,Unitedhealthcare,19,Charge,37145.73,0.0
+1787,Anthony Harvey,2020-04-14,2020-04-25,8558.02,Cigna,11,Charge,8558.02,0.0
+1788,Kelly Martinez,2020-11-17,2020-12-05,25925.8,Unitedhealthcare,18,Charge,25925.8,0.0
+1789,Stacy Rice,2022-09-07,2022-09-22,22858.82,Cigna,15,Charge,22858.82,0.0
+1790,Lauren Brandt,2020-07-18,2020-08-08,28222.73,Cigna,21,Charge,28222.73,0.0
+1791,Amy Blackwell,2023-04-27,2023-05-03,41859.31,Unitedhealthcare,6,Charge,41859.31,0.0
+1792,Chase Garcia,2022-06-27,2022-07-21,44228.49,Blue Cross,24,Charge,44228.49,0.0
+1793,Judy Smith,2023-10-03,2023-10-07,16679.49,Unitedhealthcare,4,Charge,16679.49,0.0
+1794,Ronald Wright,2022-08-18,2022-08-23,21736.17,Blue Cross,5,Charge,21736.17,0.0
+1795,Jesse Dominguez,2020-02-10,2020-02-28,49139.08,Medicare,18,Charge,49139.08,0.0
+1796,Logan Barber,2020-11-24,2020-12-04,19410.96,Cigna,10,Charge,19410.96,0.0
+1797,Jennifer Everett,2023-04-02,2023-05-01,1060.73,Aetna,29,Charge,1060.73,0.0
+1798,David Collins,2021-12-24,2022-01-21,44864.13,Aetna,28,Charge,44864.13,0.0
+1799,Jacob Bright,2022-08-01,2022-08-08,31662.47,Medicare,7,Charge,31662.47,0.0
+1800,Samantha Henderson,2019-08-09,2019-08-18,7215.48,Aetna,9,Charge,7215.48,0.0
+1801,Sally Smith,2021-07-21,2021-08-05,13505.24,Medicare,15,Charge,13505.24,0.0
+1802,Debra Ortiz,2021-08-05,2021-08-25,43676.83,Blue Cross,20,Charge,43676.83,0.0
+1803,Stephen Flynn,2021-02-28,2021-03-08,31131.41,Medicare,8,Charge,31131.41,0.0
+1804,Thomas Jarvis,2020-11-08,2020-11-26,36996.46,Unitedhealthcare,18,Charge,36996.46,0.0
+1805,Nathan Tanner,2021-08-22,2021-08-28,1673.59,Medicare,6,Charge,1673.59,0.0
+1806,Dr. Brian Hamilton Md,2023-02-03,2023-02-17,49156.21,Medicare,14,Charge,49156.21,0.0
+1807,Ashlee Harris,2022-06-05,2022-06-08,30957.93,Blue Cross,3,Charge,30957.93,0.0
+1808,Renee Williams,2024-01-01,2024-01-05,36812.94,Medicare,4,Charge,36812.94,0.0
+1809,John Joseph,2020-04-09,2020-04-28,13637.04,Medicare,19,Charge,13637.04,0.0
+1810,Linda Cole,2023-06-16,2023-06-28,22986.29,Cigna,12,Charge,22986.29,0.0
+1811,Jesse Figueroa,2023-01-29,2023-02-07,48323.05,Blue Cross,9,Charge,48323.05,0.0
+1812,Logan Horton,2020-07-24,2020-07-28,35864.63,Aetna,4,Charge,35864.63,0.0
+1813,Meredith Jordan,2024-04-25,2024-05-11,24281.37,Medicare,16,Charge,24281.37,0.0
+1814,George Garcia Iii,2024-05-04,2024-05-09,41167.11,Aetna,5,Charge,41167.11,0.0
+1815,Eric Kim,2020-09-09,2020-09-16,1640.42,Aetna,7,Charge,1640.42,0.0
+1816,William Wilkins,2021-12-30,2022-01-02,28629.85,Blue Cross,3,Charge,28629.85,0.0
+1817,Derek Conley,2023-07-03,2023-07-30,15296.59,Cigna,27,Charge,15296.59,0.0
+1818,Steven Jackson,2023-03-12,2023-03-23,37912.24,Aetna,11,Charge,37912.24,0.0
+1819,Danielle Kelley,2019-09-29,2019-10-21,31395.72,Cigna,22,Charge,31395.72,0.0
+1820,Nicholas Ibarra,2020-08-24,2020-09-11,11999.32,Unitedhealthcare,18,Charge,11999.32,0.0
+1821,Alicia Mathews,2020-09-21,2020-09-27,4434.14,Unitedhealthcare,6,Charge,4434.14,0.0
+1822,John Hardy,2022-11-07,2022-11-27,43218.15,Blue Cross,20,Charge,43218.15,0.0
+1823,Jon Johnson,2024-03-20,2024-04-02,3389.45,Aetna,13,Charge,3389.45,0.0
+1824,Deanna Wood,2020-07-28,2020-08-01,38479.56,Unitedhealthcare,4,Charge,38479.56,0.0
+1825,Tara Jefferson,2021-09-23,2021-10-20,26330.02,Blue Cross,27,Charge,26330.02,0.0
+1826,Elizabeth Castillo,2023-05-15,2023-05-20,46054.89,Unitedhealthcare,5,Charge,46054.89,0.0
+1827,Sharon Franklin,2022-08-22,2022-09-08,29688.11,Aetna,17,Charge,29688.11,0.0
+1828,Richard Rodriguez,2021-09-07,2021-09-15,8459.09,Unitedhealthcare,8,Charge,8459.09,0.0
+1829,Timothy Macias,2021-07-09,2021-07-12,23280.61,Unitedhealthcare,3,Charge,23280.61,0.0
+1830,Connie Rodriguez,2022-07-09,2022-07-16,6034.3,Cigna,7,Charge,6034.3,0.0
+1831,Derek Hubbard,2023-05-29,2023-06-09,25223.47,Blue Cross,11,Charge,25223.47,0.0
+1832,Jasmine Harris,2020-09-07,2020-09-25,40663.15,Cigna,18,Charge,40663.15,0.0
+1833,Justin Snow,2022-02-28,2022-03-17,30693.75,Medicare,17,Charge,30693.75,0.0
+1834,Andrea Vance,2022-09-28,2022-10-19,42572.32,Aetna,21,Charge,42572.32,0.0
+1835,Samantha Alvarez,2019-12-05,2019-12-20,9810.97,Cigna,15,Charge,9810.97,0.0
+1836,Scott Wilcox Jr.,2020-11-06,2020-12-02,24770.62,Aetna,26,Charge,24770.62,0.0
+1837,Brianna Moore,2020-10-09,2020-10-16,31612.87,Blue Cross,7,Charge,31612.87,0.0
+1838,Scott Reyes,2021-02-02,2021-02-18,10814.29,Cigna,16,Charge,10814.29,0.0
+1839,Erin Vaughan,2019-12-05,2019-12-16,8832.4,Aetna,11,Charge,8832.4,0.0
+1840,Kelli Wilson,2023-12-15,2023-12-27,37521.24,Blue Cross,12,Charge,37521.24,0.0
+1841,Lori Cook,2021-03-30,2021-04-08,25277.48,Aetna,9,Charge,25277.48,0.0
+1842,Jason Reyes,2022-08-30,2022-09-18,29662.44,Blue Cross,19,Charge,29662.44,0.0
+1843,Elizabeth Nelson,2023-08-30,2023-09-20,9758.85,Medicare,21,Charge,9758.85,0.0
+1844,Darren Flowers,2023-12-12,2023-12-31,18699.36,Cigna,19,Charge,18699.36,0.0
+1845,Theresa Myers,2020-11-01,2020-11-27,7343.59,Medicare,26,Charge,7343.59,0.0
+1846,Steven Moore,2023-01-25,2023-02-03,48816.36,Aetna,9,Charge,48816.36,0.0
+1847,Tamara Fritz,2020-11-05,2020-11-18,33333.79,Medicare,13,Charge,33333.79,0.0
+1848,Ronald Davenport,2020-05-02,2020-05-17,33723.14,Unitedhealthcare,15,Charge,33723.14,0.0
+1849,Gordon Davis,2022-01-06,2022-01-22,44663.03,Medicare,16,Charge,44663.03,0.0
+1850,Troy Stevens,2020-07-28,2020-08-08,12173.44,Unitedhealthcare,11,Charge,12173.44,0.0
+1851,Kenneth Quinn,2022-06-26,2022-07-11,1208.9,Medicare,15,Charge,1208.9,0.0
+1852,Alyssa Curry,2023-08-20,2023-09-10,43278.4,Unitedhealthcare,21,Charge,43278.4,0.0
+1853,Jacob Guzman,2023-11-15,2023-11-19,39118.38,Cigna,4,Charge,39118.38,0.0
+1854,Daniel Knight,2019-06-15,2019-06-16,43266.67,Aetna,1,Charge,43266.67,0.0
+1855,Stephanie Wood,2021-12-30,2022-01-26,29860.54,Aetna,27,Charge,29860.54,0.0
+1856,Charles Boyd,2023-01-18,2023-02-12,21060.58,Blue Cross,25,Charge,21060.58,0.0
+1857,Victoria Rivas,2021-10-20,2021-11-14,4941.59,Unitedhealthcare,25,Charge,4941.59,0.0
+1858,David Webb,2020-05-28,2020-06-20,48823.59,Blue Cross,23,Charge,48823.59,0.0
+1859,Dawn Richard,2024-04-28,2024-05-01,38205.08,Unitedhealthcare,3,Charge,38205.08,0.0
+1860,Joshua Ortiz,2024-01-18,2024-01-26,2374.56,Blue Cross,8,Charge,2374.56,0.0
+1861,Michael Hart,2023-04-16,2023-04-22,13234.08,Blue Cross,6,Charge,13234.08,0.0
+1862,Nicholas Munoz,2019-07-05,2019-07-23,26655.53,Cigna,18,Charge,26655.53,0.0
+1863,Mark Alvarez,2023-11-23,2023-12-02,11434.8,Cigna,9,Charge,11434.8,0.0
+1864,Michelle Brown,2022-07-01,2022-07-24,37148.3,Unitedhealthcare,23,Charge,37148.3,0.0
+1865,Laura Mathis,2023-04-14,2023-05-01,39646.39,Unitedhealthcare,17,Charge,39646.39,0.0
+1866,Darren Lee,2022-08-13,2022-09-04,21399.97,Medicare,22,Charge,21399.97,0.0
+1867,Haley Wu,2021-07-27,2021-08-25,19434.67,Blue Cross,29,Charge,19434.67,0.0
+1868,Andrew Castillo,2023-03-29,2023-04-16,27898.61,Cigna,18,Charge,27898.61,0.0
+1869,Jennifer Hicks,2022-03-17,2022-04-09,3898.55,Medicare,23,Charge,3898.55,0.0
+1870,Amber Alexander,2023-02-13,2023-02-22,9217.18,Aetna,9,Charge,9217.18,0.0
+1871,Christine Gregory,2022-05-03,2022-05-18,536.76,Medicare,15,Charge,536.76,0.0
+1872,William Willis,2024-02-22,2024-03-17,40653.09,Medicare,24,Charge,40653.09,0.0
+1873,Laura Davis,2023-11-24,2023-11-30,44357.46,Aetna,6,Charge,44357.46,0.0
+1874,Heather Montgomery,2019-10-10,2019-10-30,44961.46,Unitedhealthcare,20,Charge,44961.46,0.0
+1875,Erika Oneal,2022-02-23,2022-03-15,41786.91,Blue Cross,20,Charge,41786.91,0.0
+1876,Mallory Travis,2022-12-23,2022-12-28,19174.68,Blue Cross,5,Charge,19174.68,0.0
+1877,Tyler Bowers,2021-11-20,2021-12-13,28014.39,Blue Cross,23,Charge,28014.39,0.0
+1878,Melissa Zimmerman,2019-10-29,2019-11-22,10709.69,Medicare,24,Charge,10709.69,0.0
+1879,James Nelson,2024-03-20,2024-04-13,29961.46,Medicare,24,Charge,29961.46,0.0
+1880,Stephen Clark,2021-04-07,2021-04-14,5555.52,Blue Cross,7,Charge,5555.52,0.0
+1881,Gregory Hicks,2023-11-15,2023-12-08,30764.79,Medicare,23,Charge,30764.79,0.0
+1882,Sue Adams,2020-10-08,2020-10-28,1492.59,Cigna,20,Charge,1492.59,0.0
+1883,Jennifer Clark,2020-12-03,2020-12-09,5613.17,Unitedhealthcare,6,Charge,5613.17,0.0
+1884,Mark Gray,2022-09-22,2022-10-19,15577.09,Blue Cross,27,Charge,15577.09,0.0
+1885,Angel Taylor,2024-01-28,2024-02-09,3206.71,Cigna,12,Charge,3206.71,0.0
+1886,Ms. Allison Thomas Md,2023-03-18,2023-04-06,11857.58,Cigna,19,Charge,11857.58,0.0
+1887,Amber Monroe,2024-03-06,2024-03-19,15081.01,Unitedhealthcare,13,Charge,15081.01,0.0
+1888,George Chavez,2023-07-31,2023-08-24,24762.58,Blue Cross,24,Charge,24762.58,0.0
+1889,Kristin Fletcher,2020-08-06,2020-08-08,17975.33,Unitedhealthcare,2,Charge,17975.33,0.0
+1890,Jennifer Hayes,2020-11-17,2020-11-18,34445.42,Blue Cross,1,Charge,34445.42,0.0
+1891,Joel Mccoy,2024-03-05,2024-03-24,5608.6,Cigna,19,Charge,5608.6,0.0
+1892,James Mejia,2020-12-26,2021-01-23,36337.64,Cigna,28,Charge,36337.64,0.0
+1893,Elizabeth Kim,2019-06-01,2019-06-12,10803.75,Unitedhealthcare,11,Charge,10803.75,0.0
+1894,Melissa Hall,2022-07-16,2022-08-14,18969.12,Unitedhealthcare,29,Charge,18969.12,0.0
+1895,John Griffin,2023-10-29,2023-11-03,15368.06,Unitedhealthcare,5,Charge,15368.06,0.0
+1896,Melissa Miller,2019-11-13,2019-11-30,41138.03,Blue Cross,17,Charge,41138.03,0.0
+1897,Ashley Spencer,2021-04-15,2021-05-03,43183.36,Aetna,18,Charge,43183.36,0.0
+1898,James Durham,2020-03-08,2020-03-21,1755.35,Aetna,13,Charge,1755.35,0.0
+1899,Mark Miller,2023-07-07,2023-08-02,17771.31,Unitedhealthcare,26,Charge,17771.31,0.0
+1900,Daniel Greene,2021-01-27,2021-02-06,26764.4,Unitedhealthcare,10,Charge,26764.4,0.0
+1901,Susan Watson,2023-10-09,2023-11-08,39038.25,Blue Cross,30,Charge,39038.25,0.0
+1902,James Collins,2023-03-04,2023-04-03,33573.71,Blue Cross,30,Charge,33573.71,0.0
+1903,Cynthia Washington,2020-12-20,2021-01-04,10896.17,Unitedhealthcare,15,Charge,10896.17,0.0
+1904,Brian Davis,2019-10-25,2019-11-23,1416.64,Aetna,29,Charge,1416.64,0.0
+1905,Brenda Horton,2023-11-13,2023-11-21,43561.38,Blue Cross,8,Charge,43561.38,0.0
+1906,Susan Graves,2023-04-30,2023-05-20,49191.39,Medicare,20,Charge,49191.39,0.0
+1907,Michael Townsend,2023-07-22,2023-08-17,9535.57,Unitedhealthcare,26,Charge,9535.57,0.0
+1908,Lynn Cain,2021-10-05,2021-10-23,49206.02,Blue Cross,18,Charge,49206.02,0.0
+1909,Rebecca Pace,2020-04-06,2020-04-24,20536.23,Cigna,18,Charge,20536.23,0.0
+1910,Justin Huff,2021-02-15,2021-03-17,16139.83,Medicare,30,Charge,16139.83,0.0
+1911,Daniel Daniels,2021-05-18,2021-06-01,45376.71,Blue Cross,14,Charge,45376.71,0.0
+1912,Kathleen Butler,2022-06-18,2022-07-09,12600.88,Aetna,21,Charge,12600.88,0.0
+1913,Carl Mccarthy,2019-09-13,2019-09-26,41808.53,Unitedhealthcare,13,Charge,41808.53,0.0
+1914,Derek Patel,2022-04-12,2022-04-17,40474.83,Medicare,5,Charge,40474.83,0.0
+1915,Brenda Stewart,2023-02-12,2023-03-11,14488.76,Unitedhealthcare,27,Charge,14488.76,0.0
+1916,Jennifer King,2019-10-01,2019-10-13,32524.95,Cigna,12,Charge,32524.95,0.0
+1917,Anthony Gonzales,2022-08-18,2022-09-06,21872.23,Medicare,19,Charge,21872.23,0.0
+1918,Dakota Welch,2020-08-23,2020-09-11,8353.13,Aetna,19,Charge,8353.13,0.0
+1919,Joshua Macdonald,2021-03-10,2021-03-16,17349.7,Aetna,6,Charge,17349.7,0.0
+1920,Miranda Long,2019-05-27,2019-06-12,42564.76,Cigna,16,Charge,42564.76,0.0
+1921,Tina Smith,2024-02-06,2024-02-20,42266.51,Unitedhealthcare,14,Charge,42266.51,0.0
+1922,Justin Sanchez,2021-02-01,2021-02-21,3626.44,Cigna,20,Charge,3626.44,0.0
+1923,Louis Green,2023-03-14,2023-03-15,25416.33,Blue Cross,1,Charge,25416.33,0.0
+1924,Emily Hunter,2021-12-28,2022-01-18,10749.63,Unitedhealthcare,21,Charge,10749.63,0.0
+1925,Deanna Berry,2019-07-05,2019-07-06,31840.37,Cigna,1,Charge,31840.37,0.0
+1926,Patricia White,2019-12-24,2020-01-01,21098.87,Unitedhealthcare,8,Charge,21098.87,0.0
+1927,Martha Silva,2023-11-30,2023-12-13,6218.05,Aetna,13,Charge,6218.05,0.0
+1928,Sara Long,2020-12-13,2020-12-18,45416.36,Blue Cross,5,Charge,45416.36,0.0
+1929,Frank Jones,2021-01-17,2021-01-26,42272.42,Cigna,9,Charge,42272.42,0.0
+1930,Autumn Finley,2021-05-08,2021-05-18,32162.29,Aetna,10,Charge,32162.29,0.0
+1931,Jason Jackson,2023-07-20,2023-08-11,29048.61,Unitedhealthcare,22,Charge,29048.61,0.0
+1932,David Horne,2021-12-25,2022-01-02,2317.11,Medicare,8,Charge,2317.11,0.0
+1933,James Smith,2023-06-12,2023-07-11,11431.27,Aetna,29,Charge,11431.27,0.0
+1934,Jaime Daniels,2019-08-04,2019-08-28,15909.06,Blue Cross,24,Charge,15909.06,0.0
+1935,Darlene Kelly,2019-10-12,2019-10-19,42554.55,Aetna,7,Charge,42554.55,0.0
+1936,Monica Sandoval,2023-05-01,2023-05-24,43392.57,Blue Cross,23,Charge,43392.57,0.0
+1937,Stephanie Parks,2023-10-26,2023-11-03,5074.22,Unitedhealthcare,8,Charge,5074.22,0.0
+1938,Dr. Nathan Davis,2021-10-16,2021-11-10,45920.1,Cigna,25,Charge,45920.1,0.0
+1939,Kirk Hill,2023-12-01,2023-12-25,25017.06,Aetna,24,Charge,25017.06,0.0
+1940,Nancy Payne,2021-05-02,2021-05-30,33659.29,Aetna,28,Charge,33659.29,0.0
+1941,Kristen Wade Dds,2021-07-25,2021-07-28,30536.73,Unitedhealthcare,3,Charge,30536.73,0.0
+1942,Matthew Harvey,2023-11-15,2023-11-20,14419.17,Cigna,5,Charge,14419.17,0.0
+1943,Elizabeth Davidson,2019-07-19,2019-08-06,36381.04,Blue Cross,18,Charge,36381.04,0.0
+1944,Jason Lewis,2023-12-13,2023-12-26,25853.06,Cigna,13,Charge,25853.06,0.0
+1945,David Navarro,2022-01-13,2022-02-04,21888.75,Unitedhealthcare,22,Charge,21888.75,0.0
+1946,Robert Thomas,2023-09-30,2023-10-03,8727.8,Blue Cross,3,Charge,8727.8,0.0
+1947,David Velazquez,2021-06-06,2021-06-19,43526.02,Cigna,13,Charge,43526.02,0.0
+1948,Sarah Boyd,2020-12-22,2020-12-24,11000.04,Aetna,2,Charge,11000.04,0.0
+1949,Beverly Cruz,2019-05-19,2019-06-18,7343.63,Medicare,30,Charge,7343.63,0.0
+1950,William Hubbard,2019-08-19,2019-08-24,29884.54,Cigna,5,Charge,29884.54,0.0
+1951,Brandon Gallagher,2020-08-05,2020-08-09,45818.96,Unitedhealthcare,4,Charge,45818.96,0.0
+1952,Omar Dorsey,2019-06-07,2019-07-07,40223.82,Unitedhealthcare,30,Charge,40223.82,0.0
+1953,Lisa Forbes,2023-04-27,2023-05-01,34368.89,Aetna,4,Charge,34368.89,0.0
+1954,Mrs. Samantha Hernandez Dds,2020-04-09,2020-04-12,22344.41,Unitedhealthcare,3,Charge,22344.41,0.0
+1955,Craig Holloway,2020-03-23,2020-04-07,8047.55,Aetna,15,Charge,8047.55,0.0
+1956,Spencer Burke,2021-03-20,2021-03-24,39546.58,Aetna,4,Charge,39546.58,0.0
+1957,Amy Osborn,2020-10-27,2020-11-19,43980.08,Medicare,23,Charge,43980.08,0.0
+1958,Kaitlin Newton,2019-10-19,2019-11-09,25231.35,Aetna,21,Charge,25231.35,0.0
+1959,Brooke Miles,2021-04-01,2021-04-03,22786.08,Unitedhealthcare,2,Charge,22786.08,0.0
+1960,Reginald Wright,2020-04-25,2020-05-03,26886.66,Aetna,8,Charge,26886.66,0.0
+1961,Brian Mitchell,2020-09-04,2020-09-06,6360.98,Cigna,2,Charge,6360.98,0.0
+1962,Valerie Ward,2020-03-03,2020-03-06,32968.68,Blue Cross,3,Charge,32968.68,0.0
+1963,Joshua Eaton,2021-05-25,2021-06-13,8315.33,Unitedhealthcare,19,Charge,8315.33,0.0
+1964,Andrea Howard,2020-08-30,2020-09-11,4813.49,Medicare,12,Charge,4813.49,0.0
+1965,Amy Cunningham,2023-12-09,2023-12-11,7067.22,Aetna,2,Charge,7067.22,0.0
+1966,Jennifer Fisher,2020-11-24,2020-12-23,13160.55,Medicare,29,Charge,13160.55,0.0
+1967,Jennifer Taylor,2022-10-08,2022-11-01,6846.32,Cigna,24,Charge,6846.32,0.0
+1968,Lisa Ingram,2021-01-25,2021-02-05,22690.6,Blue Cross,11,Charge,22690.6,0.0
+1969,Jessica Lynch,2022-11-17,2022-12-09,12914.29,Medicare,22,Charge,12914.29,0.0
+1970,William Hughes,2022-03-15,2022-04-14,24023.89,Medicare,30,Charge,24023.89,0.0
+1971,Karen Singh,2022-08-21,2022-09-07,40909.49,Aetna,17,Charge,40909.49,0.0
+1972,Kayla Smith,2023-08-27,2023-09-08,34829.85,Blue Cross,12,Charge,34829.85,0.0
+1973,Denise James,2020-06-21,2020-06-28,4321.91,Blue Cross,7,Charge,4321.91,0.0
+1974,Michael Ho,2020-10-10,2020-10-17,47380.38,Cigna,7,Charge,47380.38,0.0
+1975,Amy Warren,2019-12-07,2019-12-09,7081.85,Blue Cross,2,Charge,7081.85,0.0
+1976,Shelly Johnston,2021-09-24,2021-10-07,30369.45,Aetna,13,Charge,30369.45,0.0
+1977,Craig Doyle,2021-07-02,2021-07-16,34231.59,Cigna,14,Charge,34231.59,0.0
+1978,Brianna Turner,2019-08-29,2019-09-28,19243.44,Blue Cross,30,Charge,19243.44,0.0
+1979,Carlos Hampton,2020-12-20,2021-01-07,25765.42,Cigna,18,Charge,25765.42,0.0
+1980,Shawn Miller,2022-10-14,2022-10-23,4399.87,Blue Cross,9,Charge,4399.87,0.0
+1981,Richard Franklin,2020-06-10,2020-06-19,9418.1,Blue Cross,9,Charge,9418.1,0.0
+1982,Rachel Martinez Dvm,2021-12-24,2022-01-18,4439.68,Aetna,25,Charge,4439.68,0.0
+1983,Stephanie Stephenson,2022-03-15,2022-04-02,37334.37,Unitedhealthcare,18,Charge,37334.37,0.0
+1984,Terri Torres,2023-03-20,2023-04-08,19128.38,Cigna,19,Charge,19128.38,0.0
+1985,Andre Carr,2023-04-02,2023-05-01,48387.94,Cigna,29,Charge,48387.94,0.0
+1986,Robert Ellis,2023-02-12,2023-02-23,38230.54,Medicare,11,Charge,38230.54,0.0
+1987,Ricardo Tucker,2021-03-05,2021-03-11,15633.18,Unitedhealthcare,6,Charge,15633.18,0.0
+1988,Caroline Price,2019-11-07,2019-11-24,31884.52,Aetna,17,Charge,31884.52,0.0
+1989,Leslie Davis,2022-01-08,2022-02-02,26831.27,Cigna,25,Charge,26831.27,0.0
+1990,Kimberly Lyons,2023-11-24,2023-12-22,5863.55,Medicare,28,Charge,5863.55,0.0
+1991,Jenny Nichols,2022-07-19,2022-08-14,7093.44,Medicare,26,Charge,7093.44,0.0
+1992,Michael Friedman,2019-10-15,2019-11-05,35071.94,Aetna,21,Charge,35071.94,0.0
+1993,Samantha Dorsey,2021-07-18,2021-08-15,34358.69,Cigna,28,Charge,34358.69,0.0
+1994,James Thompson,2024-02-28,2024-03-17,12918.48,Unitedhealthcare,18,Charge,12918.48,0.0
+1995,Michelle Beltran,2023-08-28,2023-09-02,25636.79,Cigna,5,Charge,25636.79,0.0
+1996,Mark Berger,2023-12-14,2023-12-17,44951.98,Medicare,3,Charge,44951.98,0.0
+1997,Donald Mcdaniel,2021-02-25,2021-03-26,38670.14,Aetna,29,Charge,38670.14,0.0
+1998,James Walsh,2022-07-22,2022-08-20,46936.12,Unitedhealthcare,29,Charge,46936.12,0.0
+1999,Michelle Ellis,2022-04-04,2022-04-20,11694.03,Aetna,16,Charge,11694.03,0.0

@@ -11,13 +11,12 @@ def _clean_text(series: pd.Series, fill_value: str| None = None) -> pd.Series:
         .replace("", pd.NA)
     ) 
     return cleaned.fillna(fill_value) if fill_value is not None else cleaned
-
-            
+ 
 
 def primary_df(a: pd.DataFrame) -> pd.DataFrame:
     # 1. Remove duplicates
     a = a.drop_duplicates()
-    
+
     # 2. Fiiling the nullable columns
     a["Medication"] = _clean_text(a["Medication"],"None Prescribed")
     a["Test Results"] = _clean_text(a["Test Results"],"None Conducted")
@@ -47,6 +46,8 @@ def primary_df(a: pd.DataFrame) -> pd.DataFrame:
 
     for col in text_cols:
         a[col] = _clean_text(a[col],"Unknown")
+
+    
     return a
 
 def date_check(a):
@@ -79,7 +80,7 @@ def billing_df(a):
 
 # DataFrame 3. Medical Details
 def medical_df(a):
-    medical_df = a[["Name",  "Blood Type", "Doctor","Hospital","Medical Condition","Medication", "Test Results"]].copy()
+    medical_df = a[["Name",  "Blood Type", "Doctor","Hospital","Room Number","Admission Type","Medical Condition","Test Results","Medication"]].copy()
     return medical_df
 
 def transform_data(raw_df: pd.DataFrame) -> pd.DataFrame:
@@ -92,19 +93,22 @@ def transform_data(raw_df: pd.DataFrame) -> pd.DataFrame:
     age_check(cleaned_df)
 
     # Check Directory Presence
-    Output_Dir = Path("data/processed_data")
+    Output_Dir = Path("data/processed_data/transformed_data")
     Output_Dir.mkdir(parents=True, exist_ok=True)
 
     # Save the cleaned and transformed data
     outputs = {
-        "cleaned_data.csv": cleaned_df,
-        "patient_data.csv": patient_df(cleaned_df),
-        "billing_data.csv": billing_df(cleaned_df),
-        "medical_data.csv": medical_df(cleaned_df),
+        "cleaned_data.parquet": cleaned_df,
+        "patient_data.parquet": patient_df(cleaned_df),
+        "billing_data.parquet": billing_df(cleaned_df),
+        "medical_data.parquet": medical_df(cleaned_df),
     }
 
     for filename,table in outputs.items():
-        table.to_csv(Output_Dir/filename,index=True)
+        table.to_csv(Output_Dir/filename,index=True, index_label="S. No.")
 
-    print("Data transformation complete. Cleaned data and separate DataFrames have been saved.")
+
+    print("Data transformation complete.\nCleaned data and separate DataFrames have been saved.")
     return cleaned_df
+
+
