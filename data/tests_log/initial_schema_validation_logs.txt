@@ -1,2 +1,0 @@
-Raw data schema validation passed. Validated DataFrame: rows-2000; columns-15, 2026-12-11 14:34:10 
-Raw data schema validation passed. Validated DataFrame: rows-2000; columns-15, 2026-12-11 14:35:14 

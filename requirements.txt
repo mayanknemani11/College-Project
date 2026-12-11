@@ -1,6 +1,4 @@
 pandas
-numpy
-pytest
 pandera
-matplotlib
+numpy
 scikit-learn

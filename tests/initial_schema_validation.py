@@ -35,18 +35,20 @@ def validate_rawdata_schema(a: pd.DataFrame) -> pd.DataFrame:
     assert not a.empty, f"The latest uploaded file is empty."
 
     results_log = ""
-    
+    status = " "
     try: # Validate the raw data against the schema in the try block
         results = Raw_DataSchema.validate(a, lazy = True)
+        status = "INFO"
         results_log = f"Raw data schema validation passed. Validated DataFrame: rows-{len(a)}; columns-{len(a.columns)}"
         return results
     except SchemaErrors as e: # Catched the errors that occur while running the function. 
-        results_log = f"Raw data schema validation failed: {e.failure_cases}"
+        status = "ERROR"
+        results_log = f"Raw data schema validation failed: \n {e.failure_cases.to_string(index=False)}"
         raise
     finally:
         timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-        output_log = Path("data/tests_log/initial_schema_validation_logs.txt")
+        output_log = Path("data/tests_log/initial_schema_validation_logs.log")
         output_log.parent.mkdir(parents=True, exist_ok=True)  # Ensure the directory exists
         with open(output_log, "a", encoding="utf-8") as log_file:
-            log_file.write(f"{results_log}, {timestamp} \n")
+            log_file.write(f"{timestamp}, {status}, {results_log} \n")
             
