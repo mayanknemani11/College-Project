@@ -83,8 +83,9 @@ def Insurance_Provider_Reimbursement(df: pd.DataFrame) -> pd.DataFrame:
 	to improve bed turnover and reduce bottlenecks.
 '''
 def Length_of_stay_Optimization(df: pd.DataFrame) -> pd.DataFrame:
-	df["Length_of_Stay"] = (df["Date of Discharge"] - df["Date of Admission"]).dt.days.astype("Int64")
-	df_group = df.groupby(["Medical Condition","Admission Type"],as_index = False).agg(
+	df_new = df.copy()
+	df_new["Length_of_Stay"] = (df_new["Date of Discharge"] - df_new["Date of Admission"]).dt.days.astype("Int64")
+	df_group = df_new.groupby(["Medical Condition","Admission Type"],as_index = False).agg(
 							Count_of_Patients = ("Billing Amount", "count"),
 							Avg_Stay_Duration = ("Length_of_Stay","mean"),
              				Total_Stay_Duration = ("Length_of_Stay", "sum")
@@ -104,21 +105,21 @@ def Length_of_stay_Optimization(df: pd.DataFrame) -> pd.DataFrame:
 3. Clinical Care & Resource Allocation -
 
     3.1 Track Medication & Treatment Patterns:
-        Cross-reference Medical Condition with prescribed 
-		Medication (Paracetamol, Ibuprofen, Lipitor, Penicillin, Aspirin) 
+        Cross-reference Medical Condition with prescribed Medication 
+		(Paracetamol, Ibuprofen, Lipitor, Penicillin, Aspirin) 
 		to manage pharmacy inventory and verify treatment consistency.
 '''
 def Tracking_medication_treatment(df: pd.DataFrame) -> pd.DataFrame:
 	df_group = df.groupby(["Medical Condition","Medication"],as_index = False).agg(
 								Count_of_Patients = ("Billing Amount", "count"),
 								Total_Billed = ("Billing Amount", "sum"),
-								Avg_Cost = ("Billing Amount","mean"),		
+								Avg_Cost = ("Billing Amount","mean"),
 								)
 		
 	currency_cols = ["Total_Billed","Avg_Cost"]
 	df_group[currency_cols] = df_group[currency_cols].round(2)
 	
-	condtional_group = df_group.groupby("Medication")["Count_of_Patients"].transform("sum")
+	condtional_group = df_group.groupby("Medical Condition")["Count_of_Patients"].transform("sum")
 	df_group["Patient Volume"] = ((df_group["Count_of_Patients"]/condtional_group)*100).round(2)
 	return df_group.sort_values(by="Patient Volume",ascending=False)
 
@@ -133,7 +134,7 @@ def Diagnostic_eval(df: pd.DataFrame) -> pd.DataFrame:
 								Count_of_Patients = ("Billing Amount", "count")		
 								)
 	
-	condtional_group = df_group.groupby("Test Results")["Count_of_Patients"].transform("sum")
+	condtional_group = df_group.groupby(["Medical Condition","Admission Type"])["Count_of_Patients"].transform("sum")
 	df_group["Test_result_share_pct"] = ((df_group["Count_of_Patients"]/condtional_group)*100).round(2)
 
 	df_pivoted = df_group.pivot(
@@ -153,34 +154,34 @@ def Diagnostic_eval(df: pd.DataFrame) -> pd.DataFrame:
 		alongside demographics to identify readmission rates
 		for chronic conditions like Diabetes and Hypertension.
 '''
-def Patient_demographic(df: pd.DataFrame) -> pd.DataFrame:
-	df_group = df.sort_values(by=["Name", "Date of Admission"]).copy()
-	df_group["Days_since_last_Discharge"] = (
-		df_group["Date of Admission"] - df_group["Date of Discharge"].shift(1)
-	).dt.days.clip(lower=0)
-	df_readmission_rate = df_group.groupby(["Name", "Age", "Gender"], as_index=False).agg(
+def add_visiting_gap(df: pd.DataFrame) -> pd.DataFrame:
+	df_sorted = df.sort_values(by=["Name","Gender","Blood Type","Date of Admission"]).copy()
+	prev_discharge = df_sorted.groupby(["Name","Gender","Blood Type"])["Date of Discharge"].shift(1)
+	df_sorted["Days_since_last_Discharge"] = (df_sorted["Date of Admission"] - prev_discharge).dt.days.clip(lower=0)
+	return df_sorted
+
+def readmission_rate_func(df: pd.DataFrame) -> pd.DataFrame:
+	df_group = add_visiting_gap(df)
+	df_readmission_rate = df_group.groupby(["Name", "Gender","Blood Type"], as_index=False).agg(
+		Age = ("Age","max"),
 		Total_Visits=("Date of Admission", "count"),
 		First_Visit=("Date of Admission", "min"),
 		Last_Visit=("Date of Admission", "max"),
 		Avg_Visiting_Gap=("Days_since_last_Discharge", "mean"),
 		Total_Billing=("Billing Amount", "sum")
-	).query("Total_Visits > 1").sort_values(
-		by="Total_Visits", ascending=False, ignore_index=True
-	)
+	).query("Total_Visits > 1").sort_values(by="Total_Visits", ascending=False, ignore_index=True)
+
 	df_readmission_rate["Avg_Visiting_Gap"] = df_readmission_rate["Avg_Visiting_Gap"].round()
-	df_readmission_rate.index = df_readmission_rate.index + 1
+	df_readmission_rate["Total_Billing"] = df_readmission_rate["Total_Billing"].round()
 	return df_readmission_rate
 
 
 def readmission_to_condition(df: pd.DataFrame) -> pd.DataFrame:
-	df_group = df.sort_values(by=["Name", "Date of Admission"]).copy()
-	df_group["Days_since_last_Discharge"] = (
-		df_group["Date of Admission"] - df_group["Date of Discharge"].shift(1)
-	).dt.days.clip(lower=0)
-	df_group["Readmission_under_30days"] = df_group["Days_since_last_Discharge"].between(
-		0, 30, inclusive="both"
-	)
-	df_readmission_on_medical_connec = df_group.groupby("Medical Condition").agg(
+	#df_group = df.sort_values(by=["Name", "Date of Admission"]).copy()
+	df_group = add_visiting_gap(df)
+	df_group["Readmission_under_30days"] = df_group["Days_since_last_Discharge"].between(0,30,inclusive="both")
+
+	df_readmission_on_medical_connec = df_group.groupby("Medical Condition", as_index = False).agg(
 		Total_patients=("Name", "count"),
 		Readmission_under30days=("Readmission_under_30days", "sum")
 	).assign(
@@ -194,7 +195,7 @@ def readmission_to_condition(df: pd.DataFrame) -> pd.DataFrame:
 	return df_readmission_on_medical_connec
 
 # Main function to get the output
-def main_output(df: pd.DataFrame) -> pd.DataFrame:
+def main_output(df: pd.DataFrame) -> None:
 	
 # Business Requirement 1.1 - Diagnostic Analysis (Cost against Medical Condition)''' 
 	cost_vs_medication = High_Cost_against_Condition(df)
@@ -210,7 +211,7 @@ def main_output(df: pd.DataFrame) -> pd.DataFrame:
 # Business Requirement 3.2 - 
 	Diagnostic_eval_var = Diagnostic_eval(df)
 # Business Requirement 4.1 - 
-	readmission_rate = Patient_demographic(df)
+	readmission_rate = readmission_rate_func(df)
 	readmission_on_medical_connec = readmission_to_condition(df)
 
 
@@ -223,10 +224,10 @@ def main_output(df: pd.DataFrame) -> pd.DataFrame:
 			"BR_3_1_medication_against_treatment": medication_against_treatment,
 			"BR_3_2_Diagnostic_eval_": Diagnostic_eval_var,
 			"BR_4_1_readmission_rate": readmission_rate,
-			"BR_4_1_readmission_against_condition": readmission_on_medical_connec,
-			#"Additional_analysis":
+			"BR_4_1_readmission_against_condition": readmission_on_medical_connec
 			}
 
 	for filename, df_out in Final_output.items():
 		df_out.to_csv(processed_dir/f"{filename}.csv", index = False)
-
+	
+	return
