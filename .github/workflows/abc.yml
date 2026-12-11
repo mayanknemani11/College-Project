@@ -50,7 +50,7 @@ jobs:
         with:
           name: healthcare-pipeline-outputs
           path: |
-            data/processed_data/*.csv
+            data/processed_data/Final_Output/*.csv
             data/tests_log/*.log
           if-no-files-found: warn
 
