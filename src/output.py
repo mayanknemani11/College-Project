@@ -1,11 +1,12 @@
-#from pathlib import Path
+from pathlib import Path
 import pandas as pd 
 import numpy as np
 
-'''
+
 Repo_dir = Path(__file__).resolve().parent.parent
 processed_dir = Repo_dir/"data"/"processed_data"/"transformed_data"
 
+'''
 cleaned_df = pd.read_parquet(processed_dir/"cleaned_data.parquet")
 medical_df = pd.read_parquet(processed_dir/"medical_data.parquet")
 patient_df = pd.read_parquet(processed_dir/"patient_data.parquet")
@@ -135,10 +136,10 @@ def main_output(df: pd.DataFrame) -> pd.DataFrame:
 			"BR_1_1_cost_v_medical_condition": cost_vs_medication,
 			"BR_1_2_ins_pvd_reimbursement": ins_pvd_reimbursement, 
 			"BR_2_1_optimizing_stay_duration": stay_duration 
-			"BR_2_2_": 
-			"BR_3_1_":   
-			"BR_3_2_":
-			"Additional_analysis":
+			#"BR_2_2_": 
+			#"BR_3_1_:   
+			#"BR_3_2_":
+			#"Additional_analysis":
 			}
 
 	for filename, df_out in Final_output.items():
