@@ -189,6 +189,7 @@ def readmission_to_condition(df: pd.DataFrame) -> pd.DataFrame:
 			(x["Readmission_under30days"] / x["Total_patients"]) * 100
 		)
 	).sort_values(by="Readmission_pct", ascending=False, ignore_index=True)
+	
 	df_readmission_on_medical_connec["Readmission_pct"] = (
 		df_readmission_on_medical_connec["Readmission_pct"].round(2)
 	)
@@ -223,8 +224,8 @@ def main_output(df: pd.DataFrame) -> None:
 			#"BR_2_2_"
 			"BR_3_1_medication_against_treatment": medication_against_treatment,
 			"BR_3_2_Diagnostic_eval_": Diagnostic_eval_var,
-			"BR_4_1_readmission_rate": readmission_rate,
-			"BR_4_1_readmission_against_condition": readmission_on_medical_connec
+			"BR_4_readmission_rate": readmission_rate,
+			"BR_4_readmission_against_condition": readmission_on_medical_connec
 			}
 
 	for filename, df_out in Final_output.items():
