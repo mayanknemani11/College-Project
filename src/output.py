@@ -4,7 +4,8 @@ import numpy as np
 
 
 Repo_dir = Path(__file__).resolve().parent.parent
-processed_dir = Repo_dir/"data"/"processed_data"/"transformed_data"
+processed_dir = Repo_dir/"data"/"processed_data"/"Final_Output"
+processed_dir.mkdir(parents=True, exist_ok=True)
 
 '''
 cleaned_df = pd.read_parquet(processed_dir/"cleaned_data.parquet")
@@ -31,14 +32,14 @@ def High_Cost_against_Condition(df: pd.DataFrame) -> pd.DataFrame:
 	df_group = df.groupby(["Medical Condition","Medication"],as_index = False).agg(
 							Count_of_Patients = ("Billing Amount", "count"),
 							Total_Billed = ("Billing Amount", "sum"),
-							Total_Earning = ("Gross Amount","sum"),
-							Total_Due = ("Net Amount", "sum"),
+							Total_Earning = ("Billing Amount",lambda x:x[x>0].sum()),
+							Total_Due = ("Billing Amount",lambda x:x[x<0].sum()),
 							Avg_Cost = ("Billing Amount","mean"),
 							Median_Cost = ("Billing Amount", "median")
 							)
 	
 	currency_cols = ["Total_Billed", "Total_Earning", "Total_Due", "Avg_Cost", "Median_Cost"]
-	df_group = df_group[currency_cols] = df_group[currency_cols].round(2)
+	df_group[currency_cols] = df_group[currency_cols].round(2)
 
 	return df_group.sort_values(by="Total_Billed", ascending=False)
 
@@ -82,6 +83,7 @@ def Insurance_Provider_Reimbursement(df: pd.DataFrame) -> pd.DataFrame:
 	to improve bed turnover and reduce bottlenecks.
 '''
 def Length_of_stay_Optimization(df: pd.DataFrame) -> pd.DataFrame:
+	df["Length_of_Stay"] = (df["Date of Discharge"] - df["Date of Admission"]).dt.days.astype("Int64")
 	df_group = df.groupby(["Medical Condition","Admission Type"],as_index = False).agg(
 							Count_of_Patients = ("Billing Amount", "count"),
 							Avg_Stay_Duration = ("Length_of_Stay","mean"),
