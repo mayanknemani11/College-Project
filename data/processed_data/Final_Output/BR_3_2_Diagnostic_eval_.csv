@@ -1,0 +1,19 @@
+Medical Condition,Admission Type,Abnormal,Inconclusive,Normal
+Arthritis,Elective,4.57,5.51,6.29
+Arthritis,Emergency,3.98,4.29,5.84
+Arthritis,Urgent,5.6,6.13,5.39
+Asthma,Elective,8.84,6.74,4.64
+Asthma,Emergency,6.33,4.9,6.44
+Asthma,Urgent,6.48,5.05,6.14
+Cancer,Elective,5.3,7.81,5.69
+Cancer,Emergency,7.66,5.36,5.99
+Cancer,Urgent,4.57,6.13,4.79
+Diabetes,Elective,5.45,6.28,5.39
+Diabetes,Emergency,4.57,5.67,7.04
+Diabetes,Urgent,5.6,4.59,4.79
+Hypertension,Elective,5.3,7.2,5.69
+Hypertension,Emergency,5.45,5.51,4.64
+Hypertension,Urgent,5.01,4.44,5.99
+Obesity,Elective,4.27,4.75,5.24
+Obesity,Emergency,4.12,4.44,4.79
+Obesity,Urgent,6.92,5.21,5.24

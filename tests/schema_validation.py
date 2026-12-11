@@ -39,11 +39,11 @@ def validate_rawdata_schema(a: pd.DataFrame) -> pd.DataFrame:
     try: # Validate the raw data against the schema in the try block
         results = Raw_DataSchema.validate(a, lazy = True)
         status = "INFO"
-        results_log = f"Raw data schema validation passed. Validated DataFrame: rows-{len(a)}; columns-{len(a.columns)}"
+        results_log = f"Raw data schema validation passed. Validated DataFrame: rows-{len(a)}; columns-{len(a.columns)}\n"
         return results
     except SchemaErrors as e: # Catched the errors that occur while running the function. 
         status = "ERROR"
-        results_log = f"Raw data schema validation failed: \n {e.failure_cases.to_string(index=False)}"
+        results_log = f"Raw data schema validation failed: \n {e.failure_cases.to_string(index=False)}\n"
         raise
     finally:
         timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")

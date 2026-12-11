@@ -38,28 +38,32 @@ def primary_df(a: pd.DataFrame) -> pd.DataFrame:
     a["Gender"] = _clean_text(a["Gender"],"Not Say")
 
     # 8. Standardize Columns
-    text_cols = [
-    "Admission Type",
-    "Insurance Provider",
-    "Hospital",
-    "Doctor"]
+    text_cols = ["Admission Type","Insurance Provider","Hospital","Doctor"]
 
     for col in text_cols:
         a[col] = _clean_text(a[col],"Unknown")
 
-    
+    # 9. Standardizing Age int type
+    a["Age"] = a["Age"].astype("Int64")
+
     return a
 
-def date_check(a):
-    check = a[a["Date of Discharge"] >= a["Date of Admission"]]
-    valid_rows = len(a) - len(check)
-    print(f"Number of invalid rows with (Date of Discharge) < (Date of Admission): {valid_rows}")
+def date_age_check(a: pd.DataFrame) -> pd.DataFrame:
+    valid_dates = a["Date of Discharge"] >= a["Date of Admission"]
+    invalid_dates = len(a) - valid_dates.sum()
+    print(f"Number of invalid rows with (Date of Discharge) < (Date of Admission): {invalid_dates}")
 
-def age_check(a):
     # Check for negative ages and more than 130 years of Age
-    invalid_ages = a[(a["Age"] < 0 )|(a["Age"] > 130)]
-    num_invalid_ages = len(invalid_ages)
+    valid_ages = a["Age"].between(0,130, inclusive="both")
+    num_invalid_ages = len(a) - valid_ages.sum()
     print(f"Number of invalid rows with (Age < 0) or (Age > 130): {num_invalid_ages}")
+
+    if num_invalid_ages > 0:
+        a["Age"] = a["Age"].where(valid_ages,pd.NA)
+    
+    if invalid_dates > 0:
+        a["Date of Discharge"] = a["Date of Discharge"].where(valid_dates,pd.NaT)
+    return a
 
 # DataFrame 1: Patient Details 
 def patient_df(a):
@@ -88,10 +92,9 @@ def transform_data(raw_df: pd.DataFrame) -> pd.DataFrame:
     # Transform the data
     cleaned_df = primary_df(raw_df)
     
-    # Perform checks
-    date_check(cleaned_df)
-    age_check(cleaned_df)
-
+    # Perform date's and age checks
+    date_age_check(cleaned_df)
+    
     # Check Directory Presence
     Output_Dir = Path("data/processed_data/transformed_data")
     Output_Dir.mkdir(parents=True, exist_ok=True)
@@ -108,7 +111,7 @@ def transform_data(raw_df: pd.DataFrame) -> pd.DataFrame:
         table.to_parquet(Output_Dir/filename,index=False)
 
 
-    print("Data transformation complete.\nCleaned data and separate DataFrames have been saved.")
+    #print("Data transformation complete.\n","Cleaned data and separate DataFrames have been saved.\n")
     return cleaned_df
 
 

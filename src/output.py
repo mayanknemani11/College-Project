@@ -118,26 +118,82 @@ def Tracking_medication_treatment(df: pd.DataFrame) -> pd.DataFrame:
 	currency_cols = ["Total_Billed","Avg_Cost"]
 	df_group[currency_cols] = df_group[currency_cols].round(2)
 	
-	condtional_group = df_group.groupby("Medication")["Count of Patients"].transform("sum")
-	df_group["Patient Volume"] = ((df_group["Count_of_Patient"]/condtional_group)*100).round(2)
+	condtional_group = df_group.groupby("Medication")["Count_of_Patients"].transform("sum")
+	df_group["Patient Volume"] = ((df_group["Count_of_Patients"]/condtional_group)*100).round(2)
 	return df_group.sort_values(by="Patient Volume",ascending=False)
 
 '''
     3.2 Evaluate Diagnostic Outcomes:
-        Assess the distribution of Test Results (Normal, Abnormal, Inconclusive)
+        Assess the distribution of Test Resultss (Normal, Abnormal, Inconclusive)
 		by condition and admission type to identify areas where
 		diagnostic accuracy or follow-up protocols need improvement.
 '''
+def Diagnostic_eval(df: pd.DataFrame) -> pd.DataFrame:
+	df_group = df.groupby(["Test Results","Medical Condition","Admission Type"],as_index = False).agg(
+								Count_of_Patients = ("Billing Amount", "count")		
+								)
+	
+	condtional_group = df_group.groupby("Test Results")["Count_of_Patients"].transform("sum")
+	df_group["Test_result_share_pct"] = ((df_group["Count_of_Patients"]/condtional_group)*100).round(2)
+
+	df_pivoted = df_group.pivot(
+		index = ["Medical Condition","Admission Type"],
+		columns="Test Results",
+		values="Test_result_share_pct"
+	).reset_index()
+	df_pivoted.columns.name = None
+	df_pivoted.index = df_pivoted.index+1
+	return df_pivoted
 
 '''
 4. Patient Demographics -
 
     4.1 Track Repeat Visits:
-        Standardize patient Name formatting (fixing mixed capitalization) alongside demographics to identify readmission rates for chronic conditions like Diabetes and Hypertension.
+        Standardize patient Name formatting (fixing mixed capitalization) 
+		alongside demographics to identify readmission rates
+		for chronic conditions like Diabetes and Hypertension.
 '''
+def Patient_demographic(df: pd.DataFrame) -> pd.DataFrame:
+	df_group = df.sort_values(by=["Name", "Date of Admission"]).copy()
+	df_group["Days_since_last_Discharge"] = (
+		df_group["Date of Admission"] - df_group["Date of Discharge"].shift(1)
+	).dt.days.clip(lower=0)
+	df_readmission_rate = df_group.groupby(["Name", "Age", "Gender"], as_index=False).agg(
+		Total_Visits=("Date of Admission", "count"),
+		First_Visit=("Date of Admission", "min"),
+		Last_Visit=("Date of Admission", "max"),
+		Avg_Visiting_Gap=("Days_since_last_Discharge", "mean"),
+		Total_Billing=("Billing Amount", "sum")
+	).query("Total_Visits > 1").sort_values(
+		by="Total_Visits", ascending=False, ignore_index=True
+	)
+	df_readmission_rate["Avg_Visiting_Gap"] = df_readmission_rate["Avg_Visiting_Gap"].round()
+	df_readmission_rate.index = df_readmission_rate.index + 1
+	return df_readmission_rate
 
 
+def readmission_to_condition(df: pd.DataFrame) -> pd.DataFrame:
+	df_group = df.sort_values(by=["Name", "Date of Admission"]).copy()
+	df_group["Days_since_last_Discharge"] = (
+		df_group["Date of Admission"] - df_group["Date of Discharge"].shift(1)
+	).dt.days.clip(lower=0)
+	df_group["Readmission_under_30days"] = df_group["Days_since_last_Discharge"].between(
+		0, 30, inclusive="both"
+	)
+	df_readmission_on_medical_connec = df_group.groupby("Medical Condition").agg(
+		Total_patients=("Name", "count"),
+		Readmission_under30days=("Readmission_under_30days", "sum")
+	).assign(
+		Readmission_pct=lambda x: (
+			(x["Readmission_under30days"] / x["Total_patients"]) * 100
+		)
+	).sort_values(by="Readmission_pct", ascending=False, ignore_index=True)
+	df_readmission_on_medical_connec["Readmission_pct"] = (
+		df_readmission_on_medical_connec["Readmission_pct"].round(2)
+	)
+	return df_readmission_on_medical_connec
 
+# Main function to get the output
 def main_output(df: pd.DataFrame) -> pd.DataFrame:
 	
 # Business Requirement 1.1 - Diagnostic Analysis (Cost against Medical Condition)''' 
@@ -150,18 +206,24 @@ def main_output(df: pd.DataFrame) -> pd.DataFrame:
 # Business Requirement 2.2 - Predictive Analysis
 	
 # Business Requirement 3.1 - 
-	
+	medication_against_treatment = Tracking_medication_treatment(df)
 # Business Requirement 3.2 - 
-	
+	Diagnostic_eval_var = Diagnostic_eval(df)
+# Business Requirement 4.1 - 
+	readmission_rate = Patient_demographic(df)
+	readmission_on_medical_connec = readmission_to_condition(df)
+
 
 
 	Final_output = {
 			"BR_1_1_cost_v_medical_condition": cost_vs_medication,
 			"BR_1_2_ins_pvd_reimbursement": ins_pvd_reimbursement, 
-			"BR_2_1_optimizing_stay_duration": stay_duration 
-			#"BR_2_2_": 
-			#"BR_3_1_:   
-			#"BR_3_2_":
+			"BR_2_1_optimizing_stay_duration": stay_duration,
+			#"BR_2_2_"
+			"BR_3_1_medication_against_treatment": medication_against_treatment,
+			"BR_3_2_Diagnostic_eval_": Diagnostic_eval_var,
+			"BR_4_1_readmission_rate": readmission_rate,
+			"BR_4_1_readmission_against_condition": readmission_on_medical_connec,
 			#"Additional_analysis":
 			}
 
