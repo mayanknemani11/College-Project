@@ -7,12 +7,6 @@ Repo_dir = Path(__file__).resolve().parent.parent
 processed_dir = Repo_dir/"data"/"processed_data"/"Final_Output"
 processed_dir.mkdir(parents=True, exist_ok=True)
 
-'''
-cleaned_df = pd.read_parquet(processed_dir/"cleaned_data.parquet")
-medical_df = pd.read_parquet(processed_dir/"medical_data.parquet")
-patient_df = pd.read_parquet(processed_dir/"patient_data.parquet")
-billing_df = pd.read_parque(processed_dir/"billing_data.parquet")
-'''
 
 # 1. Financial & Revenue Cycle Management -
 
@@ -59,14 +53,11 @@ def Insurance_Provider_Reimbursement(df: pd.DataFrame) -> pd.DataFrame:
                             Total_Billed = ("Billing Amount", "sum")
 							).assign(
 								Patient_Volume =lambda x: np.round(
-									((x["Count_of_Patients"]/x["Count_of_Patients"].sum())*100),2
+									((x["Count_of_Patients"]/x["Count_of_Patients"].sum())*100),4
                                 )
                             )
 
 	df_group = df_group.sort_values(by="Patient_Volume", ascending=False).reset_index(drop=True)
-
-	# The line below ONLY provides a string formatting with '%' in the final csv:
-	df_group["Patient_Volume"] = df_group["Patient_Volume"].map("{:.2f}%".format)
 
 	currency_cols = ["Total_Billed", "Avg_Cost"]
 	df_group[currency_cols] = df_group[currency_cols].round(2)
@@ -95,11 +86,42 @@ def Length_of_stay_Optimization(df: pd.DataFrame) -> pd.DataFrame:
 	return df_group 
 
 '''
-2.2 Forecast Seasonal Admission Trends:
+2.2 Historical Seasonal Admission Trends:
 	Analyze Date of Admission over time (by month, quarter, and year)
 	to predict peak hospital demand and schedule clinical staff accordingly.
 '''
+def seasonal_admission_trend(df: pd.DataFrame) -> pd.DataFrame:
+	df_new= df.copy()
 
+	#Setting Admission Dates as Index and sorting them 
+	df_new = df_new.set_index("Date of Admission").sort_index()
+
+	#Using the resample function to group each month 
+	df_new_ME = df_new.resample("ME").size().rename('Monthly Admission').to_frame()
+
+	#Pre-calculating trend
+	#Baseline Avg.: for 12 Months Period
+	df_new_ME["Rolling_12M_Avg"] = df_new_ME['Monthly Admission'].rolling(window=12, min_periods=1).mean().round()
+
+	#Monthly Growth Pct: in %
+	df_new_ME["Monthly_Growth_Pct"] = (((df_new_ME['Monthly Admission'] - df_new_ME["Rolling_12M_Avg"])/df_new_ME["Rolling_12M_Avg"])*100).round(2)
+
+	#YoY Growth - By checking Avg.in Numbers
+	df_new_ME["Prior_Year_Adms"] = df_new_ME["Rolling_12M_Avg"].shift(12)
+
+	#Long Term Growth Percentage: Per 12 Months in %
+	df_new_ME["Pct_YoY"] = (((df_new_ME["Rolling_12M_Avg"] - df_new_ME["Prior_Year_Adms"])/df_new_ME["Prior_Year_Adms"])*100).round(2)
+
+	#Long Term Growth Percentage: Per Month
+	df_new_ME["YoY_Growth"] = (df_new_ME["Monthly Admission"].pct_change(periods=12)).round(2)
+	
+	#Reseting index and adding clean columns for Power BI slicers
+	df_new_ME["Yearly-Quarter"] = df_new_ME.index.to_period("Q").astype(str)
+	df_new_ME["Year"] = df_new_ME.index.to_period("Y").astype(str)
+	df_new_ME["Month"] = df_new_ME.index.to_period("M").astype(str)
+	df_new_ME = df_new_ME.reset_index()
+
+	return df_new_ME
 
 '''
 3. Clinical Care & Resource Allocation -
@@ -160,9 +182,9 @@ def add_visiting_gap(df: pd.DataFrame) -> pd.DataFrame:
 	df_sorted["Days_since_last_Discharge"] = (df_sorted["Date of Admission"] - prev_discharge).dt.days.clip(lower=0)
 	return df_sorted
 
-def readmission_rate_func(df: pd.DataFrame) -> pd.DataFrame:
-	df_group = add_visiting_gap(df)
-	df_readmission_rate = df_group.groupby(["Name", "Gender","Blood Type"], as_index=False).agg(
+def readmission_rate_func(df_group: pd.DataFrame) -> pd.DataFrame:
+	df_new = df_group.copy()
+	df_readmission_rate = df_new.groupby(["Name", "Gender","Blood Type"], as_index=False).agg(
 		Age = ("Age","max"),
 		Total_Visits=("Date of Admission", "count"),
 		First_Visit=("Date of Admission", "min"),
@@ -170,18 +192,16 @@ def readmission_rate_func(df: pd.DataFrame) -> pd.DataFrame:
 		Avg_Visiting_Gap=("Days_since_last_Discharge", "mean"),
 		Total_Billing=("Billing Amount", "sum")
 	).query("Total_Visits > 1").sort_values(by="Total_Visits", ascending=False, ignore_index=True)
-
 	df_readmission_rate["Avg_Visiting_Gap"] = df_readmission_rate["Avg_Visiting_Gap"].round()
 	df_readmission_rate["Total_Billing"] = df_readmission_rate["Total_Billing"].round()
 	return df_readmission_rate
 
 
-def readmission_to_condition(df: pd.DataFrame) -> pd.DataFrame:
+def readmission_to_condition(df_group: pd.DataFrame) -> pd.DataFrame:
 	#df_group = df.sort_values(by=["Name", "Date of Admission"]).copy()
-	df_group = add_visiting_gap(df)
-	df_group["Readmission_under_30days"] = df_group["Days_since_last_Discharge"].between(0,30,inclusive="both")
-
-	df_readmission_on_medical_connec = df_group.groupby("Medical Condition", as_index = False).agg(
+	df_new = df_group.copy()
+	df_new["Readmission_under_30days"] = df_new["Days_since_last_Discharge"].between(0,30,inclusive="both")
+	df_readmission_on_medical_connec = df_new.groupby("Medical Condition", as_index = False).agg(
 		Total_patients=("Name", "count"),
 		Readmission_under30days=("Readmission_under_30days", "sum")
 	).assign(
@@ -206,14 +226,15 @@ def main_output(df: pd.DataFrame) -> None:
 # Business Requirement 2.1 - 
 	stay_duration = Length_of_stay_Optimization(df)
 # Business Requirement 2.2 - Predictive Analysis
-	
+	admission_trend = seasonal_admission_trend(df)
 # Business Requirement 3.1 - 
 	medication_against_treatment = Tracking_medication_treatment(df)
 # Business Requirement 3.2 - 
 	Diagnostic_eval_var = Diagnostic_eval(df)
 # Business Requirement 4.1 - 
-	readmission_rate = readmission_rate_func(df)
-	readmission_on_medical_connec = readmission_to_condition(df)
+	new_df = add_visiting_gap(df)
+	readmission_rate = readmission_rate_func(new_df)
+	readmission_on_medical_connec = readmission_to_condition(new_df)
 
 
 
@@ -221,14 +242,12 @@ def main_output(df: pd.DataFrame) -> None:
 			"BR_1_1_cost_v_medical_condition": cost_vs_medication,
 			"BR_1_2_ins_pvd_reimbursement": ins_pvd_reimbursement, 
 			"BR_2_1_optimizing_stay_duration": stay_duration,
-			#"BR_2_2_"
+			"BR_2_2_admission_trend": admission_trend,
 			"BR_3_1_medication_against_treatment": medication_against_treatment,
-			"BR_3_2_Diagnostic_eval_": Diagnostic_eval_var,
+			"BR_3_2_Diagnostic_eval": Diagnostic_eval_var,
 			"BR_4_readmission_rate": readmission_rate,
 			"BR_4_readmission_against_condition": readmission_on_medical_connec
 			}
 
 	for filename, df_out in Final_output.items():
 		df_out.to_csv(processed_dir/f"{filename}.csv", index = False)
-	
-	return
