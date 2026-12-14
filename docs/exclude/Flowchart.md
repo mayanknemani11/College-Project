@@ -1,19 +1,13 @@
-```mermaid
 flowchart TD
-    A["Data is ingestied in GitHub<br/>(Structured Data in CSV format)"] --> B["GitHub Action runs the YAML file<br/>(Creates virtual Ubuntu session, installs Python & modules)"]
-    
-    B --> C["Validate the data<br/>(Using Python's pandera and pytest modules)"]
+    A["Data is ingested from CSV<br/>(data/raw/healthcare_dataset.csv)"] --> B["GitHub Action runs YAML workflow<br/>(.github/workflows/ci.yml: Ubuntu, Ruff, Python)"]
+    B --> C["Validate raw data<br/>(src/schemas.py: RawHealthcareSchema & pytest)"]
     C -- Fail --> Stop1([Stop])
-    C -- Pass --> D["Data Transformation and grouping<br/>(Using Python's numpy and pandas modules)"]
-    
+    C -- Pass --> D["Data transformation & grouping<br/>(src/transform.py: pandas & numpy)"]
     D -- Fail --> Stop2([Stop])
-    D -- Pass --> E["Validate the transformed data<br/>(Using Python's pandera and pytest modules)"]
-    
+    D -- Pass --> E["Validate transformed data<br/>(src/schemas.py: CleanHealthcareSchema & pytest)"]
     E -- Fail --> Stop3([Stop])
-    E -- Pass --> F["Save the verified file at designated location<br/>(Using Python's numpy and pandas modules)"]
-    
-    F --> G["Verified data is used for visualization<br/>(Using Python or Power BI)"]
-```
+    E -- Pass --> F["Save verified Parquet & KPIs<br/>(src/output.py -> data/processed/clean_healthcare.parquet)"]
+    F --> G["Verified data used for visualization<br/>(Python or Power BI)"]
 
 <!--
 healthcare-analysis/
