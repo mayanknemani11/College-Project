@@ -82,7 +82,7 @@ def Length_of_stay_Optimization(df: pd.DataFrame) -> pd.DataFrame:
              				Total_Stay_Duration = ("Length_of_Stay", "sum")
 							)
 	df_group["Avg_Stay_Duration"] = df_group["Avg_Stay_Duration"].round().astype("Int64") 
-	df_group = df_group.sort_values(by="Avg_Stay_Duration", ascending=False).reset_index(drop=True)
+	df_group = df_group.sort_values(by=["Medical Condition","Avg_Stay_Duration"], ascending=False).reset_index(drop=True)
 	return df_group 
 
 '''
@@ -101,26 +101,25 @@ def seasonal_admission_trend(df: pd.DataFrame) -> pd.DataFrame:
 
 	#Pre-calculating trend
 	#Baseline Avg.: for 12 Months Period
-	df_new_ME["Rolling_12M_Avg"] = df_new_ME['Monthly Admission'].rolling(window=12, min_periods=1).mean().round()
+	df_new_ME["Rolling_12M_Avg"] = df_new_ME['Monthly Admission'].rolling(window=12, min_periods=1).mean().round().fillna()
 
 	#Monthly Growth Pct: in %
-	df_new_ME["Monthly_Growth_Pct"] = (((df_new_ME['Monthly Admission'] - df_new_ME["Rolling_12M_Avg"])/df_new_ME["Rolling_12M_Avg"])*100).round(2)
+	df_new_ME["Monthly_Growth_Pct"] = (((df_new_ME['Monthly Admission'] - df_new_ME["Rolling_12M_Avg"])/df_new_ME["Rolling_12M_Avg"])*100).round(2).fillna()
 
 	#YoY Growth - By checking Avg.in Numbers
-	df_new_ME["Prior_Year_Adms"] = df_new_ME["Rolling_12M_Avg"].shift(12)
-
+	df_new_ME["Prior_Year_Adms"] = df_new_ME["Rolling_12M_Avg"].shift(12).fillna()
 	#Long Term Growth Percentage: Per 12 Months in %
-	df_new_ME["Pct_YoY"] = (((df_new_ME["Rolling_12M_Avg"] - df_new_ME["Prior_Year_Adms"])/df_new_ME["Prior_Year_Adms"])*100).round(2)
+	df_new_ME["Pct_YoY"] = (((df_new_ME["Rolling_12M_Avg"] - df_new_ME["Prior_Year_Adms"])/df_new_ME["Prior_Year_Adms"])*100).round(2).fillna()
 
 	#Long Term Growth Percentage: Per Month
-	df_new_ME["YoY_Growth"] = (df_new_ME["Monthly Admission"].pct_change(periods=12)).round(2)
+	df_new_ME["YoY_Growth"] = (df_new_ME["Monthly Admission"].pct_change(periods=12)).round(2).fillna()
 	
 	#Reseting index and adding clean columns for Power BI slicers
 	df_new_ME["Yearly-Quarter"] = df_new_ME.index.to_period("Q").astype(str)
 	df_new_ME["Year"] = df_new_ME.index.to_period("Y").astype(str)
 	df_new_ME["Month"] = df_new_ME.index.to_period("M").astype(str)
-	df_new_ME = df_new_ME.reset_index()
 
+	df_new_ME = df_new_ME.reset_index()
 	return df_new_ME
 
 '''
@@ -143,7 +142,7 @@ def Tracking_medication_treatment(df: pd.DataFrame) -> pd.DataFrame:
 	
 	condtional_group = df_group.groupby("Medical Condition")["Count_of_Patients"].transform("sum")
 	df_group["Patient Volume"] = ((df_group["Count_of_Patients"]/condtional_group)*100).round(2)
-	return df_group.sort_values(by="Patient Volume",ascending=False)
+	return df_group.sort_values(by=["Medical Condition","Patient Volume"],ascending=False)
 
 '''
     3.2 Evaluate Diagnostic Outcomes:
