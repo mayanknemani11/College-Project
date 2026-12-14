@@ -101,18 +101,18 @@ def seasonal_admission_trend(df: pd.DataFrame) -> pd.DataFrame:
 
 	#Pre-calculating trend
 	#Baseline Avg.: for 12 Months Period
-	df_new_ME["Rolling_12M_Avg"] = df_new_ME['Monthly Admission'].rolling(window=12, min_periods=1).mean().round().fillna()
+	df_new_ME["Rolling_12M_Avg"] = df_new_ME['Monthly Admission'].rolling(window=12, min_periods=1).mean().round().fillna(pd.NA)
 
 	#Monthly Growth Pct: in %
-	df_new_ME["Monthly_Growth_Pct"] = (((df_new_ME['Monthly Admission'] - df_new_ME["Rolling_12M_Avg"])/df_new_ME["Rolling_12M_Avg"])*100).round(2).fillna()
+	df_new_ME["Monthly_Growth_Pct"] = (((df_new_ME['Monthly Admission'] - df_new_ME["Rolling_12M_Avg"])/df_new_ME["Rolling_12M_Avg"])*100).round(2).fillna(pd.NA)
 
 	#YoY Growth - By checking Avg.in Numbers
-	df_new_ME["Prior_Year_Adms"] = df_new_ME["Rolling_12M_Avg"].shift(12).fillna()
+	df_new_ME["Prior_Year_Adms"] = df_new_ME["Rolling_12M_Avg"].shift(12).fillna(pd.NA)
 	#Long Term Growth Percentage: Per 12 Months in %
-	df_new_ME["Pct_YoY"] = (((df_new_ME["Rolling_12M_Avg"] - df_new_ME["Prior_Year_Adms"])/df_new_ME["Prior_Year_Adms"])*100).round(2).fillna()
+	df_new_ME["Pct_YoY"] = (((df_new_ME["Rolling_12M_Avg"] - df_new_ME["Prior_Year_Adms"])/df_new_ME["Prior_Year_Adms"])*100).round(2).fillna(pd.NA)
 
 	#Long Term Growth Percentage: Per Month
-	df_new_ME["YoY_Growth"] = (df_new_ME["Monthly Admission"].pct_change(periods=12)).round(2).fillna()
+	df_new_ME["YoY_Growth"] = (df_new_ME["Monthly Admission"].pct_change(periods=12)).round(2).fillna(pd.NA)
 	
 	#Reseting index and adding clean columns for Power BI slicers
 	df_new_ME["Yearly-Quarter"] = df_new_ME.index.to_period("Q").astype(str)
