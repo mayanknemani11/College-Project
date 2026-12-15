@@ -7,9 +7,6 @@ on:
       - "data/raw_data/**"
   workflow_dispatch: # Lets you trigger the pipeline manually from the Actions tab
 
-#permissions:
- # contents: write # Needed only if you commit charts/processed CSVs back to the repo
-
 jobs:
   etl-and-visualize:
     runs-on: ubuntu-latest
@@ -20,10 +17,10 @@ jobs:
         uses: actions/checkout@v4
 
       # 2. Set up Python with pip caching for faster runs
-      - name: Set up Python 3.13
+      - name: Set up Python 3.14
         uses: actions/setup-python@v5
         with:
-          python-version: "3.13"
+          python-version: "3.14"
           cache: "pip"
 
       # 3. Install pipeline & visualization dependencies
@@ -38,13 +35,7 @@ jobs:
           PYTHONPATH: .
         run: python -m src.main
 
-      # 5. Generate charts/dashboards from processed CSVs
-      #- name: Generate Visualizations
-      #  env:
-      #   PYTHONPATH: .
-      #  run: python -m src.visualize
-
-      # 6. Save processed CSVs, validation logs, and charts as downloadable artifacts
+      # 5. Save processed CSVs, validation logs, and charts as downloadable artifacts
       - name: Upload Pipeline Outputs & Charts
         uses: actions/upload-artifact@v4
         with:
@@ -52,14 +43,15 @@ jobs:
           path: |
             data/processed_data/Final_Output/*.csv
             data/tests_log/*.log
+            data/transformed_data/*.parquet
           if-no-files-found: warn
 
-      # 7. (Optional) Commit updated charts & processed data back to GitHub
-      - name: Commit generated charts and processed data
+      # 6. Commit processed data back to GitHub
+      - name: Commit and processed data
         run: |
           git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
           git add data/processed_data/ 
-          #git diff --quiet && git diff --staged --quiet || git commit -m "chore: update processed healthcare data and charts [skip ci]"
+          #git diff --quiet && git diff --staged --quiet || git commit -m "chore: update processed healthcare data [skip ci]"
           #git push
 
