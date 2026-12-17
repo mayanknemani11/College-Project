@@ -47,8 +47,8 @@ transform raw dataset into actionable insight to support data-driven decision ma
       E --> E["Run analysis and save the result as csv <br/>(src/output.py -> data/processed_data/Final_Output/)"]
     ```
 3. Project Structure:
-
-College-Project/
+```text
+College-Project/ 
 ├── .github/
 │ └── workflows/
 │   └── ci.yml # Step 1 (CI): Runs Ruff linting, then pytest
@@ -75,4 +75,4 @@ College-Project/
 │ └── schema_validation.py # Step 2 (CI): Runs pytest + Pandera on mock fixtures
 ├── .gitignore 
 └── requirements.txt # pandas, pandera, pytest, ruff, pyarrow
--->
+```
