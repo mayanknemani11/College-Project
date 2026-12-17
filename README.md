@@ -32,6 +32,12 @@ transform raw dataset into actionable insight to support data-driven decision ma
 4. CI/CD: GitHub Actions
 5. Visualization: Power BI
 
+*Assumptions*
+1. Datasets will be entered manually.
+2. Data will be utilized for hospital analysis.
+3. Even though the data is created using the Faker library it carries some readmission records of patients.
+4. Data provided adheres to the schema to completely.
+
 *Reference:*
 1. Source of Data - https://www.kaggle.com/datasets/prasad22/healthcare-dataset
         *Note:* Data utilized in this project is synthetically created using Python's Faker Library to mimic real-world records. 
